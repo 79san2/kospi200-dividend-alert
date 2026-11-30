@@ -178,6 +178,18 @@ def main():
     today = datetime.now(ZoneInfo("Asia/Seoul")).date()
     data = json.loads(DATA.read_text())
     roster = refresh_members()
+    previous_codes = {s["code"] for s in data["stocks"]}
+    current_codes = {s["code"] for s in roster["stocks"]}
+    if previous_codes != current_codes:
+        data["membershipChanges"] = {
+            "checkedOn": today.isoformat(),
+            "added": sorted(current_codes - previous_codes),
+            "removed": sorted(previous_codes - current_codes),
+            "source": roster.get("source"),
+            "sourceDate": roster.get("updated"),
+            "verification": "secondary-master; KRX official reconciliation pending",
+        }
+        print(f"구성종목 변경 감지 · 편입 {len(current_codes - previous_codes)}개 · 제외 {len(previous_codes - current_codes)}개")
     old = {s["code"]: s for s in data["stocks"]}
     stocks = {r["code"]: {**old.get(r["code"], {}), **r} for r in roster["stocks"]}
     prices_ok = refresh_prices(stocks, today)
