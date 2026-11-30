@@ -126,7 +126,8 @@ def refresh_dividends(key, today, stocks, data):
     def update(stock):
         code = stock["code"]
         checked = False
-        if stock.get("corpCode"):
+        if stock.get("corpCode") and (not stock.get("annual", {}).get("checkedOn") or
+            (today - date.fromisoformat(stock["annual"]["checkedOn"])).days >= 7):
             try:
                 annual = annual_data(key, stock["corpCode"], today)
                 prior = stock.get("annual", {})
@@ -215,7 +216,7 @@ def backfill_dividend_history(key, today, stocks, data):
 
 def refresh_shareholder_notices(key, today, stocks, data):
     checkpoint = data.get("shareholderNoticesThrough")
-    start = max(today - timedelta(days=100), date.fromisoformat(checkpoint) - timedelta(days=5)) if checkpoint else today - timedelta(days=100)
+    start = max(today - timedelta(days=30), date.fromisoformat(checkpoint) - timedelta(days=5)) if checkpoint else today - timedelta(days=7)
     notices = shareholder_return_notices(key, stocks, start, today)
     for code, stock in stocks.items():
         history = {item["receipt"]: item for item in stock.get("shareholderNotices", []) if item.get("receipt")}
