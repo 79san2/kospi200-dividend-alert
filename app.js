@@ -310,7 +310,7 @@ function investmentSignalSection(stock) {
     ${line("영업이익 개선 전망", signals.growth === null ? "비교 가능한 최신 자료 부족" : percentage(signals.growth) + (signals.profitUp ? " · 개선 예상" : " · 개선 조건 미충족"))}
     ${line("평균 목표주가 변화", signals.targetChange === null ? "최근 변경 자료 확인 대기" : percentage(signals.targetChange) + " · " + signals.targetFrom + " → " + signals.targetTo)}
     ${line("현금배당 근거", signals.dividend ? "확인" : "확인 대기")}
-    ${line("주주환원 관련 공시", (stock.shareholderNotices || []).length ? stock.shareholderNotices.length + "건 제목 확인 · 내용 및 실제 실행 여부 미검증" : shareholderCollectionStatus === "updated" ? "조회 완료 · 해당 기간 관련 공시 없음" : shareholderCollectionStatus === "quotaExceeded" ? "OpenDART 요청 한도 초과 · 수집 미완료" : shareholderCollectionStatus === "failed" ? "공시 조회 실패 · 재시도 대기" : "최근 공시 수집 대기")}</dl>
+    ${line("주주환원 관련 공시", (stock.shareholderNotices || []).length ? stock.shareholderNotices.length + "건 제목 확인 · 내용 및 실제 실행 여부 미검증" : shareholderCollectionStatus === "updated" ? "조회 완료 · 해당 기간 관련 공시 없음" : shareholderCollectionStatus === "quotaExceeded" ? "OpenDART 요청 한도 초과 · 수집 미완료" : shareholderCollectionStatus === "invalidRequest" ? "OpenDART 요청값 오류 · 수집 미완료" : shareholderCollectionStatus === "failed" ? "공시 조회 실패 · 재시도 대기" : "최근 공시 수집 대기")}</dl>
     ${["자사주 취득 관련 공시", "자사주 소각 관련 공시", "배당정책 관련 공시"].map(category => {
       const items = (stock.shareholderNotices || []).filter(item => item.category === category).slice(0, 4);
       return items.length ? '<h4>' + escapeHTML(category) + ' (' + items.length + '건 표시)</h4>' +
