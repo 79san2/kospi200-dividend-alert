@@ -214,7 +214,8 @@ def backfill_dividend_history(key, today, stocks, data):
 
 
 def refresh_shareholder_notices(key, today, stocks, data):
-    start = today - timedelta(days=100)
+    checkpoint = data.get("shareholderNoticesThrough")
+    start = max(today - timedelta(days=100), date.fromisoformat(checkpoint) - timedelta(days=5)) if checkpoint else today - timedelta(days=100)
     notices = shareholder_return_notices(key, stocks, start, today)
     for code, stock in stocks.items():
         history = {item["receipt"]: item for item in stock.get("shareholderNotices", []) if item.get("receipt")}
@@ -222,7 +223,7 @@ def refresh_shareholder_notices(key, today, stocks, data):
             history[item["receipt"]] = item
         stock["shareholderNotices"] = sorted(history.values(), key=lambda item: item["receipt"], reverse=True)[:30]
     data["shareholderNoticesThrough"] = today.isoformat()
-    print(f"주주환원 공시 목록 조회 완료 · {sum(len(items) for items in notices.values())}건")
+    print(f"주주환원 공시 {start}~{today} 조회 완료 · {sum(len(items) for items in notices.values())}건")
 
 
 def main():
