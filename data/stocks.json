@@ -25,8 +25,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15940,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 15900,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 24250,
@@ -67,7 +67,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1970.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000100",
@@ -93,8 +94,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 81500,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 82100,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 117500,
@@ -135,7 +136,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1362.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000120",
@@ -161,8 +163,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 70600,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 71200,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 102273,
@@ -203,7 +205,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4379.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000150",
@@ -242,8 +245,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 616000,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 622000,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 1570000,
@@ -284,6 +287,21 @@
         "actualPeriod": "2025-12",
         "forecast": 17788.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261109800479": {
+          "receipt": "20261109800479",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800479",
+          "publishedOn": "2026-11-09",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1000,
+          "recordDate": "2026-11-24",
+          "paymentDate": "2026-12-09",
+          "exDate": "2026-11-23",
+          "lastBuyDate": "2026-11-20",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -307,7 +325,7 @@
       },
       "quote": {
         "amount": 40550,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 82000,
@@ -348,7 +366,8 @@
         "actualPeriod": "2025-12",
         "forecast": 6507.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000240",
@@ -375,7 +394,7 @@
       },
       "quote": {
         "amount": 19150,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 31000,
@@ -416,7 +435,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4049.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000270",
@@ -442,8 +462,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 97200,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 98300,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 155583,
@@ -484,7 +504,8 @@
         "actualPeriod": "2025-12",
         "forecast": 85109.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000660",
@@ -523,8 +544,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1201000,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 1203000,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 2929091,
@@ -565,6 +586,21 @@
         "actualPeriod": "2025-12",
         "forecast": 2837702.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261028800045": {
+          "receipt": "20261028800045",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800045",
+          "publishedOn": "2026-10-28",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 20000,
+          "recordDate": "2026-11-30",
+          "paymentDate": null,
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -591,8 +627,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 27200,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 27350,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": null,
@@ -620,7 +656,8 @@
         "2026-11-26": 24800,
         "2026-11-27": 26700
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "000720",
@@ -646,8 +683,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74700,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 74800,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 138174,
@@ -688,7 +725,8 @@
         "actualPeriod": "2025-12",
         "forecast": 8633.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000810",
@@ -714,8 +752,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 545000,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 547000,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 743250,
@@ -756,7 +794,8 @@
         "actualPeriod": "2025-12",
         "forecast": 33968.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000880",
@@ -782,8 +821,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74100,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 73500,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 137556,
@@ -824,7 +863,8 @@
         "actualPeriod": "2025-12",
         "forecast": 59017.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "000990",
@@ -850,8 +890,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 73900,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 74400,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 166667,
@@ -892,7 +932,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3851.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "001040",
@@ -918,8 +959,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 130300,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 132000,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 161556,
@@ -960,7 +1001,8 @@
         "actualPeriod": "2025-12",
         "forecast": 22469.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "001430",
@@ -986,8 +1028,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 36300,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 36900,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 53300,
@@ -1028,7 +1070,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1282.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "001440",
@@ -1041,8 +1084,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 18770,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 18790,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 36500,
@@ -1083,7 +1126,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2047.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "001450",
@@ -1101,8 +1145,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 34600,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 34950,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 55000,
@@ -1137,7 +1181,8 @@
         "2026-11-26": 55000,
         "2026-11-27": 55000
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "001680",
@@ -1163,8 +1208,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 16340,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 16380,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 35000,
@@ -1205,7 +1250,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1686.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "001800",
@@ -1231,8 +1277,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22300,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 22400,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": 33000,
@@ -1273,7 +1319,8 @@
         "actualPeriod": "2025-12",
         "forecast": 6071.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "002030",
@@ -1312,8 +1359,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 189600,
-        "tradedAt": "2026-11-30T12:20:29+09:00"
+        "amount": 190500,
+        "tradedAt": "2026-11-30T13:41:06+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1341,7 +1388,22 @@
         "2026-11-26": 184600,
         "2026-11-27": 185100
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {
+        "20261116801039": {
+          "receipt": "20261116801039",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116801039",
+          "publishedOn": "2026-11-16",
+          "checkedOn": "2026-11-23",
+          "period": "중간배당",
+          "amount": 630,
+          "recordDate": "2026-11-06",
+          "paymentDate": "2026-11-23",
+          "exDate": "2026-11-05",
+          "lastBuyDate": "2026-11-04",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "002380",
@@ -1368,7 +1430,7 @@
       },
       "quote": {
         "amount": 366000,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 601333,
@@ -1409,7 +1471,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4077.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "002790",
@@ -1436,7 +1499,7 @@
       },
       "quote": {
         "amount": 28300,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1464,7 +1527,8 @@
         "2026-11-26": 28850,
         "2026-11-27": 28550
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "002840",
@@ -1503,8 +1567,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 136400,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 134900,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1532,7 +1596,22 @@
         "2026-11-26": 132300,
         "2026-11-27": 131700
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {
+        "20261014800503": {
+          "receipt": "20261014800503",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014800503",
+          "publishedOn": "2026-10-14",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1000,
+          "recordDate": "2026-10-31",
+          "paymentDate": "2026-11-19",
+          "exDate": "2026-10-29",
+          "lastBuyDate": "2026-10-28",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "003030",
@@ -1558,8 +1637,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 104300,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 104000,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 190000,
@@ -1600,7 +1679,8 @@
         "actualPeriod": "2025-12",
         "forecast": 888.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "003090",
@@ -1626,8 +1706,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 17160,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 17260,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1655,7 +1735,8 @@
         "2026-11-26": 16500,
         "2026-11-27": 17250
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "003230",
@@ -1682,7 +1763,7 @@
       },
       "quote": {
         "amount": 1311000,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 1848750,
@@ -1723,7 +1804,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7334.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "003240",
@@ -1749,8 +1831,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 871000,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 893000,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1778,7 +1860,8 @@
         "2026-11-26": 830000,
         "2026-11-27": 847000
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "003490",
@@ -1804,8 +1887,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 30900,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 31100,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 40000,
@@ -1846,7 +1929,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7505.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "003550",
@@ -1872,8 +1956,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 93200,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 93800,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 126818,
@@ -1914,7 +1998,8 @@
         "actualPeriod": "2025-12",
         "forecast": 14389.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "003670",
@@ -1936,8 +2021,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 179600,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 180100,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 225150,
@@ -1978,7 +2063,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1436.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "004000",
@@ -2004,8 +2090,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 31950,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 32050,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 51600,
@@ -2046,7 +2132,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1306.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "004020",
@@ -2073,7 +2160,7 @@
       },
       "quote": {
         "amount": 27200,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 42829,
@@ -2114,7 +2201,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2882.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "004170",
@@ -2153,8 +2241,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 263500,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 265000,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 410941,
@@ -2195,6 +2283,21 @@
         "actualPeriod": "2025-12",
         "forecast": 7619.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261110800287": {
+          "receipt": "20261110800287",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800287",
+          "publishedOn": "2026-11-10",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 2600,
+          "recordDate": "2026-11-30",
+          "paymentDate": "2026-12-18",
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -2221,8 +2324,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 344000,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 345000,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 549000,
@@ -2263,7 +2366,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2200.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "004990",
@@ -2289,8 +2393,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22300,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 22250,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 33250,
@@ -2331,7 +2435,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3199.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "005300",
@@ -2357,8 +2462,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 103700,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 103800,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 146250,
@@ -2399,7 +2504,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1841.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "005380",
@@ -2438,8 +2544,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 278000,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 280000,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 486250,
@@ -2480,6 +2586,21 @@
         "actualPeriod": "2025-12",
         "forecast": 104832.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261029800269": {
+          "receipt": "20261029800269",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800269",
+          "publishedOn": "2026-10-29",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 2500,
+          "recordDate": "2026-11-30",
+          "paymentDate": "2026-12-30",
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -2493,8 +2614,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 8660,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 8620,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": null,
@@ -2522,7 +2643,8 @@
         "2026-11-26": 7350,
         "2026-11-27": 8220
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "005490",
@@ -2561,8 +2683,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 260500,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 261500,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 466111,
@@ -2603,6 +2725,21 @@
         "actualPeriod": "2025-12",
         "forecast": 30916.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261113801151": {
+          "receipt": "20261113801151",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801151",
+          "publishedOn": "2026-11-13",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 2000,
+          "recordDate": "2026-11-30",
+          "paymentDate": "2026-12-11",
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -2629,8 +2766,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 161800,
-        "tradedAt": "2026-11-30T12:20:30+09:00"
+        "amount": 161600,
+        "tradedAt": "2026-11-30T13:41:07+09:00"
       },
       "consensus": {
         "amount": 241133,
@@ -2665,7 +2802,8 @@
         "2026-11-26": 240500,
         "2026-11-27": 241133
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "005850",
@@ -2691,8 +2829,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40150,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 40450,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 71000,
@@ -2733,7 +2871,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4201.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "name": "삼성전자",
@@ -2784,8 +2923,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 186900,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 187700,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 458182,
@@ -2826,6 +2965,21 @@
         "actualPeriod": "2025-12",
         "forecast": 3831407.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261029800101": {
+          "receipt": "20261029800101",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800101",
+          "publishedOn": "2026-10-29",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 4601,
+          "recordDate": "2026-09-30",
+          "paymentDate": "2026-11-27",
+          "exDate": "2026-09-29",
+          "lastBuyDate": "2026-09-28",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -2852,8 +3006,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 25300,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 25100,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 32700,
@@ -2894,7 +3048,8 @@
         "actualPeriod": "2025-12",
         "forecast": 22273.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "006040",
@@ -2933,8 +3088,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 31700,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 31950,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 54000,
@@ -2975,6 +3130,21 @@
         "actualPeriod": "2025-12",
         "forecast": 5604.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20260907800195": {
+          "receipt": "20260907800195",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260907800195",
+          "publishedOn": "2026-09-07",
+          "checkedOn": "2026-11-23",
+          "paymentDate": "2026-09-11",
+          "period": "중간배당",
+          "amount": 600,
+          "recordDate": "2026-08-31",
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -3001,8 +3171,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 177400,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 178900,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 362800,
@@ -3043,7 +3213,8 @@
         "actualPeriod": "2025-12",
         "forecast": 20254.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "006280",
@@ -3069,8 +3240,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 128800,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 128400,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 186667,
@@ -3111,7 +3282,8 @@
         "actualPeriod": "2025-12",
         "forecast": 942.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "006400",
@@ -3133,8 +3305,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 457500,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 463500,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 767136,
@@ -3175,7 +3347,8 @@
         "actualPeriod": "2025-12",
         "forecast": 6243.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "006650",
@@ -3201,8 +3374,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 81800,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 81700,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 156000,
@@ -3243,7 +3416,8 @@
         "actualPeriod": "2025-12",
         "forecast": 946.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "006800",
@@ -3270,7 +3444,7 @@
       },
       "quote": {
         "amount": 25050,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 37656,
@@ -3311,7 +3485,8 @@
         "actualPeriod": "2025-12",
         "forecast": 37866.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "007070",
@@ -3337,8 +3512,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 20850,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 20900,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 33714,
@@ -3379,7 +3554,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3764.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "007310",
@@ -3405,8 +3581,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 289500,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 290000,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3434,7 +3610,8 @@
         "2026-11-26": 290000,
         "2026-11-27": 290500
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "007340",
@@ -3460,8 +3637,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 39950,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 40800,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 69500,
@@ -3502,7 +3679,8 @@
         "actualPeriod": "2025-12",
         "forecast": 6828.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "007660",
@@ -3528,8 +3706,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74000,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 74800,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 137727,
@@ -3570,7 +3748,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3522.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "008730",
@@ -3597,7 +3776,7 @@
       },
       "quote": {
         "amount": 9220,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3625,7 +3804,8 @@
         "2026-11-26": 8400,
         "2026-11-27": 9180
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "008770",
@@ -3643,8 +3823,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 38600,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 38750,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 57500,
@@ -3685,7 +3865,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1843.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "008930",
@@ -3711,8 +3892,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 61000,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 60700,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3746,7 +3927,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1533.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "009150",
@@ -3772,8 +3954,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 899000,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 908000,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 2178947,
@@ -3814,7 +3996,8 @@
         "actualPeriod": "2025-12",
         "forecast": 22661.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "009240",
@@ -3836,8 +4019,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 30500,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 30350,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 42500,
@@ -3878,7 +4061,8 @@
         "actualPeriod": "2025-12",
         "forecast": 324.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "009420",
@@ -3891,8 +4075,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60700,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 61000,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 83750,
@@ -3933,7 +4117,8 @@
         "actualPeriod": "2025-12",
         "forecast": 73.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "009540",
@@ -3955,8 +4140,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 235500,
-        "tradedAt": "2026-11-30T12:20:31+09:00"
+        "amount": 238500,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 437688,
@@ -3997,7 +4182,8 @@
         "actualPeriod": "2025-12",
         "forecast": 60620.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "009830",
@@ -4019,8 +4205,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 21400,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 21600,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 36923,
@@ -4061,7 +4247,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5772.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "009970",
@@ -4100,8 +4287,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 164100,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 164600,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": null,
@@ -4129,7 +4316,22 @@
         "2026-11-26": 160100,
         "2026-11-27": 160800
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {
+        "20261002800965": {
+          "receipt": "20261002800965",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002800965",
+          "publishedOn": "2026-10-02",
+          "checkedOn": "2026-11-23",
+          "period": "중간배당",
+          "amount": 3000,
+          "recordDate": "2026-10-19",
+          "paymentDate": "2026-11-09",
+          "exDate": "2026-10-16",
+          "lastBuyDate": "2026-10-15",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "010060",
@@ -4156,7 +4358,7 @@
       },
       "quote": {
         "amount": 183100,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 360000,
@@ -4197,7 +4399,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2680.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "010120",
@@ -4223,8 +4426,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 129000,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 129900,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 260500,
@@ -4265,7 +4468,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7753.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "010130",
@@ -4305,7 +4509,7 @@
       },
       "quote": {
         "amount": 825000,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 1346667,
@@ -4346,6 +4550,21 @@
         "actualPeriod": "2025-12",
         "forecast": 17190.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261104800480": {
+          "receipt": "20261104800480",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104800480",
+          "publishedOn": "2026-11-04",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 5000,
+          "recordDate": "2026-11-19",
+          "paymentDate": "2026-12-04",
+          "exDate": "2026-11-18",
+          "lastBuyDate": "2026-11-17",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -4359,8 +4578,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 14770,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 15080,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 28333,
@@ -4401,7 +4620,8 @@
         "actualPeriod": "2025-12",
         "forecast": 13610.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "010950",
@@ -4427,8 +4647,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 100100,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 100900,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 186083,
@@ -4469,7 +4689,8 @@
         "actualPeriod": "2025-12",
         "forecast": 48440.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "011070",
@@ -4495,8 +4716,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 307500,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 310500,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 728947,
@@ -4537,7 +4758,8 @@
         "actualPeriod": "2025-12",
         "forecast": 8717.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "011170",
@@ -4563,8 +4785,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 44900,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 44550,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 74154,
@@ -4605,7 +4827,8 @@
         "actualPeriod": "2025-12",
         "forecast": -2780.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "011200",
@@ -4631,8 +4854,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22600,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 22650,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 26167,
@@ -4673,7 +4896,8 @@
         "actualPeriod": "2025-12",
         "forecast": 28312.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "011210",
@@ -4699,8 +4923,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 50400,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 50900,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 74308,
@@ -4741,7 +4965,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2110.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "011780",
@@ -4767,8 +4992,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 94600,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 95300,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 147167,
@@ -4809,7 +5034,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4116.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "011790",
@@ -4822,8 +5048,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 71800,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 72200,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -4864,7 +5090,8 @@
         "actualPeriod": "2025-12",
         "forecast": -1087.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "012330",
@@ -4890,8 +5117,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 353000,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 353500,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 591250,
@@ -4932,7 +5159,8 @@
         "actualPeriod": "2025-12",
         "forecast": 37090.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "012450",
@@ -4958,8 +5186,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 674000,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 679000,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 1219524,
@@ -5000,7 +5228,8 @@
         "actualPeriod": "2025-12",
         "forecast": 39730.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "0126Z0",
@@ -5013,8 +5242,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 381500,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 385500,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 550000,
@@ -5055,7 +5284,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2888.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "012750",
@@ -5081,8 +5311,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 101700,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 102900,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 118333,
@@ -5123,7 +5353,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2049.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "014680",
@@ -5149,8 +5380,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 198000,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 198400,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 318571,
@@ -5191,7 +5422,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1720.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "014820",
@@ -5217,8 +5449,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 20400,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 20250,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": null,
@@ -5246,7 +5478,8 @@
         "2026-11-26": 19570,
         "2026-11-27": 20150
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "015760",
@@ -5268,8 +5501,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 26400,
-        "tradedAt": "2026-11-30T12:20:32+09:00"
+        "amount": 26600,
+        "tradedAt": "2026-11-30T13:41:08+09:00"
       },
       "consensus": {
         "amount": 39333,
@@ -5310,7 +5543,8 @@
         "actualPeriod": "2025-12",
         "forecast": 63313.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "016360",
@@ -5336,8 +5570,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 81400,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 81300,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 121313,
@@ -5378,7 +5612,8 @@
         "actualPeriod": "2025-12",
         "forecast": 21224.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "017670",
@@ -5417,8 +5652,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 66100,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 66800,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 123563,
@@ -5459,6 +5694,21 @@
         "actualPeriod": "2025-12",
         "forecast": 19752.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261029800802": {
+          "receipt": "20261029800802",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800802",
+          "publishedOn": "2026-10-29",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 830,
+          "recordDate": "2026-11-30",
+          "paymentDate": "2026-12-17",
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -5498,8 +5748,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 64200,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 64700,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 102500,
@@ -5540,6 +5790,21 @@
         "actualPeriod": "2025-12",
         "forecast": 2265.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261113801223": {
+          "receipt": "20261113801223",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801223",
+          "publishedOn": "2026-11-13",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1000,
+          "recordDate": "2026-11-30",
+          "paymentDate": "2026-12-18",
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -5579,8 +5844,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 13390,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 13430,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 24667,
@@ -5621,6 +5886,21 @@
         "actualPeriod": "2025-12",
         "forecast": 1649.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261001800104": {
+          "receipt": "20261001800104",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001800104",
+          "publishedOn": "2026-10-01",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 100,
+          "recordDate": "2026-09-30",
+          "paymentDate": "2026-10-16",
+          "exDate": "2026-09-29",
+          "lastBuyDate": "2026-09-28",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -5647,8 +5927,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 205500,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 206000,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 285200,
@@ -5689,7 +5969,8 @@
         "actualPeriod": "2025-12",
         "forecast": 8172.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "018880",
@@ -5708,7 +5989,7 @@
       },
       "quote": {
         "amount": 3175,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 4716,
@@ -5749,7 +6030,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4404.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "021240",
@@ -5788,8 +6070,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 98400,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 99000,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 140000,
@@ -5830,6 +6112,21 @@
         "actualPeriod": "2025-12",
         "forecast": 9957.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261105800921": {
+          "receipt": "20261105800921",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105800921",
+          "publishedOn": "2026-11-05",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 700,
+          "recordDate": "2026-11-30",
+          "paymentDate": null,
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -5837,8 +6134,8 @@
       "name": "한화머시너리앤서비스홀딩스",
       "corpCode": "02042949",
       "quote": {
-        "amount": 7310,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 7260,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": null,
@@ -5866,7 +6163,8 @@
         "2026-11-26": 7950,
         "2026-11-27": 7410
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "022100",
@@ -5892,8 +6190,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22050,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 22400,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 27000,
@@ -5934,7 +6232,8 @@
         "actualPeriod": "2025-12",
         "forecast": 404.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "023530",
@@ -5960,8 +6259,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 78100,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 77700,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 133385,
@@ -6002,7 +6301,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7630.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "024110",
@@ -6028,8 +6328,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 18810,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 18870,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 26667,
@@ -6070,7 +6370,8 @@
         "actualPeriod": "2025-12",
         "forecast": 37164.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "026960",
@@ -6096,8 +6397,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 25650,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 25550,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": null,
@@ -6125,7 +6426,8 @@
         "2026-11-26": 26250,
         "2026-11-27": 26200
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "028050",
@@ -6147,8 +6449,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60400,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 60950,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 82455,
@@ -6189,7 +6491,8 @@
         "actualPeriod": "2025-12",
         "forecast": 13922.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "028260",
@@ -6215,8 +6518,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 271000,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 274000,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 488000,
@@ -6257,7 +6560,8 @@
         "actualPeriod": "2025-12",
         "forecast": 39744.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "028670",
@@ -6283,8 +6587,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 5020,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 5040,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 8700,
@@ -6325,7 +6629,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7228.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "029780",
@@ -6351,8 +6656,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 43750,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 43800,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 56500,
@@ -6393,7 +6698,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7668.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "030000",
@@ -6419,8 +6725,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 19670,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 19560,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 23045,
@@ -6461,7 +6767,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2856.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "030200",
@@ -6500,8 +6807,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 44250,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 44100,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 73850,
@@ -6542,6 +6849,21 @@
         "actualPeriod": "2025-12",
         "forecast": 20391.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261013800366": {
+          "receipt": "20261013800366",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261013800366",
+          "publishedOn": "2026-10-13",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 600,
+          "recordDate": "2026-10-28",
+          "paymentDate": "2026-11-12",
+          "exDate": "2026-10-27",
+          "lastBuyDate": "2026-10-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -6568,8 +6890,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 14600,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 14430,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 20350,
@@ -6610,7 +6932,8 @@
         "actualPeriod": "2025-12",
         "forecast": 11490.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "032830",
@@ -6636,8 +6959,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 255000,
-        "tradedAt": "2026-11-30T12:20:33+09:00"
+        "amount": 259000,
+        "tradedAt": "2026-11-30T13:41:09+09:00"
       },
       "consensus": {
         "amount": 353643,
@@ -6678,7 +7001,8 @@
         "actualPeriod": "2025-12",
         "forecast": 49880.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "033780",
@@ -6704,8 +7028,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 174900,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 174200,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 247600,
@@ -6746,7 +7070,8 @@
         "actualPeriod": "2025-12",
         "forecast": 15119.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "034020",
@@ -6759,8 +7084,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 46250,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 46400,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 100429,
@@ -6801,7 +7126,8 @@
         "actualPeriod": "2025-12",
         "forecast": 11155.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "034220",
@@ -6815,7 +7141,7 @@
       },
       "quote": {
         "amount": 6850,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 11333,
@@ -6856,7 +7182,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5792.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "034230",
@@ -6882,8 +7209,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11400,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 11330,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 15500,
@@ -6924,7 +7251,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1663.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "034730",
@@ -6950,8 +7278,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 518000,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 520000,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 701818,
@@ -6992,7 +7320,8 @@
         "actualPeriod": "2025-12",
         "forecast": 146439.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "035250",
@@ -7018,8 +7347,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 13840,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 13800,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 18444,
@@ -7060,7 +7389,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2077.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "035420",
@@ -7086,8 +7416,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 162600,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 163500,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 292048,
@@ -7128,7 +7458,8 @@
         "actualPeriod": "2025-12",
         "forecast": 20004.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "035720",
@@ -7155,7 +7486,7 @@
       },
       "quote": {
         "amount": 31050,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 43421,
@@ -7196,7 +7527,8 @@
         "actualPeriod": "2025-12",
         "forecast": 9861.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "036460",
@@ -7218,8 +7550,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 35700,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 35650,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 49818,
@@ -7260,7 +7592,8 @@
         "actualPeriod": "2025-12",
         "forecast": 28162.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "036570",
@@ -7286,8 +7619,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 186200,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 188500,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 330750,
@@ -7328,7 +7661,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5629.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "039490",
@@ -7354,8 +7688,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 258500,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 258000,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 332438,
@@ -7396,7 +7730,8 @@
         "actualPeriod": "2025-12",
         "forecast": 21210.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "042660",
@@ -7409,8 +7744,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 46050,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 46250,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 93864,
@@ -7451,7 +7786,8 @@
         "actualPeriod": "2025-12",
         "forecast": 21061.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "042700",
@@ -7477,8 +7813,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 164100,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 165100,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 240000,
@@ -7519,7 +7855,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3191.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "047040",
@@ -7532,8 +7869,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 10690,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 10920,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 17695,
@@ -7574,7 +7911,8 @@
         "actualPeriod": "2025-12",
         "forecast": 8469.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "047050",
@@ -7600,8 +7938,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 47550,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 47650,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 88933,
@@ -7642,7 +7980,8 @@
         "actualPeriod": "2025-12",
         "forecast": 14960.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "047810",
@@ -7668,8 +8007,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 105400,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 105700,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 159130,
@@ -7710,7 +8049,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3347.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "051600",
@@ -7736,8 +8076,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 35050,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 34900,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 51750,
@@ -7778,7 +8118,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1365.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "051900",
@@ -7804,8 +8145,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 239500,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 238250,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 301563,
@@ -7846,7 +8187,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3081.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "051910",
@@ -7872,8 +8214,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 222500,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "amount": 223000,
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 352250,
@@ -7914,7 +8256,8 @@
         "actualPeriod": "2025-12",
         "forecast": 14267.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "052690",
@@ -7941,7 +8284,7 @@
       },
       "quote": {
         "amount": 68000,
-        "tradedAt": "2026-11-30T12:20:34+09:00"
+        "tradedAt": "2026-11-30T13:41:10+09:00"
       },
       "consensus": {
         "amount": 134000,
@@ -7982,7 +8325,8 @@
         "actualPeriod": "2025-12",
         "forecast": 559.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "055550",
@@ -8022,7 +8366,7 @@
       },
       "quote": {
         "amount": 84600,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 133550,
@@ -8063,6 +8407,21 @@
         "actualPeriod": "2025-12",
         "forecast": 77540.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261027800250": {
+          "receipt": "20261027800250",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800250",
+          "publishedOn": "2026-10-27",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 740,
+          "recordDate": "2026-11-03",
+          "paymentDate": "2026-11-27",
+          "exDate": "2026-11-02",
+          "lastBuyDate": "2026-10-30",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -8089,8 +8448,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 113400,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 114400,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 263556,
@@ -8131,7 +8490,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2401.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "064350",
@@ -8158,7 +8518,7 @@
       },
       "quote": {
         "amount": 65900,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 157045,
@@ -8199,7 +8559,8 @@
         "actualPeriod": "2025-12",
         "forecast": 9864.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "064400",
@@ -8225,8 +8586,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 72700,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 73400,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 98538,
@@ -8267,7 +8628,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5884.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "066570",
@@ -8293,8 +8655,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 152900,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 153100,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 243235,
@@ -8335,7 +8697,8 @@
         "actualPeriod": "2025-12",
         "forecast": 41981.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "066970",
@@ -8349,7 +8712,7 @@
       },
       "quote": {
         "amount": 73600,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 163000,
@@ -8390,7 +8753,8 @@
         "actualPeriod": "2025-12",
         "forecast": 997.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "068270",
@@ -8416,8 +8780,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 220500,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 221500,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 297500,
@@ -8458,7 +8822,8 @@
         "actualPeriod": "2025-12",
         "forecast": 19104.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "069260",
@@ -8484,8 +8849,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11020,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 10980,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": null,
@@ -8517,7 +8882,8 @@
         "2026-11-23": 23000,
         "2026-11-24": 23000
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "069620",
@@ -8543,8 +8909,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 94400,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 94500,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 171429,
@@ -8585,7 +8951,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1925.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "069960",
@@ -8611,8 +8978,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 85100,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 85500,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 127688,
@@ -8653,7 +9020,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4154.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "071050",
@@ -8679,8 +9047,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 153200,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 152000,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 234667,
@@ -8721,7 +9089,8 @@
         "actualPeriod": "2025-12",
         "forecast": 32274.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "071320",
@@ -8743,8 +9112,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 65100,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 65300,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 108000,
@@ -8785,7 +9154,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4259.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "071970",
@@ -8798,8 +9168,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 36900,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 37300,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 85125,
@@ -8840,7 +9210,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1665.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "073240",
@@ -8853,8 +9224,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 5070,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 5060,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 7611,
@@ -8895,7 +9266,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5747.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "078930",
@@ -8921,8 +9293,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 69400,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 71400,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 117667,
@@ -8963,7 +9335,8 @@
         "actualPeriod": "2025-12",
         "forecast": 55238.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "079550",
@@ -8989,8 +9362,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 431500,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 435000,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 677857,
@@ -9031,7 +9404,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4023.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "081660",
@@ -9071,7 +9445,7 @@
       },
       "quote": {
         "amount": 32950,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 54714,
@@ -9112,6 +9486,21 @@
         "actualPeriod": "2025-12",
         "forecast": 5964.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261014800392": {
+          "receipt": "20261014800392",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014800392",
+          "publishedOn": "2026-10-14",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 960,
+          "recordDate": "2026-10-16",
+          "paymentDate": null,
+          "exDate": "2026-10-15",
+          "lastBuyDate": "2026-10-14",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -9125,8 +9514,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 24950,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 25050,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 65300,
@@ -9167,7 +9556,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1986.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "086280",
@@ -9193,8 +9583,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 208000,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 210500,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 308278,
@@ -9235,7 +9625,8 @@
         "actualPeriod": "2025-12",
         "forecast": 21379.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "086790",
@@ -9274,8 +9665,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 119000,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 118450,
+        "tradedAt": "2026-11-30T13:41:11+09:00"
       },
       "consensus": {
         "amount": 166333,
@@ -9316,6 +9707,21 @@
         "actualPeriod": "2025-12",
         "forecast": 59116.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261023800567": {
+          "receipt": "20261023800567",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023800567",
+          "publishedOn": "2026-10-23",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1165,
+          "recordDate": "2026-11-09",
+          "paymentDate": "2026-11-20",
+          "exDate": "2026-11-06",
+          "lastBuyDate": "2026-11-05",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -9334,8 +9740,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 3695,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 3700,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 5609,
@@ -9376,7 +9782,8 @@
         "actualPeriod": "2025-12",
         "forecast": 11590.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "090430",
@@ -9402,8 +9809,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 137300,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 136900,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 184429,
@@ -9444,7 +9851,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4888.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "093370",
@@ -9457,8 +9865,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 9270,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 9280,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 15000,
@@ -9499,7 +9907,8 @@
         "actualPeriod": "2025-12",
         "forecast": 916.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "096770",
@@ -9517,8 +9926,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 95900,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 96400,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 197909,
@@ -9559,7 +9968,8 @@
         "actualPeriod": "2025-12",
         "forecast": 115417.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "097950",
@@ -9598,8 +10008,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 185200,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 185500,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 275417,
@@ -9640,6 +10050,21 @@
         "actualPeriod": "2025-12",
         "forecast": 11461.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261109800711": {
+          "receipt": "20261109800711",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800711",
+          "publishedOn": "2026-11-09",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1500,
+          "recordDate": "2026-11-30",
+          "paymentDate": null,
+          "exDate": "2026-11-27",
+          "lastBuyDate": "2026-11-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -9666,8 +10091,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 49000,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 49200,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 87800,
@@ -9708,7 +10133,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3844.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "105560",
@@ -9748,7 +10174,7 @@
       },
       "quote": {
         "amount": 145200,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 219380,
@@ -9789,6 +10215,21 @@
         "actualPeriod": "2025-12",
         "forecast": 92629.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261029800391": {
+          "receipt": "20261029800391",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800391",
+          "publishedOn": "2026-10-29",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1167,
+          "recordDate": "2026-11-12",
+          "paymentDate": null,
+          "exDate": "2026-11-11",
+          "lastBuyDate": "2026-11-10",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -9815,8 +10256,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 69750,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 70000,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -9857,7 +10298,8 @@
         "actualPeriod": "2025-12",
         "forecast": 6128.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "112610",
@@ -9883,8 +10325,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40200,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 40450,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 74000,
@@ -9925,7 +10367,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3083.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "120110",
@@ -9951,8 +10394,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 36200,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 36400,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 68800,
@@ -9993,7 +10436,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2453.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "128940",
@@ -10020,7 +10464,7 @@
       },
       "quote": {
         "amount": 501000,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 678750,
@@ -10061,7 +10505,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4952.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "137310",
@@ -10083,8 +10528,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 7190,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 7130,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": null,
@@ -10112,7 +10557,8 @@
         "2026-11-26": 7290,
         "2026-11-27": 7360
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "138040",
@@ -10135,7 +10581,7 @@
       },
       "quote": {
         "amount": 128900,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 154167,
@@ -10176,7 +10622,8 @@
         "actualPeriod": "2025-12",
         "forecast": 27639.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "138930",
@@ -10215,8 +10662,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 12530,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 12500,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 18767,
@@ -10257,6 +10704,21 @@
         "actualPeriod": "2025-12",
         "forecast": 9218.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261110800452": {
+          "receipt": "20261110800452",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800452",
+          "publishedOn": "2026-11-10",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 150,
+          "recordDate": "2026-11-10",
+          "paymentDate": "2026-11-25",
+          "exDate": "2026-11-09",
+          "lastBuyDate": "2026-11-06",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -10283,8 +10745,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15620,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 15560,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 23067,
@@ -10325,7 +10787,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5983.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "139480",
@@ -10351,8 +10814,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 65100,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 64800,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 83273,
@@ -10393,7 +10856,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2233.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "161390",
@@ -10419,8 +10883,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 59100,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 59200,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 85867,
@@ -10461,7 +10925,8 @@
         "actualPeriod": "2025-12",
         "forecast": 22400.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "161890",
@@ -10487,8 +10952,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 127700,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 128600,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 166300,
@@ -10529,7 +10994,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3415.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "175330",
@@ -10568,8 +11034,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 24250,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 24150,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": 37100,
@@ -10610,6 +11076,21 @@
         "actualPeriod": "2025-12",
         "forecast": 10177.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261027800427": {
+          "receipt": "20261027800427",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800427",
+          "publishedOn": "2026-10-27",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 317,
+          "recordDate": "2026-11-11",
+          "paymentDate": "2026-11-25",
+          "exDate": "2026-11-10",
+          "lastBuyDate": "2026-11-09",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -10636,8 +11117,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 266000,
-        "tradedAt": "2026-11-30T12:20:35+09:00"
+        "amount": 272000,
+        "tradedAt": "2026-11-30T13:41:12+09:00"
       },
       "consensus": {
         "amount": null,
@@ -10665,7 +11146,8 @@
         "2026-11-26": 243500,
         "2026-11-27": 253000
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "185750",
@@ -10691,8 +11173,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60000,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 59700,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 84800,
@@ -10733,7 +11215,8 @@
         "actualPeriod": "2025-12",
         "forecast": 780.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "192080",
@@ -10759,8 +11242,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 57100,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 57700,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 80300,
@@ -10801,7 +11284,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2719.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "192820",
@@ -10827,8 +11311,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 315500,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 315000,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 390150,
@@ -10869,7 +11353,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2866.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "204320",
@@ -10895,8 +11380,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 37900,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 38000,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 52474,
@@ -10937,7 +11422,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3381.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "207940",
@@ -10951,7 +11437,7 @@
       },
       "quote": {
         "amount": 1340000,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 1946431,
@@ -10992,7 +11478,8 @@
         "actualPeriod": "2025-12",
         "forecast": 24559.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "241560",
@@ -11031,8 +11518,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 49050,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 49350,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 78429,
@@ -11073,6 +11560,21 @@
         "actualPeriod": "2025-12",
         "forecast": 8248.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261029800687": {
+          "receipt": "20261029800687",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800687",
+          "publishedOn": "2026-10-29",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 400,
+          "recordDate": "2026-11-13",
+          "paymentDate": "2026-11-30",
+          "exDate": "2026-11-12",
+          "lastBuyDate": "2026-11-11",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -11095,8 +11597,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 31450,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 31850,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 45947,
@@ -11137,7 +11639,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2578.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "259960",
@@ -11155,8 +11658,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 207000,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 212000,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 301905,
@@ -11197,7 +11700,8 @@
         "actualPeriod": "2025-12",
         "forecast": 13219.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "267250",
@@ -11236,8 +11740,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 125100,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 126800,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 248500,
@@ -11278,6 +11782,21 @@
         "actualPeriod": "2025-12",
         "forecast": 129257.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261027800433": {
+          "receipt": "20261027800433",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800433",
+          "publishedOn": "2026-10-27",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1300,
+          "recordDate": "2026-11-11",
+          "paymentDate": "2026-12-03",
+          "exDate": "2026-11-10",
+          "lastBuyDate": "2026-11-09",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -11317,8 +11836,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 455500,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 452000,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 837889,
@@ -11359,6 +11878,21 @@
         "actualPeriod": "2025-12",
         "forecast": 11740.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261027800213": {
+          "receipt": "20261027800213",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800213",
+          "publishedOn": "2026-10-27",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 1300,
+          "recordDate": "2026-11-11",
+          "paymentDate": "2026-11-26",
+          "exDate": "2026-11-10",
+          "lastBuyDate": "2026-11-09",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -11385,8 +11919,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 85200,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 86200,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 144000,
@@ -11427,7 +11961,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7453.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "268280",
@@ -11453,8 +11988,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 130000,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 130200,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": null,
@@ -11482,7 +12017,8 @@
         "2026-11-26": 132400,
         "2026-11-27": 128800
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "271560",
@@ -11508,8 +12044,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 112300,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 113100,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 176545,
@@ -11550,7 +12086,8 @@
         "actualPeriod": "2025-12",
         "forecast": 6315.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "272210",
@@ -11576,8 +12113,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 56800,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 57400,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 96563,
@@ -11618,7 +12155,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3170.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "278470",
@@ -11636,8 +12174,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 300000,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 303000,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 459348,
@@ -11678,7 +12216,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7227.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "280360",
@@ -11704,8 +12243,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 126100,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 125700,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 176786,
@@ -11746,7 +12285,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2220.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "282330",
@@ -11772,8 +12312,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 133200,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 133500,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 188625,
@@ -11814,7 +12354,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2972.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "285130",
@@ -11840,8 +12381,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 41900,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 41700,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 64000,
@@ -11882,7 +12423,8 @@
         "actualPeriod": "2025-12",
         "forecast": 452.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "298020",
@@ -11908,8 +12450,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 267500,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 266500,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 428000,
@@ -11950,7 +12492,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5109.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "298040",
@@ -11976,8 +12519,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1875000,
-        "tradedAt": "2026-11-30T12:20:36+09:00"
+        "amount": 1881000,
+        "tradedAt": "2026-11-30T13:41:13+09:00"
       },
       "consensus": {
         "amount": 3441176,
@@ -12018,7 +12561,8 @@
         "actualPeriod": "2025-12",
         "forecast": 10657.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "298050",
@@ -12044,8 +12588,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 166600,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 166800,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 219286,
@@ -12086,7 +12630,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2196.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "300720",
@@ -12112,8 +12657,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15320,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 15460,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 20000,
@@ -12154,7 +12699,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1510.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "302440",
@@ -12167,8 +12713,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40250,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 40050,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 52000,
@@ -12209,7 +12755,8 @@
         "actualPeriod": "2025-12",
         "forecast": -1480.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "307950",
@@ -12235,8 +12782,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 386500,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 392500,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 468750,
@@ -12277,7 +12824,8 @@
         "actualPeriod": "2025-12",
         "forecast": 2800.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "316140",
@@ -12316,8 +12864,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 31250,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 31150,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 43524,
@@ -12358,6 +12906,21 @@
         "actualPeriod": "2025-12",
         "forecast": 43787.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261023800653": {
+          "receipt": "20261023800653",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023800653",
+          "publishedOn": "2026-10-23",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 220,
+          "recordDate": "2026-11-10",
+          "paymentDate": "2026-11-30",
+          "exDate": "2026-11-09",
+          "lastBuyDate": "2026-11-06",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -12384,8 +12947,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 23250,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 23200,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 27800,
@@ -12426,7 +12989,8 @@
         "actualPeriod": "2025-12",
         "forecast": 7279.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "326030",
@@ -12439,8 +13003,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 97500,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 97800,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 142667,
@@ -12481,7 +13045,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3662.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "329180",
@@ -12503,8 +13068,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 254500,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 255000,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 562522,
@@ -12545,7 +13110,8 @@
         "actualPeriod": "2025-12",
         "forecast": 38605.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "352820",
@@ -12571,8 +13137,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 188800,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 189200,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 264500,
@@ -12613,7 +13179,8 @@
         "actualPeriod": "2025-12",
         "forecast": 3038.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "361610",
@@ -12626,8 +13193,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11170,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 11260,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": null,
@@ -12661,7 +13228,8 @@
         "actualPeriod": "2025-12",
         "forecast": -2189.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "373220",
@@ -12675,7 +13243,7 @@
       },
       "quote": {
         "amount": 319000,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 509952,
@@ -12716,7 +13284,8 @@
         "actualPeriod": "2025-12",
         "forecast": 10766.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "375500",
@@ -12742,8 +13311,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 44850,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 45200,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 82522,
@@ -12784,7 +13353,8 @@
         "actualPeriod": "2025-12",
         "forecast": 5396.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "377300",
@@ -12797,8 +13367,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 34000,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 33900,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 52333,
@@ -12839,7 +13409,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1500.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "383220",
@@ -12865,8 +13436,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 59900,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 60400,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 90875,
@@ -12907,7 +13478,8 @@
         "actualPeriod": "2025-12",
         "forecast": 4768.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "402340",
@@ -12920,8 +13492,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 758000,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 763000,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 1435714,
@@ -12962,7 +13534,8 @@
         "actualPeriod": "2025-12",
         "forecast": 509607.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "443060",
@@ -13001,8 +13574,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 190000,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 190900,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 293538,
@@ -13043,6 +13616,21 @@
         "actualPeriod": "2025-12",
         "forecast": 3976.0,
         "forecastPeriod": "2026-12"
+      },
+      "recordHistory": {
+        "20261026800310": {
+          "receipt": "20261026800310",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026800310",
+          "publishedOn": "2026-10-26",
+          "checkedOn": "2026-11-23",
+          "period": "분기배당",
+          "amount": 900,
+          "recordDate": "2026-11-10",
+          "paymentDate": "2026-11-24",
+          "exDate": "2026-11-09",
+          "lastBuyDate": "2026-11-06",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
       }
     },
     {
@@ -13056,8 +13644,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 28650,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 28700,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13085,7 +13673,8 @@
         "2026-11-26": 25400,
         "2026-11-27": 27950
       },
-      "annualOperatingProfit": null
+      "annualOperatingProfit": null,
+      "recordHistory": {}
     },
     {
       "code": "454910",
@@ -13098,8 +13687,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 56200,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 56600,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 65333,
@@ -13140,7 +13729,8 @@
         "actualPeriod": "2025-12",
         "forecast": -536.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "456040",
@@ -13162,8 +13752,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 49900,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 49950,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": 90500,
@@ -13204,7 +13794,8 @@
         "actualPeriod": "2025-12",
         "forecast": 1138.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "457190",
@@ -13217,8 +13808,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 88300,
-        "tradedAt": "2026-11-30T12:20:37+09:00"
+        "amount": 88900,
+        "tradedAt": "2026-11-30T13:41:14+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13252,7 +13843,8 @@
         "actualPeriod": "2025-12",
         "forecast": 273.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     },
     {
       "code": "483650",
@@ -13278,8 +13870,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 138000,
-        "tradedAt": "2026-11-30T12:20:38+09:00"
+        "amount": 138100,
+        "tradedAt": "2026-11-30T13:41:15+09:00"
       },
       "consensus": {
         "amount": 229737,
@@ -13320,14 +13912,15 @@
         "actualPeriod": "2025-12",
         "forecast": 1657.0,
         "forecastPeriod": "2026-12"
-      }
+      },
+      "recordHistory": {}
     }
   ],
   "membershipDate": "2026-11-30",
-  "updatedAt": "2026-11-30T12:26:46+09:00",
+  "updatedAt": "2026-11-30T13:47:44+09:00",
   "noticesThrough": "2026-11-30",
   "collectionStatus": {
-    "checkedAt": "2026-11-30T12:26:46+09:00",
+    "checkedAt": "2026-11-30T13:47:44+09:00",
     "market": true,
     "publicIR": true,
     "dart": "updated",
