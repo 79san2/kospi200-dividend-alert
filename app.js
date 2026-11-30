@@ -113,6 +113,15 @@ function marketValues(stock) {
   return {price, target, upside};
 }
 
+function historicalDividendYield(stock) {
+  const annual = stock.annual;
+  const latest = annual?.history?.[0];
+  const price = marketValues(stock).price;
+  const amount = Number(latest?.amount);
+  if (stock.quoteDelayed || !price || !Number.isFinite(amount) || amount <= 0 || !Number.isInteger(Number(latest?.year))) return null;
+  return {percent: amount / price * 100, year: latest.year, checkedOn: annual.checkedOn || "확인 대기"};
+}
+
 function marketDetails(stock, upside) {
   const q = stock.quote, c = stock.consensus;
   const traded = q?.tradedAt?.replace("T", " ").slice(0, 16);
@@ -122,7 +131,7 @@ function marketDetails(stock, upside) {
     ${line(c?.asOf ? "평균 목표주가 집계일" : "목표주가 확인일", (c?.asOf || c?.checkedOn || "확인 대기") + (stock.consensusDelayed ? " · 갱신 지연" : ""))}
     ${upside == null ? "" : line("현재가 대비 목표주가", (upside > 0 ? "+" : "") + upside.toFixed(1) + "%")}
     ${stock.changeRate == null ? "" : line("등락률", stock.changeRate)}
-    ${(() => { const amount = Number(stock.annual?.history?.[0]?.amount); const price = marketValues(stock).price; return price && Number.isFinite(amount) && amount > 0 ? line("최근 연간 배당금 / 현재가 (과거 실적 기준)", (amount / price * 100).toFixed(2) + "% · " + stock.annual.history[0].year + "년") : ""; })()}
+    ${(() => { const historical = historicalDividendYield(stock); return historical ? line("최근 연간 배당금 / 현재가 (과거 실적 기준)", historical.percent.toFixed(2) + "% · " + historical.year + "년 배당 · 확인 " + historical.checkedOn) : ""; })()}
     </dl><p class="sources">${sourceLink(url, "네이버페이 증권에서 확인")}</p></section>`;
 }
 
@@ -315,12 +324,7 @@ function render() {
         const order = (da >= today ? da : "9999").localeCompare(db >= today ? db : "9999") || db.localeCompare(da);
         if (order) return order;
       } else if (sort.value === "yield") {
-        const dividendYield = s => {
-          const price = marketValues(s).price;
-          const latest = s.annual?.history?.[0];
-          const amount = Number(latest?.amount);
-          return price && Number.isFinite(amount) && amount > 0 && !s.quoteDelayed ? amount / price : -Infinity;
-        };
+        const dividendYield = s => historicalDividendYield(s)?.percent ?? -Infinity;
         const order = dividendYield(b) - dividendYield(a);
         if (order) return order;
       } else if (sort.value === "upside") {
