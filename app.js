@@ -461,7 +461,11 @@ async function loadStocks() {
     const health = document.getElementById("collection-health");
     if (health && status) {
       health.hidden = false;
-      health.textContent = "수집 점검 " + (status.checkedAt || "").slice(0,16).replace("T"," ") + " · 시세 " + status.quotes + "/" + stocks.length + " · 목표주가 " + status.targets + "/" + stocks.length + " · 배당 공시 " + (status.dart === "updated" ? "조회 성공" : status.dart === "notConfigured" ? "인증키 미등록" : "갱신 실패") + " · 공시 확인 범위 " + (status.noticesThrough || "미확인");
+      const checkedDay = typeof status.checkedAt === "string" ? status.checkedAt.slice(0,10) : "";
+      const todayKst = koreaDate.format(new Date());
+      const elapsedDays = /^\d{4}-\d{2}-\d{2}$/.test(checkedDay) ? Math.floor((Date.parse(todayKst + "T00:00:00Z") - Date.parse(checkedDay + "T00:00:00Z")) / dayMs) : null;
+      const freshness = elapsedDays === null ? " · 수집 시점 미확인" : elapsedDays > 2 ? " · ⚠ " + elapsedDays + "일 전 자료 (최신 갱신 확인 필요)" : "";
+      health.textContent = "수집 점검 " + (status.checkedAt || "").slice(0,16).replace("T"," ") + " · 시세 " + status.quotes + "/" + stocks.length + " · 목표주가 " + status.targets + "/" + stocks.length + " · 배당 공시 " + (status.dart === "updated" ? "조회 성공" : status.dart === "notConfigured" ? "인증키 미등록" : "갱신 실패") + " · 공시 확인 범위 " + (status.noticesThrough || "미확인") + freshness;
     }
     render();
   }));
