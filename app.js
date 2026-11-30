@@ -311,8 +311,12 @@ function investmentSignalSection(stock) {
     ${line("평균 목표주가 변화", signals.targetChange === null ? "최근 변경 자료 확인 대기" : percentage(signals.targetChange) + " · " + signals.targetFrom + " → " + signals.targetTo)}
     ${line("현금배당 근거", signals.dividend ? "확인" : "확인 대기")}
     ${line("주주환원 관련 공시", (stock.shareholderNotices || []).length ? stock.shareholderNotices.length + "건 제목 확인 · 내용 및 실제 실행 여부 미검증" : shareholderCollectionStatus === "updated" ? "조회 완료 · 해당 기간 관련 공시 없음" : shareholderCollectionStatus === "quotaExceeded" ? "OpenDART 요청 한도 초과 · 수집 미완료" : shareholderCollectionStatus === "failed" ? "공시 조회 실패 · 재시도 대기" : "최근 공시 수집 대기")}</dl>
-    ${(stock.shareholderNotices || []).slice(0, 6).map(item =>
-      '<p class="sources">' + escapeHTML(item.date || "") + ' · ' + escapeHTML(item.category || "") + ' · ' + sourceLink(item.source, item.title || "공시 원문") + '</p>').join("")}
+    ${["자사주 취득 관련 공시", "자사주 소각 관련 공시", "배당정책 관련 공시"].map(category => {
+      const items = (stock.shareholderNotices || []).filter(item => item.category === category).slice(0, 4);
+      return items.length ? '<h4>' + escapeHTML(category) + ' (' + items.length + '건 표시)</h4>' +
+        items.map(item => '<p class="sources">' + escapeHTML(item.date || "") + ' · ' +
+          sourceLink(item.source, item.title || "공시 원문") + '</p>').join("") : "";
+    }).join("")}
     <p class="caption">공시 제목에 나타난 주주환원 관련 정보만 수집합니다. 실제 매입·소각 완료 또는 배당 확대를 의미하지 않습니다.</p>
     <p class="caption">영업이익은 확정치 대비 추정치 비교입니다. 목표주가 변화는 수집된 평균값의 변화이며 개별 증권사 상향을 의미하지 않습니다. 배당 이력만으로 주주환원 확대를 판단하지 않습니다.</p>
     <p class="sources">${p?.checkedOn ? "실적 조회 " + escapeHTML(p.checkedOn) + " · " : ""}${sourceLink("https://finance.naver.com/item/main.naver?code=" + encodeURIComponent(stock.code), "실적·컨센서스 자료")}</p>
