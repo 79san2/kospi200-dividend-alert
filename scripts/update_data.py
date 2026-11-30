@@ -14,7 +14,7 @@ import exchange_calendars
 from stock_prices import refresh_prices
 
 from market_data import (MASTER, RECEIPT, annual_data, cash_notices, corp_codes, decision_data,
-                         read_members, read_url)
+                         read_members, read_url, shareholder_return_notices)
 
 DATA = Path(__file__).resolve().parents[1] / "data/stocks.json"
 ROSTER = DATA.with_name("kospi200.json")
@@ -213,6 +213,18 @@ def backfill_dividend_history(key, today, stocks, data):
     print(f"과거 공시 {start}~{cursor} · 이력 추가 {added}개 · 확인 대기 {failed}개")
 
 
+def refresh_shareholder_notices(key, today, stocks, data):
+    start = today - timedelta(days=100)
+    notices = shareholder_return_notices(key, stocks, start, today)
+    for code, stock in stocks.items():
+        history = {item["receipt"]: item for item in stock.get("shareholderNotices", []) if item.get("receipt")}
+        for item in notices.get(code, []):
+            history[item["receipt"]] = item
+        stock["shareholderNotices"] = sorted(history.values(), key=lambda item: item["receipt"], reverse=True)[:30]
+    data["shareholderNoticesThrough"] = today.isoformat()
+    print(f"주주환원 공시 목록 조회 완료 · {sum(len(items) for items in notices.values())}건")
+
+
 def main():
     key = os.environ.get("OPENDART_API_KEY")
     today = datetime.now(ZoneInfo("Asia/Seoul")).date()
@@ -242,6 +254,11 @@ def main():
             print(f"::warning::OpenDART 갱신 실패 · 다른 자료 유지 ({safe_error(err)})")
     else:
         print("::warning::OpenDART 인증키 미설정 · 배당자료 이전 확인일 유지")
+    if key:
+        try:
+            refresh_shareholder_notices(key, today, stocks, data)
+        except Exception as err:
+            print(f"::warning::주주환원 공시 목록 수집 지연 · 기존 자료 유지 ({safe_error(err)})")
     if key and dividends_ok and not data.get("historyBackfillComplete"):
         try:
             backfill_dividend_history(key, today, stocks, data)
