@@ -309,7 +309,10 @@ function investmentSignalSection(stock) {
     ${line("영업이익 개선 전망", signals.growth === null ? "비교 가능한 최신 자료 부족" : percentage(signals.growth) + (signals.profitUp ? " · 개선 예상" : " · 개선 조건 미충족"))}
     ${line("평균 목표주가 변화", signals.targetChange === null ? "최근 변경 자료 확인 대기" : percentage(signals.targetChange) + " · " + signals.targetFrom + " → " + signals.targetTo)}
     ${line("현금배당 근거", signals.dividend ? "확인" : "확인 대기")}
-    ${line("자사주 매입·소각 확대", "공식 공시 자동 판정 미구현")}</dl>
+    ${line("주주환원 관련 공시", (stock.shareholderNotices || []).length ? stock.shareholderNotices.length + "건 제목 확인 · 내용 및 실제 실행 여부 미검증" : "최근 공시 수집 대기")}</dl>
+    ${(stock.shareholderNotices || []).slice(0, 6).map(item =>
+      '<p class="sources">' + escapeHTML(item.date || "") + ' · ' + escapeHTML(item.category || "") + ' · ' + sourceLink(item.source, item.title || "공시 원문") + '</p>').join("")}
+    <p class="caption">공시 제목에 나타난 주주환원 관련 정보만 수집합니다. 실제 매입·소각 완료 또는 배당 확대를 의미하지 않습니다.</p>
     <p class="caption">영업이익은 확정치 대비 추정치 비교입니다. 목표주가 변화는 수집된 평균값의 변화이며 개별 증권사 상향을 의미하지 않습니다. 배당 이력만으로 주주환원 확대를 판단하지 않습니다.</p>
     <p class="sources">${p?.checkedOn ? "실적 조회 " + escapeHTML(p.checkedOn) + " · " : ""}${sourceLink("https://finance.naver.com/item/main.naver?code=" + encodeURIComponent(stock.code), "실적·컨센서스 자료")}</p>
   </section>`;
