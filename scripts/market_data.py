@@ -103,7 +103,7 @@ def shareholder_return_notices(key, tickers, start, end):
     while True:
         res = dart_json("list.json", key, page_no=page, **params)
         for row in res.get("list", []):
-            title = re.sub(r"[\\s·ㆍ・]", "", row.get("report_nm", ""))
+            title = re.sub(r"[\s·ㆍ・]", "", row.get("report_nm", ""))
             code = row.get("stock_code")
             if code not in tickers or any(x in title for x in ("자회사", "종속회사", "타법인")):
                 continue
