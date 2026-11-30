@@ -248,14 +248,8 @@ def main():
     stocks = {r["code"]: {**old.get(r["code"], {}), **r} for r in roster["stocks"]}
     prices_ok = refresh_prices(stocks, today)
     ir_ok = refresh_public_ir(today, stocks)
-    dividends_ok = False
-    if key:
-        try:
-            dividends_ok = refresh_dividends(key, today, stocks, data)
-        except Exception as err:
-            print(f"::warning::OpenDART 갱신 실패 · 다른 자료 유지 ({safe_error(err)})")
-    else:
-        print("::warning::OpenDART 인증키 미설정 · 배당자료 이전 확인일 유지")
+    # Reserve a small, bounded DART query for shareholder filings before
+    # the much larger annual dividend report refresh.
     if key:
         try:
             refresh_shareholder_notices(key, today, stocks, data)
@@ -263,6 +257,16 @@ def main():
         except Exception as err:
             data["shareholderNoticesStatus"] = "quotaExceeded" if safe_error(err) == "OpenDART 상태 100" else "failed"
             print(f"::warning::주주환원 공시 목록 수집 지연 · 기존 자료 유지 ({safe_error(err)})")
+    dividends_ok = False
+    if key and data.get("shareholderNoticesStatus") != "quotaExceeded":
+        try:
+            dividends_ok = refresh_dividends(key, today, stocks, data)
+        except Exception as err:
+            print(f"::warning::OpenDART 갱신 실패 · 다른 자료 유지 ({safe_error(err)})")
+    elif not key:
+        print("::warning::OpenDART 인증키 미설정 · 배당자료 이전 확인일 유지")
+    else:
+        print("::warning::OpenDART 요청 한도 초과 · 추가 배당 API 요청 생략")
     if not key:
         data["shareholderNoticesStatus"] = "notConfigured"
     if key and dividends_ok and data.get("shareholderNoticesStatus") != "quotaExceeded" and not data.get("historyBackfillComplete"):
