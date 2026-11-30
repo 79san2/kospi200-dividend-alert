@@ -4,11 +4,6 @@ on:
   schedule:
     - cron: "20 0 * * 1-5"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "scripts/*.py"
-      - "scripts/requirements.txt"
 
 concurrency:
   group: dividend-data-update
