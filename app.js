@@ -284,6 +284,37 @@ function priceChart(stock) {
       </tbody></table></details></section>`;
 }
 
+function investmentSignals(stock, today = koreaDate.format(new Date())) {
+  const result = outlook(stock, today);
+  const p = stock.annualOperatingProfit;
+  const growth = result.comparable && p.actual > 0 ? (p.forecast / p.actual - 1) * 100 : null;
+  const entries = Object.entries(stock.targetHistory || {})
+    .filter(([day, value]) => /^\d{4}-\d{2}-\d{2}$/.test(day) && Number.isFinite(value) && value > 0)
+    .sort(([a], [b]) => a.localeCompare(b));
+  const last = entries.at(-1), previous = entries.slice(0, -1).reverse().find(([,value]) => last && value !== last[1]);
+  const freshTarget = result.marketReady && last && stock.consensus?.amount === last[1] &&
+    recentDay(last[0], today, 30) && previous && recentDay(previous[0], today, 30);
+  const targetChange = freshTarget ? (last[1] / previous[1] - 1) * 100 : null;
+  return {growth, targetChange, targetFrom: previous?.[0], targetTo: last?.[0],
+    profitUp: growth !== null && growth > 0 && p.forecast > 0,
+    targetUp: targetChange !== null && targetChange > 0,
+    dividend: Boolean(result.dividend), result};
+}
+
+function investmentSignalSection(stock) {
+  const signals = investmentSignals(stock);
+  const p = stock.annualOperatingProfit;
+  const percentage = n => (n > 0 ? "+" : "") + n.toFixed(1) + "%";
+  return `<section><h3>실적·목표주가·주주환원 점검</h3><dl>
+    ${line("영업이익 개선 전망", signals.growth === null ? "비교 가능한 최신 자료 부족" : percentage(signals.growth) + (signals.profitUp ? " · 개선 예상" : " · 개선 조건 미충족"))}
+    ${line("평균 목표주가 변화", signals.targetChange === null ? "최근 변경 자료 확인 대기" : percentage(signals.targetChange) + " · " + signals.targetFrom + " → " + signals.targetTo)}
+    ${line("현금배당 근거", signals.dividend ? "확인" : "확인 대기")}
+    ${line("자사주 매입·소각 확대", "공식 공시 자동 판정 미구현")}</dl>
+    <p class="caption">영업이익은 확정치 대비 추정치 비교입니다. 목표주가 변화는 수집된 평균값의 변화이며 개별 증권사 상향을 의미하지 않습니다. 배당 이력만으로 주주환원 확대를 판단하지 않습니다.</p>
+    <p class="sources">${p?.checkedOn ? "실적 조회 " + escapeHTML(p.checkedOn) + " · " : ""}${sourceLink("https://finance.naver.com/item/main.naver?code=" + encodeURIComponent(stock.code), "실적·컨센서스 자료")}</p>
+  </section>`;
+}
+
 function investmentSection(stock) {
   const {upside} = marketValues(stock);
   const stale = stock.quoteDelayed || stock.consensusDelayed;
@@ -341,7 +372,7 @@ function stockCard(stock, detail = false) {
       <div><dt>평균 목표주가</dt><dd>${targetText}${stock.consensusDelayed && target ? " (이전)" : ""}${bar(target)}</dd></div></dl>
     <a class="toss-link" href="https://www.tossinvest.com/stocks/A${encodeURIComponent(stock.code)}/order"
        target="_blank" rel="noopener noreferrer" aria-label="토스증권에서 보기 · ${name} (새 창)">토스증권에서 보기 <span aria-hidden="true">↗</span></a>
-    <div class="detail">${outlookSection(stock, signal)}${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
+    <div class="detail">${outlookSection(stock, signal)}${investmentSignalSection(stock)}${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
     ${event ? quarterSection(event) : '<p class="caption">확인된 배당 일정 없음</p>'}
     ${recordHistorySection(stock)}${estimatedDividendSection(stock)}
     ${history.length ? annualSection(stock.annual) :
