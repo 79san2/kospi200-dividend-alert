@@ -25,8 +25,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15900,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 15890,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 24250,
@@ -94,8 +94,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 82100,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 81700,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 117500,
@@ -163,8 +163,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 71200,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 71100,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 102273,
@@ -245,8 +245,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 622000,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 625000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 1570000,
@@ -324,8 +324,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40550,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 40300,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 82000,
@@ -393,8 +393,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 19150,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 19110,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 31000,
@@ -463,7 +463,7 @@
       },
       "quote": {
         "amount": 98300,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 155583,
@@ -544,8 +544,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1203000,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 1216000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 2929091,
@@ -627,8 +627,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 27350,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 27550,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": null,
@@ -683,8 +683,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74800,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 74700,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 138174,
@@ -752,8 +752,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 547000,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 546000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 743250,
@@ -821,8 +821,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 73500,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 73600,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 137556,
@@ -890,8 +890,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74400,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 74600,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 166667,
@@ -959,8 +959,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 132000,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 131800,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 161556,
@@ -1028,8 +1028,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 36900,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 36450,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 53300,
@@ -1084,8 +1084,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 18790,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 18760,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 36500,
@@ -1145,8 +1145,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 34950,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 34800,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 55000,
@@ -1208,8 +1208,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 16380,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "amount": 16360,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 35000,
@@ -1278,7 +1278,7 @@
       },
       "quote": {
         "amount": 22400,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 33000,
@@ -1360,7 +1360,7 @@
       },
       "quote": {
         "amount": 190500,
-        "tradedAt": "2026-11-30T13:41:06+09:00"
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1429,8 +1429,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 366000,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 367500,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 601333,
@@ -1498,8 +1498,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 28300,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 28350,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1567,8 +1567,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 134900,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 136000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1637,8 +1637,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 104000,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 103400,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 190000,
@@ -1706,8 +1706,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 17260,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 17250,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1762,8 +1762,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1311000,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 1310000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 1848750,
@@ -1831,8 +1831,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 893000,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 898000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1887,8 +1887,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 31100,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 31050,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 40000,
@@ -1957,7 +1957,7 @@
       },
       "quote": {
         "amount": 93800,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 126818,
@@ -2021,8 +2021,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 180100,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 181100,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 225150,
@@ -2091,7 +2091,7 @@
       },
       "quote": {
         "amount": 32050,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 51600,
@@ -2159,8 +2159,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 27200,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 27300,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 42829,
@@ -2241,8 +2241,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 265000,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 266000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 410941,
@@ -2324,8 +2324,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 345000,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 344500,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 549000,
@@ -2393,8 +2393,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22250,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 22300,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 33250,
@@ -2462,8 +2462,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 103800,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 104200,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 146250,
@@ -2545,7 +2545,7 @@
       },
       "quote": {
         "amount": 280000,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 486250,
@@ -2614,8 +2614,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 8620,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 8670,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": null,
@@ -2683,8 +2683,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 261500,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 261000,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 466111,
@@ -2766,8 +2766,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 161600,
-        "tradedAt": "2026-11-30T13:41:07+09:00"
+        "amount": 160400,
+        "tradedAt": "2026-11-30T14:13:35+09:00"
       },
       "consensus": {
         "amount": 241133,
@@ -2829,8 +2829,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40450,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 40550,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 71000,
@@ -2923,8 +2923,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 187700,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 188300,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 458182,
@@ -3007,7 +3007,7 @@
       },
       "quote": {
         "amount": 25100,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 32700,
@@ -3088,8 +3088,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 31950,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 31400,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 54000,
@@ -3171,8 +3171,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 178900,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 181100,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 362800,
@@ -3240,8 +3240,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 128400,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 128000,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 186667,
@@ -3305,8 +3305,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 463500,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 465000,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 767136,
@@ -3375,7 +3375,7 @@
       },
       "quote": {
         "amount": 81700,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 156000,
@@ -3443,8 +3443,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 25050,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 25000,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 37656,
@@ -3512,8 +3512,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 20900,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 20850,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 33714,
@@ -3581,8 +3581,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 290000,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 289500,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3637,8 +3637,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40800,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 41000,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 69500,
@@ -3706,8 +3706,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74800,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 75300,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 137727,
@@ -3776,7 +3776,7 @@
       },
       "quote": {
         "amount": 9220,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3823,8 +3823,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 38750,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 38650,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 57500,
@@ -3892,8 +3892,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60700,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 59900,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3954,8 +3954,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 908000,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 918000,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 2178947,
@@ -4019,8 +4019,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 30350,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 30400,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 42500,
@@ -4075,8 +4075,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 61000,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 60800,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 83750,
@@ -4140,8 +4140,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 238500,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 239500,
+        "tradedAt": "2026-11-30T14:13:36+09:00"
       },
       "consensus": {
         "amount": 437688,
@@ -4206,7 +4206,7 @@
       },
       "quote": {
         "amount": 21600,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 36923,
@@ -4287,8 +4287,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 164600,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 164750,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": null,
@@ -4357,8 +4357,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 183100,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 183400,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 360000,
@@ -4426,8 +4426,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 129900,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 130700,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 260500,
@@ -4508,8 +4508,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 825000,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 826000,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 1346667,
@@ -4578,8 +4578,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15080,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 15010,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 28333,
@@ -4647,8 +4647,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 100900,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 101600,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 186083,
@@ -4716,8 +4716,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 310500,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 312000,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 728947,
@@ -4785,8 +4785,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 44550,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 44500,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 74154,
@@ -4854,8 +4854,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22650,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 22550,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 26167,
@@ -4923,8 +4923,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 50900,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 50700,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 74308,
@@ -4992,8 +4992,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 95300,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 95200,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 147167,
@@ -5048,8 +5048,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 72200,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 72100,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -5117,8 +5117,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 353500,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 354000,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 591250,
@@ -5186,8 +5186,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 679000,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 677000,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 1219524,
@@ -5242,8 +5242,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 385500,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 381750,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 550000,
@@ -5311,8 +5311,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 102900,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 101900,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 118333,
@@ -5380,8 +5380,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 198400,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 198200,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 318571,
@@ -5450,7 +5450,7 @@
       },
       "quote": {
         "amount": 20250,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": null,
@@ -5501,8 +5501,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 26600,
-        "tradedAt": "2026-11-30T13:41:08+09:00"
+        "amount": 26500,
+        "tradedAt": "2026-11-30T14:13:37+09:00"
       },
       "consensus": {
         "amount": 39333,
@@ -5570,8 +5570,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 81300,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 80900,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 121313,
@@ -5652,8 +5652,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 66800,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 66600,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 123563,
@@ -5748,8 +5748,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 64700,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 64550,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 102500,
@@ -5844,8 +5844,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 13430,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 13440,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 24667,
@@ -5927,8 +5927,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 206000,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 204000,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 285200,
@@ -5989,7 +5989,7 @@
       },
       "quote": {
         "amount": 3175,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 4716,
@@ -6070,8 +6070,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 99000,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 98400,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 140000,
@@ -6134,8 +6134,8 @@
       "name": "한화머시너리앤서비스홀딩스",
       "corpCode": "02042949",
       "quote": {
-        "amount": 7260,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 7380,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": null,
@@ -6190,8 +6190,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22400,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 22350,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 27000,
@@ -6260,7 +6260,7 @@
       },
       "quote": {
         "amount": 77700,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 133385,
@@ -6328,8 +6328,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 18870,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 18770,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 26667,
@@ -6397,8 +6397,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 25550,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 25450,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": null,
@@ -6449,8 +6449,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60950,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 60750,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 82455,
@@ -6518,8 +6518,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 274000,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 275500,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 488000,
@@ -6587,8 +6587,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 5040,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 5010,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 8700,
@@ -6656,8 +6656,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 43800,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 43500,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 56500,
@@ -6725,8 +6725,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 19560,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 19470,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 23045,
@@ -6807,8 +6807,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 44100,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 44050,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 73850,
@@ -6891,7 +6891,7 @@
       },
       "quote": {
         "amount": 14430,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 20350,
@@ -6959,8 +6959,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 259000,
-        "tradedAt": "2026-11-30T13:41:09+09:00"
+        "amount": 258500,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 353643,
@@ -7028,8 +7028,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 174200,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 173300,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 247600,
@@ -7084,8 +7084,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 46400,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 46700,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 100429,
@@ -7140,8 +7140,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 6850,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 6870,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 11333,
@@ -7209,8 +7209,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11330,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 11300,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 15500,
@@ -7278,8 +7278,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 520000,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 523000,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 701818,
@@ -7347,8 +7347,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 13800,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 13770,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 18444,
@@ -7416,8 +7416,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 163500,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 163050,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 292048,
@@ -7485,8 +7485,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 31050,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 31100,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 43421,
@@ -7551,7 +7551,7 @@
       },
       "quote": {
         "amount": 35650,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 49818,
@@ -7619,8 +7619,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 188500,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 187400,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 330750,
@@ -7688,8 +7688,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 258000,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 253000,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 332438,
@@ -7744,8 +7744,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 46250,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 46300,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 93864,
@@ -7813,8 +7813,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 165100,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 166000,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 240000,
@@ -7869,8 +7869,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 10920,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 11000,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 17695,
@@ -7938,8 +7938,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 47650,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 47750,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 88933,
@@ -8007,8 +8007,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 105700,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 105300,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 159130,
@@ -8077,7 +8077,7 @@
       },
       "quote": {
         "amount": 34900,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 51750,
@@ -8145,8 +8145,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 238250,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 237000,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 301563,
@@ -8214,8 +8214,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 223000,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 222500,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 352250,
@@ -8283,8 +8283,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 68000,
-        "tradedAt": "2026-11-30T13:41:10+09:00"
+        "amount": 68400,
+        "tradedAt": "2026-11-30T14:13:38+09:00"
       },
       "consensus": {
         "amount": 134000,
@@ -8365,8 +8365,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 84600,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 84200,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 133550,
@@ -8448,8 +8448,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 114400,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 114300,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 263556,
@@ -8517,8 +8517,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 65900,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 66400,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 157045,
@@ -8586,8 +8586,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 73400,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 73300,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 98538,
@@ -8655,8 +8655,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 153100,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 152700,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 243235,
@@ -8711,8 +8711,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 73600,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 74200,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 163000,
@@ -8780,8 +8780,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 221500,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 222000,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 297500,
@@ -8849,8 +8849,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 10980,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 11000,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": null,
@@ -8909,8 +8909,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 94500,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 94300,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 171429,
@@ -8978,8 +8978,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 85500,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 85800,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 127688,
@@ -9047,8 +9047,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 152000,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 151400,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 234667,
@@ -9112,8 +9112,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 65300,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 65100,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 108000,
@@ -9168,8 +9168,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 37300,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 37100,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 85125,
@@ -9224,8 +9224,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 5060,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 5050,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 7611,
@@ -9294,7 +9294,7 @@
       },
       "quote": {
         "amount": 71400,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 117667,
@@ -9362,8 +9362,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 435000,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 433000,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 677857,
@@ -9444,8 +9444,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 32950,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 32500,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 54714,
@@ -9514,8 +9514,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 25050,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 24850,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 65300,
@@ -9583,8 +9583,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 210500,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 209500,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 308278,
@@ -9665,8 +9665,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 118450,
-        "tradedAt": "2026-11-30T13:41:11+09:00"
+        "amount": 117850,
+        "tradedAt": "2026-11-30T14:13:39+09:00"
       },
       "consensus": {
         "amount": 166333,
@@ -9740,8 +9740,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 3700,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 3705,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 5609,
@@ -9809,8 +9809,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 136900,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 136300,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 184429,
@@ -9865,8 +9865,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 9280,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 9270,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 15000,
@@ -9926,8 +9926,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 96400,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 96800,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 197909,
@@ -10008,8 +10008,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 185500,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 185100,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 275417,
@@ -10091,8 +10091,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 49200,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 49400,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 87800,
@@ -10173,8 +10173,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 145200,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 144600,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 219380,
@@ -10256,8 +10256,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 70000,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 69700,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -10326,7 +10326,7 @@
       },
       "quote": {
         "amount": 40450,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 74000,
@@ -10394,8 +10394,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 36400,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 36300,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 68800,
@@ -10463,8 +10463,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 501000,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 493000,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 678750,
@@ -10528,8 +10528,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 7130,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 6970,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": null,
@@ -10580,8 +10580,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 128900,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 127900,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 154167,
@@ -10662,8 +10662,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 12500,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 12480,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 18767,
@@ -10745,8 +10745,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15560,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 15540,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 23067,
@@ -10814,8 +10814,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 64800,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 64600,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 83273,
@@ -10883,8 +10883,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 59200,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 59100,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 85867,
@@ -10952,8 +10952,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 128600,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 128100,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 166300,
@@ -11034,8 +11034,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 24150,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 24050,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 37100,
@@ -11117,8 +11117,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 272000,
-        "tradedAt": "2026-11-30T13:41:12+09:00"
+        "amount": 271000,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": null,
@@ -11173,8 +11173,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 59700,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 59800,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 84800,
@@ -11243,7 +11243,7 @@
       },
       "quote": {
         "amount": 57700,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 80300,
@@ -11311,8 +11311,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 315000,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 316500,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 390150,
@@ -11380,8 +11380,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 38000,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 37950,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 52474,
@@ -11436,8 +11436,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1340000,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 1338000,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 1946431,
@@ -11518,8 +11518,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 49350,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 49200,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 78429,
@@ -11597,8 +11597,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 31850,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 31650,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 45947,
@@ -11658,8 +11658,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 212000,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 210500,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 301905,
@@ -11740,8 +11740,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 126800,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 126500,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 248500,
@@ -11836,8 +11836,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 452000,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 449500,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 837889,
@@ -11919,8 +11919,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 86200,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 86100,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 144000,
@@ -11989,7 +11989,7 @@
       },
       "quote": {
         "amount": 130200,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": null,
@@ -12044,8 +12044,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 113100,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 112600,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 176545,
@@ -12113,8 +12113,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 57400,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 57300,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 96563,
@@ -12175,7 +12175,7 @@
       },
       "quote": {
         "amount": 303000,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 459348,
@@ -12243,8 +12243,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 125700,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 126300,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 176786,
@@ -12313,7 +12313,7 @@
       },
       "quote": {
         "amount": 133500,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 188625,
@@ -12381,8 +12381,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 41700,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 41500,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 64000,
@@ -12450,8 +12450,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 266500,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 267000,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 428000,
@@ -12519,8 +12519,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1881000,
-        "tradedAt": "2026-11-30T13:41:13+09:00"
+        "amount": 1893000,
+        "tradedAt": "2026-11-30T14:13:40+09:00"
       },
       "consensus": {
         "amount": 3441176,
@@ -12588,8 +12588,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 166800,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 167000,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 219286,
@@ -12658,7 +12658,7 @@
       },
       "quote": {
         "amount": 15460,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 20000,
@@ -12713,8 +12713,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40050,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 40000,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 52000,
@@ -12782,8 +12782,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 392500,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 390500,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 468750,
@@ -12864,8 +12864,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 31150,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 30950,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 43524,
@@ -12947,8 +12947,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 23200,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 23000,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 27800,
@@ -13003,8 +13003,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 97800,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 96700,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 142667,
@@ -13069,7 +13069,7 @@
       },
       "quote": {
         "amount": 255000,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 562522,
@@ -13137,8 +13137,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 189200,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 188000,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 264500,
@@ -13193,8 +13193,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11260,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 11270,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13242,8 +13242,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 319000,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 320500,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 509952,
@@ -13311,8 +13311,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 45200,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 45100,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 82522,
@@ -13367,8 +13367,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 33900,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 33750,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 52333,
@@ -13436,8 +13436,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60400,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 60200,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 90875,
@@ -13492,8 +13492,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 763000,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 773000,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 1435714,
@@ -13574,8 +13574,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 190900,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 190200,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 293538,
@@ -13644,8 +13644,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 28700,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 28750,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13687,8 +13687,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 56600,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 56400,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 65333,
@@ -13752,8 +13752,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 49950,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 50000,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": 90500,
@@ -13808,8 +13808,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 88900,
-        "tradedAt": "2026-11-30T13:41:14+09:00"
+        "amount": 89800,
+        "tradedAt": "2026-11-30T14:13:41+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13870,8 +13870,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 138100,
-        "tradedAt": "2026-11-30T13:41:15+09:00"
+        "amount": 137700,
+        "tradedAt": "2026-11-30T14:13:42+09:00"
       },
       "consensus": {
         "amount": 229737,
@@ -13917,10 +13917,10 @@
     }
   ],
   "membershipDate": "2026-11-30",
-  "updatedAt": "2026-11-30T13:47:44+09:00",
+  "updatedAt": "2026-11-30T14:21:35+09:00",
   "noticesThrough": "2026-11-30",
   "collectionStatus": {
-    "checkedAt": "2026-11-30T13:47:44+09:00",
+    "checkedAt": "2026-11-30T14:21:35+09:00",
     "market": true,
     "publicIR": true,
     "dart": "updated",
@@ -13928,5 +13928,6 @@
     "targets": 180,
     "noticesThrough": "2026-11-30"
   },
-  "expandedNoticesThrough": "2026-11-30"
+  "expandedNoticesThrough": "2026-11-30",
+  "historyNoticesThrough": "2026-11-30"
 }
