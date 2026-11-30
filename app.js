@@ -113,6 +113,62 @@ function marketValues(stock) {
   return {price, target, upside};
 }
 
+function recentDay(day, today, maxAge) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day || "")) return false;
+  const age = (Date.parse(today) - Date.parse(day)) / dayMs;
+  return age >= 0 && age <= maxAge;
+}
+
+function dividendEvidence(stock, today) {
+  const event = visibleEvent(stock);
+  if (!event?.unavailable && event?.amount > 0 && event.source &&
+      (recentDay(event.publishedOn, today, 365) || recentDay(event.recordDate, today, 365))) {
+    return {label: event.period, amount: event.amount, source: event.source};
+  }
+  const annual = stock.annual;
+  const latest = annual?.history?.[0];
+  if (latest?.amount > 0 && latest.year === annual.reportYear && annual.source &&
+      latest.year >= Number(today.slice(0, 4)) - 2 && latest.year <= Number(today.slice(0, 4))) {
+    return {label: latest.year + "년 연간", amount: latest.amount, source: annual.source};
+  }
+  return null;
+}
+
+function outlook(stock, today = koreaDate.format(new Date())) {
+  const p = stock.annualOperatingProfit;
+  const {upside} = marketValues(stock);
+  const dividend = dividendEvidence(stock, today);
+  const monthNumber = value => {
+    if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(value || "")) return NaN;
+    return Number(value.slice(0, 4)) * 12 + Number(value.slice(5));
+  };
+  const forecastMonth = monthNumber(p?.forecastPeriod);
+  const monthsAhead = forecastMonth - monthNumber(today.slice(0, 7));
+  const comparable = p && !stock.earningsDelayed && recentDay(p.checkedOn, today, 7) &&
+    Number.isFinite(p.actual) && Number.isFinite(p.forecast) &&
+    forecastMonth - monthNumber(p.actualPeriod) === 12 && monthsAhead >= -3 && monthsAhead < 12;
+  const marketReady = !stock.quoteDelayed && !stock.consensusDelayed &&
+    recentDay(stock.quote?.tradedAt?.slice(0, 10), today, 7) && recentDay(stock.consensus?.asOf, today, 30) &&
+    stock.quote?.amount > 0 && stock.consensus?.amount > 0 && Number.isFinite(upside);
+  const highlighted = Boolean(dividend && comparable && p.forecast > 0 && p.forecast > p.actual && marketReady && upside > 0);
+  return {dividend, comparable, marketReady, highlighted, upside};
+}
+
+function outlookSection(stock, result) {
+  const {dividend, comparable, marketReady, highlighted, upside} = result;
+  const p = stock.annualOperatingProfit;
+  const source = "https://finance.naver.com/item/main.naver?code=" + encodeURIComponent(stock.code);
+  const profit = comparable ? line(p.actualPeriod + " 결산 영업이익 (확정)", won.format(p.actual) + "억원") +
+    line(p.forecastPeriod + " 결산 영업이익 (추정)", won.format(p.forecast) + "억원") : line("연간 영업이익 비교", "최신 비교 자료 확인 대기");
+  const market = marketReady ? line("현재가 대비 목표주가 상승여력", (upside > 0 ? "+" : "") + upside.toFixed(1) + "%") : line("상승여력", "최신 목표주가·시세 확인 대기");
+  return `<section><h3${highlighted ? ' class="outlook-positive"' : ""}>${highlighted ? "영업이익 개선 전망 · 상승여력" : "배당과 실적 전망"}</h3>
+    <dl>${line("확인된 현금배당", dividend ? dividend.label + " · 주당 " + won.format(dividend.amount) + "원" : "최근 자료 확인 대기")}
+    ${profit}${market}</dl><p class="caption">빨간 종목명은 현금배당 근거가 있고, 연간 영업이익이 전년보다 늘어 흑자를 기록할 전망이며 평균 목표주가가 현재가보다 높은 경우입니다.</p>
+    <p class="sources">${comparable ? "실적 조회 " + escapeHTML(p.checkedOn) + " · " : ""}${sourceLink(source, "기업실적분석·목표주가")}
+    ${dividend ? " · " + sourceLink(dividend.source, "배당 근거") : ""}</p>
+    ${marketReady ? '<p class="caption">목표주가 집계 ' + escapeHTML(stock.consensus.asOf) + ' · 시세 ' + escapeHTML(stock.quote.tradedAt.slice(0, 16).replace("T", " ")) + ' (한국시간)</p>' : ""}</section>`;
+}
+
 function historicalDividendYield(stock) {
   const annual = stock.annual;
   const latest = annual?.history?.[0];
@@ -178,10 +234,11 @@ function investmentSection(stock) {
   const risk = upside == null || stale ? "최신 목표주가·시세 확인 필요" : upside < 0 ? "현재가가 평균 목표주가보다 높음" : "목표주가와 실제 수익률은 다를 수 있음";
   const reports = "https://finance.naver.com/research/company_list.naver?searchType=itemCode&itemCode=" + encodeURIComponent(stock.code);
 
-  return `<section><h3>투자 핵심정보</h3><dl>${line("목표주가 대비 상승여력", upside == null || stale ? "최신 자료 확인 대기" : pct(upside))}${line("최근 종가 변동", change == null || stock.chartDelayed ? "확인 대기" : pct(change) + " (" + days.length + "거래일)")}${line("평균 목표주가 변동", targetChange)}${line("투자 유의사항", risk)}${line("실적·주주환원 분석", "공식 자료 연동 대기")}</dl><p class="caption">목표주가는 전망치이며 상승을 보장하지 않습니다.</p><p class="sources">${sourceLink(url, "기업 실적·투자정보 확인")} · ${sourceLink(reports, "증권사 리포트 검색")}</p></section>`;
+  return `<section><h3>투자 핵심정보</h3><dl>${line("최근 종가 변동", change == null || stock.chartDelayed ? "확인 대기" : pct(change) + " (" + days.length + "거래일)")}${line("평균 목표주가 변동", targetChange)}${line("투자 유의사항", risk)}</dl><p class="sources">${sourceLink(url, "기업 실적·투자정보 확인")} · ${sourceLink(reports, "증권사 리포트 검색")}</p></section>`;
 }
 
 function stockCard(stock, detail = false) {
+  const signal = outlook(stock);
   const event = visibleEvent(stock);
   const {price, target, upside} = marketValues(stock);
   const priceText = price ? won.format(price) + "원" : "확인 대기";
@@ -203,11 +260,12 @@ function stockCard(stock, detail = false) {
       <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></button>`;
   if (!detail) return `<article class="stock" data-code="${code}">${bookmark}
     <a class="stock-link" href="#stock/${code}">
-      <span class="identity"><strong>${name}</strong><small>${code}</small></span>
+      <span class="identity"><strong${signal.highlighted ? ' class="outlook-positive"' : ""}>${name}</strong><small>${code}</small></span>
       <span class="quote"><strong>${amount == null ? "확인 대기" : won.format(amount) + '<small>원</small>'}</strong>
         <small>${escapeHTML(label || (event?.unavailable ? "공시 확인 중" : "주당 배당금"))}</small></span>
       <svg class="icon chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
       <span class="market-preview">
+        ${signal.highlighted ? '<span class="outlook-label">실적 개선 전망 · 상승여력 +' + signal.upside.toFixed(1) + '%</span>' : ""}
         <span>현재가 <b>${priceText}</b>${stock.quoteDelayed && price ? " (이전)" : ""}</span>
         <span>평균 목표주가 <b>${targetText}</b>${stock.consensusDelayed && target ? " (이전)" : ""}</span>
         ${quoteStamp ? '<small>' + escapeHTML(quoteStamp) + ' 시세</small>' : ""}
@@ -218,7 +276,7 @@ function stockCard(stock, detail = false) {
     <div class="ticker">${code}${bookmark}</div>
     <dl class="price-pair"><div><dt>현재가</dt><dd>${priceText}${stock.quoteDelayed && price ? " (이전)" : ""}${bar(price)}</dd></div>
       <div><dt>평균 목표주가</dt><dd>${targetText}${stock.consensusDelayed && target ? " (이전)" : ""}${bar(target)}</dd></div></dl>
-    <div class="detail">${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
+    <div class="detail">${outlookSection(stock, signal)}${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
     ${event ? quarterSection(event) : '<p class="caption">확인된 배당 일정 없음</p>'}
     ${history.length ? annualSection(stock.annual) :
       (stock.annual ? '<p class="sources">' + escapeHTML(stock.annual.reportYear) + '년 보통주 주당배당금 확인 대기 · ' + sourceLink(stock.annual.source, "연간 공시") + '</p>' : "")}
@@ -279,6 +337,7 @@ function renderCalendar(upcoming, today, payments) {
 }
 
 function render() {
+  title.classList.remove("outlook-positive");
   backButton.hidden = !selectedCode;
   document.getElementById("count").hidden = Boolean(selectedCode);
   if (selectedCode) {
@@ -288,6 +347,7 @@ function render() {
     for (const id of ["list-tools", "schedule-filter", "more"]) document.getElementById(id).hidden = true;
     const stock = stocks.find(s => s.code === selectedCode);
     title.textContent = stock?.name || "종목 상세";
+    title.classList.toggle("outlook-positive", Boolean(stock && outlook(stock).highlighted));
     document.title = stock ? stock.name + " · 배당 알리미" : "코스피200 배당 알리미";
     const tableOpen = container.querySelector(".stock")?.dataset.code === selectedCode && container.querySelector(".daily-table")?.open;
     container.innerHTML = stock ? stockCard(stock, true) : receivedData ? '<p class="empty">목록에서 찾을 수 없는 종목입니다.</p>' : "";

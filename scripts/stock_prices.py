@@ -66,6 +66,50 @@ def consensus(code, today):
     return {"amount": price(entry["priceTargetMean"]), "asOf": date.fromisoformat(entry["createDate"]).isoformat()}
 
 
+def annual_profit_comparison(payload, code, today):
+    if payload.get("itemCode", code) != code:
+        raise ValueError("실적 종목 불일치")
+    info = payload["financeInfo"]
+    periods = {}
+    for header in info["trTitleList"]:
+        key = header["key"]
+        match = re.search(r"(\d{4})[./-]?(0[1-9]|1[0-2])", str(key))
+        if match and header.get("isConsensus") in ("Y", "N"):
+            periods[tuple(map(int, match.groups()))] = (key, header["isConsensus"])
+    actual_period = max((p for p, (_, kind) in periods.items() if kind == "N"), default=None)
+    if not actual_period:
+        return None
+    year, month = actual_period
+    forecast_period = (year + 1, month)
+    if periods.get(forecast_period, (None, None))[1] != "Y":
+        return None
+    row = next((r for r in info["rowList"] if r.get("title") == "영업이익"), None)
+    if not row:
+        return None
+    comparison = {"checkedOn": today.isoformat()}
+    for label, period in (("actual", actual_period), ("forecast", forecast_period)):
+        key, _ = periods[period]
+        cell = row["columns"].get(key) or {}
+        value = str(cell.get("value", "")).strip().replace(",", "")
+        if not re.fullmatch(r"-?\d+(?:\.\d+)?", value):
+            return None
+        comparison[label] = float(value)
+        comparison[label + "Period"] = f"{period[0]:04d}-{period[1]:02d}"
+    return comparison
+
+
+def update_earnings(stock, today):
+    code = stock["code"]
+    try:
+        payload = fetch_json(STOCK + code + "/finance/annual")
+        result = annual_profit_comparison(payload, code, today)
+        stock["annualOperatingProfit"] = result
+        stock.pop("earningsDelayed", None)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as err:
+        stock["earningsDelayed"] = True
+        logging.warning("%s 연간 실적 갱신 지연 (%s)", code, type(err).__name__)
+
+
 def update_chart(stock, today):
     code = stock["code"]
     try:
@@ -135,6 +179,7 @@ def refresh_prices(stocks, today):
                 logging.warning("%s %s 갱신 지연 (%s)", code, field, type(err).__name__)
 
         update_chart(stock, today)
+        update_earnings(stock, today)
 
     with ThreadPoolExecutor(max_workers=4) as executor:
         list(executor.map(update, codes))
@@ -142,4 +187,6 @@ def refresh_prices(stocks, today):
     checked = sum(not s.get("consensusDelayed") and "consensus" in s for s in stocks.values())
     targets = sum(not s.get("consensusDelayed") and bool(s.get("consensus", {}).get("amount")) for s in stocks.values())
     print(f"주가 {quotes_ok}/{len(codes)} · 평균 목표주가 {targets}개 · 목표주가 조회 완료 {checked}/{len(codes)}")
+    comparisons = sum(bool(s.get("annualOperatingProfit")) and not s.get("earningsDelayed") for s in stocks.values())
+    print(f"연간 영업이익 확정·추정 비교 가능 {comparisons}/{len(codes)}")
     return bool(quotes_ok or checked)

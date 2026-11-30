@@ -70,6 +70,8 @@ button {-webkit-tap-highlight-color:transparent}
 .identity,.quote {display:grid;gap:4px;min-width:0}
 .identity {flex:1}
 .identity strong {font-size:16px;line-height:1.25;letter-spacing:-.05em}
+.outlook-positive,.market-preview .outlook-label {color:#a52030}
+.market-preview .outlook-label {flex-basis:100%;font-weight:700}
 .identity small,.quote>small {font-size:11px;color:var(--sub);line-height:1.2}
 .identity small {letter-spacing:.045em}
 .quote {text-align:right}
