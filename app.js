@@ -9,6 +9,7 @@ const more = document.getElementById("more");
 const pageSize = 15;
 let limit = pageSize;
 let stocks = [];
+let shareholderCollectionStatus = null;
 let receivedData = false;
 let dividendStatus = null;
 let period = "upcoming";
@@ -309,7 +310,7 @@ function investmentSignalSection(stock) {
     ${line("영업이익 개선 전망", signals.growth === null ? "비교 가능한 최신 자료 부족" : percentage(signals.growth) + (signals.profitUp ? " · 개선 예상" : " · 개선 조건 미충족"))}
     ${line("평균 목표주가 변화", signals.targetChange === null ? "최근 변경 자료 확인 대기" : percentage(signals.targetChange) + " · " + signals.targetFrom + " → " + signals.targetTo)}
     ${line("현금배당 근거", signals.dividend ? "확인" : "확인 대기")}
-    ${line("주주환원 관련 공시", (stock.shareholderNotices || []).length ? stock.shareholderNotices.length + "건 제목 확인 · 내용 및 실제 실행 여부 미검증" : "최근 공시 수집 대기")}</dl>
+    ${line("주주환원 관련 공시", (stock.shareholderNotices || []).length ? stock.shareholderNotices.length + "건 제목 확인 · 내용 및 실제 실행 여부 미검증" : shareholderCollectionStatus === "updated" ? "조회 완료 · 해당 기간 관련 공시 없음" : shareholderCollectionStatus === "quotaExceeded" ? "OpenDART 요청 한도 초과 · 수집 미완료" : shareholderCollectionStatus === "failed" ? "공시 조회 실패 · 재시도 대기" : "최근 공시 수집 대기")}</dl>
     ${(stock.shareholderNotices || []).slice(0, 6).map(item =>
       '<p class="sources">' + escapeHTML(item.date || "") + ' · ' + escapeHTML(item.category || "") + ' · ' + sourceLink(item.source, item.title || "공시 원문") + '</p>').join("")}
     <p class="caption">공시 제목에 나타난 주주환원 관련 정보만 수집합니다. 실제 매입·소각 완료 또는 배당 확대를 의미하지 않습니다.</p>
@@ -639,6 +640,7 @@ async function loadStocks() {
     latest = stamp;
     shown = index;
     stocks = data.stocks;
+    shareholderCollectionStatus = data.shareholderNoticesStatus || null;
     receivedData = true;
     updated.textContent = `구성종목 ${stocks.length}개 · 구성 기준 ${data.membershipDate || data.updated || "미확인"} · 배당자료 확인 ${data.updated || "미확인"}`;
     const status = data.collectionStatus;
