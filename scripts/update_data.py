@@ -109,7 +109,7 @@ def refresh_dividends(key, today, stocks, data):
             stock["corpCode"] = mapping[code]
 
     first = today - timedelta(days=85)
-    checkpoint = data.get("expandedNoticesThrough")
+    checkpoint = data.get("historyNoticesThrough")
     start = max(first, date.fromisoformat(checkpoint) - timedelta(days=5)) if checkpoint else first
     notices_ok = False
     try:
@@ -145,8 +145,8 @@ def refresh_dividends(key, today, stocks, data):
         if pending:
             candidates.setdefault(pending["rcept_no"], pending)
         for receipt in sorted(candidates, reverse=True):
-            if receipt <= stock.get("decision", {}).get("receipt", ""):
-                break
+            if receipt in history:
+                continue
             row = candidates[receipt]
             try:
                 event = decision_data(row, today, calendar)
@@ -157,10 +157,10 @@ def refresh_dividends(key, today, stocks, data):
             if event is not None:
                 if event.get("recordDate"):
                     history[receipt] = event
-                stock["decision"] = event
-                if pending and receipt >= pending["rcept_no"]:
+                if receipt > stock.get("decision", {}).get("receipt", ""):
+                    stock["decision"] = event
+                if pending and receipt == pending["rcept_no"]:
                     stock.pop("pendingNotice", None)
-                break
         return checked
 
     with ThreadPoolExecutor(max_workers=4) as executor:
@@ -171,6 +171,7 @@ def refresh_dividends(key, today, stocks, data):
     if notices_ok:
         data["noticesThrough"] = today.isoformat()
         data["expandedNoticesThrough"] = today.isoformat()
+        data["historyNoticesThrough"] = today.isoformat()
     data["updated"] = today.isoformat()
     annual_count = sum(bool(s.get("annual", {}).get("history")) for s in stocks.values())
     dates = sum(bool(s.get("decision", {}).get("recordDate") or s.get("quarter")) for s in stocks.values())
