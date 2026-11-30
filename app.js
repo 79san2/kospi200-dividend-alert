@@ -87,6 +87,19 @@ function quarterSection(q) {
       ${q.tradingSource ? " · " + sourceLink(q.tradingSource, q.receipt ? "매수·배당락일 계산 근거" : "매수일 근거") : ""}</p></section>`;
 }
 
+function recordHistorySection(stock) {
+  const records = Object.values(stock.recordHistory || {})
+    .filter(event => /^\d{4}-\d{2}-\d{2}$/.test(event.recordDate || "") && /^https:\/\//.test(event.source || ""))
+    .sort((a, b) => b.recordDate.localeCompare(a.recordDate));
+  const unique = [...new Map(records.map(event => [event.recordDate + ":" + (event.period || ""), event])).values()].slice(0, 12);
+  if (!unique.length) return "";
+  return `<section><h3>공시로 확인한 배당기준일 이력</h3>
+    <p class="caption">실제 공시를 수집한 범위의 이력이며, 향후 배당 예정일이나 3년 전체 이력을 뜻하지 않습니다.</p>
+    <dl>${unique.map(event => line(event.recordDate, (event.period || "배당") + (event.amount != null ? " · 주당 " + won.format(event.amount) + "원" : " · 배당금 미확정"))).join("")}</dl>
+    <p class="sources">${unique.map(event => sourceLink(event.source, event.recordDate + " 공시")).join(" · ")}</p>
+  </section>`;
+}
+
 function annualSection(annual) {
   const history = annual.history;
   const max = Math.max(1, ...history.map(item => item.amount));
@@ -281,6 +294,7 @@ function stockCard(stock, detail = false) {
        target="_blank" rel="noopener noreferrer" aria-label="토스증권에서 보기 · ${name} (새 창)">토스증권에서 보기 <span aria-hidden="true">↗</span></a>
     <div class="detail">${outlookSection(stock, signal)}${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
     ${event ? quarterSection(event) : '<p class="caption">확인된 배당 일정 없음</p>'}
+    ${recordHistorySection(stock)}
     ${history.length ? annualSection(stock.annual) :
       (stock.annual ? '<p class="sources">' + escapeHTML(stock.annual.reportYear) + '년 보통주 주당배당금 확인 대기 · ' + sourceLink(stock.annual.source, "연간 공시") + '</p>' : "")}
     ${!event && previous.length ? "<dl>" + previous.map(pair => line(...pair)).join("") + "</dl>" : ""}
