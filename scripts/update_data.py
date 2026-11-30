@@ -227,6 +227,27 @@ def refresh_shareholder_notices(key, today, stocks, data):
     print(f"주주환원 공시 {start}~{today} 조회 완료 · {sum(len(items) for items in notices.values())}건")
 
 
+def backfill_shareholder_notices(key, today, stocks, data):
+    """Backfill historical shareholder-return filing titles in bounded windows."""
+    if data.get("shareholderBackfillComplete"):
+        return
+    oldest = today - timedelta(days=365)
+    cursor = date.fromisoformat(data.get("shareholderBackfillCursor", (today - timedelta(days=8)).isoformat()))
+    if cursor < oldest:
+        data["shareholderBackfillComplete"] = True
+        return
+    start = max(oldest, cursor - timedelta(days=13))
+    notices = shareholder_return_notices(key, stocks, start, cursor)
+    for code, stock in stocks.items():
+        saved = {item["receipt"]: item for item in stock.get("shareholderNotices", []) if item.get("receipt")}
+        for item in notices.get(code, []):
+            saved[item["receipt"]] = item
+        stock["shareholderNotices"] = sorted(saved.values(), key=lambda item: item["receipt"], reverse=True)[:100]
+    data["shareholderBackfillCursor"] = (start - timedelta(days=1)).isoformat()
+    data["shareholderBackfillComplete"] = start <= oldest
+    print(f"주주환원 과거 공시 {start}~{cursor} · 신규 {sum(map(len, notices.values()))}건")
+
+
 def main():
     key = os.environ.get("OPENDART_API_KEY")
     today = datetime.now(ZoneInfo("Asia/Seoul")).date()
@@ -269,6 +290,11 @@ def main():
         print("::warning::OpenDART 요청 한도 초과 · 추가 배당 API 요청 생략")
     if not key:
         data["shareholderNoticesStatus"] = "notConfigured"
+    if key and data.get("shareholderNoticesStatus") == "updated" and not data.get("shareholderBackfillComplete"):
+        try:
+            backfill_shareholder_notices(key, today, stocks, data)
+        except Exception as err:
+            print(f"::warning::주주환원 과거 공시 수집 지연 ({safe_error(err)})")
     if key and dividends_ok and data.get("shareholderNoticesStatus") != "quotaExceeded" and not data.get("historyBackfillComplete"):
         try:
             backfill_dividend_history(key, today, stocks, data)
