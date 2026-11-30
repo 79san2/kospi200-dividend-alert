@@ -136,7 +136,8 @@ def refresh_dividends(key, today, stocks, data):
             except Exception as err:
                 print(f"::warning::{code} 연간 공시 갱신 지연 ({safe_error(err)})")
         candidates = {row["rcept_no"]: row for row in notices.get(code, [])}
-        pending = stock.pop("pendingNotice", None)
+        # Keep pending notices until the source document is parsed successfully.
+        pending = stock.get("pendingNotice")
         if pending:
             candidates.setdefault(pending["rcept_no"], pending)
         for receipt in sorted(candidates, reverse=True):
@@ -151,6 +152,8 @@ def refresh_dividends(key, today, stocks, data):
                 break
             if event is not None:
                 stock["decision"] = event
+                if pending and receipt >= pending["rcept_no"]:
+                    stock.pop("pendingNotice", None)
                 break
         return checked
 
