@@ -87,7 +87,7 @@ function quarterSection(q) {
       ${q.tradingSource ? " · " + sourceLink(q.tradingSource, q.receipt ? "매수·배당락일 계산 근거" : "매수일 근거") : ""}</p></section>`;
 }
 
-function estimatedDividendSection(stock) {
+function estimatedDividend(stock) {
   const today = koreaDate.format(new Date());
   const confirmed = visibleEvent(stock);
   const records = Object.values(stock.recordHistory || {})
@@ -120,14 +120,19 @@ function estimatedDividendSection(stock) {
   }
   candidates.sort((a, b) => a.target.localeCompare(b.target));
   const estimate = candidates[0];
+  return estimate || null;
+}
+
+function estimatedDividendSection(stock) {
+  const estimate = estimatedDividend(stock);
+  const confirmed = visibleEvent(stock);
   if (!estimate || (confirmed?.recordDate && confirmed.recordDate === estimate.target)) return "";
   return `<section><h3>예상 배당기준일 · 참고용</h3>
-    <p class="caption">과거 서로 다른 2개 연도 이상에서 같은 달, 날짜 차이 7일 이내의 공시 이력이 확인된 경우만 표시합니다.</p>
-    <p class="amount">${escapeHTML(estimate.target.slice(0,7))} 중순·하순 등 실제 날짜 변동 가능</p>
+    <p class="caption">서로 다른 2개 연도 이상의 비슷한 시기 공시를 근거로 계산한 참고일입니다.</p>
     <dl>${line("과거 날짜를 대입한 참고일", estimate.target)}
     ${line("근거 연도", estimate.evidence.join(", ") + "년")}
     ${line("매수 마감일", "확정 공시 전 계산하지 않음")}</dl>
-    <p class="caption">확정 배당 일정이 아닙니다. 배당정책 변경, 휴장일, 이사회 결정에 따라 달라질 수 있습니다.</p>
+    <p class="caption">확정 일정이 아니며 실제 배당기준일과 달라질 수 있습니다.</p>
   </section>`;
 }
 
@@ -375,7 +380,7 @@ function renderOverview(upcoming, today) {
     <ul class="week" aria-label="매수 마감 주간">${week}</ul></div>`;
 }
 
-function renderCalendar(upcoming, today, payments) {
+function renderCalendar(upcoming, today, payments, estimates) {
   const el = document.getElementById("calendar");
   if (!el) return;
   el.hidden = currentView !== "schedule" || !receivedData;
@@ -386,15 +391,17 @@ function renderCalendar(upcoming, today, payments) {
   const total = new Date(Date.UTC(year,month+1,0)).getUTCDate();
   const counts = new Map();
   for (const item of upcoming) counts.set(item.day,(counts.get(item.day)||0)+1);
+  const estimateCounts = new Map();
+  for (const item of estimates) estimateCounts.set(item.day,(estimateCounts.get(item.day)||0)+1);
   const payCounts = new Map();
   for (const item of payments) payCounts.set(item.day,(payCounts.get(item.day)||0)+1);
   const cells = Array.from({length:first.getUTCDay()},()=>'<span></span>');
   for(let d=1;d<=total;d++){
     const iso = new Date(Date.UTC(year,month,d)).toISOString().slice(0,10);
-    const n = counts.get(iso)||0, p = payCounts.get(iso)||0;
-    cells.push('<button type="button" data-day="'+iso+'" aria-pressed="'+(selectedDay===iso)+'" aria-label="'+iso+' 매수 마감 '+n+'종목, 지급 '+p+'종목" '+(iso<today?'disabled':'')+' class="'+(n?'has-event ':'')+(p?'has-payment ':'')+(iso===today?'today':'')+'"><b>'+d+'</b><small>'+(n?'매수 '+n:'&nbsp;')+'</small><small class="pay-count">'+(p?'지급 '+p:'&nbsp;')+'</small></button>');
+    const n = counts.get(iso)||0, p = payCounts.get(iso)||0, e = estimateCounts.get(iso)||0;
+    cells.push('<button type="button" data-day="'+iso+'" aria-pressed="'+(selectedDay===iso)+'" aria-label="'+iso+' 매수 마감 '+n+'종목, 지급 '+p+'종목" '+(iso<today?'disabled':'')+' class="'+(n?'has-event ':'')+(p?'has-payment ':'')+(e?'has-estimate ':'')+(iso===today?'today':'')+'"><b>'+d+'</b><small>'+(n?'매수 '+n:'&nbsp;')+'</small><small class="pay-count">'+(p?'지급 '+p:e?'예상 '+e:'&nbsp;')+'</small></button>');
   }
-  el.innerHTML = '<div class="cal-head"><button type="button" data-month="-1" aria-label="이전 달" '+(calendarOffset===0?'disabled':'')+'>‹</button><h3>'+year+'년 '+(month+1)+'월</h3><button type="button" data-month="1" aria-label="다음 달" '+(calendarOffset===2?'disabled':'')+'>›</button></div><div class="cal-grid">'+weekdays.map(w=>'<span class="cal-weekday">'+w+'</span>').join('')+cells.join('')+'</div><div class="cal-footer"><span>● 매수 마감 <span class="pay-count">● 지급 예정</span></span><button type="button" data-clear-day aria-pressed="'+(!selectedDay)+'">전체 예정 일정</button></div><p class="caption">확인된 일정만 표시합니다. 예상 일정은 과거 기준일 근거 확보 후 별도 표시합니다.</p>';
+  el.innerHTML = '<div class="cal-head"><button type="button" data-month="-1" aria-label="이전 달" '+(calendarOffset===0?'disabled':'')+'>‹</button><h3>'+year+'년 '+(month+1)+'월</h3><button type="button" data-month="1" aria-label="다음 달" '+(calendarOffset===2?'disabled':'')+'>›</button></div><div class="cal-grid">'+weekdays.map(w=>'<span class="cal-weekday">'+w+'</span>').join('')+cells.join('')+'</div><div class="cal-footer"><span>● 매수 마감 <span class="pay-count">● 지급 예정</span> · ◌ 예상 기준일</span><button type="button" data-clear-day aria-pressed="'+(!selectedDay)+'">전체 예정 일정</button></div><p class="caption">예상 기준일은 과거 공시를 바탕으로 한 참고 날짜이며 매수 마감일이 아닙니다.</p>';
 }
 
 function render() {
@@ -425,7 +432,10 @@ function render() {
   const upcoming = byDate.filter(item => item.day >= today);
   renderOverview(upcoming, today);
   const payments = stocks.map(stock => ({stock,day:visibleEvent(stock)?.paymentDate})).filter(item => /^\d{4}-\d{2}-\d{2}$/.test(item.day || "") && item.day >= today).sort((a,b)=>a.day.localeCompare(b.day));
-  renderCalendar(upcoming, today, payments);
+  const estimates = stocks.map(stock => ({stock, estimate: estimatedDividend(stock)}))
+    .filter(item => item.estimate && visibleEvent(item.stock)?.recordDate !== item.estimate.target)
+    .map(item => ({stock:item.stock, day:item.estimate.target, evidence:item.estimate.evidence}));
+  renderCalendar(upcoming, today, payments, estimates);
   const schedule = currentView === "schedule";
   document.getElementById("main").classList.toggle("schedule-layout", schedule);
   const outlookOnly = location.hash === "#outlook";
@@ -472,8 +482,10 @@ function render() {
   }).join("");
   const empty = keyword && !schedule ? "검색 결과가 없습니다." : outlookOnly ? "현재 조건에 해당하는 빨간 종목이 없습니다." : currentView === "saved" ? "종목 옆 북마크를 누르면 여기에 모입니다." :
     schedule ? (selectedDay ? "선택한 날짜에 확인된 매수 마감 일정이 없습니다." : "새 매수 마감 일정을 기다리고 있습니다.") : "표시할 종목이 없습니다.";
+  const estimateRows = schedule ? estimates.filter(item => !selectedDay || item.day === selectedDay)
+    .map(({stock,day}) => '<div class="payment-row"><strong>예상 배당기준일 · '+escapeHTML(shortDate(day))+' (미확정)</strong>'+stockCard(stock)+'</div>').join("") : "";
   const payRows = schedule ? payments.filter(item => !selectedDay || item.day === selectedDay).map(({stock,day}) => '<div class="payment-row"><strong>'+escapeHTML(shortDate(day))+' · 지급 예정</strong>'+stockCard(stock)+'</div>').join("") : "";
-  container.innerHTML = (rows || (receivedData ? '<p class="empty">' + empty + '</p>' : "")) + (payRows ? '<h3 class="payment-heading">배당금 지급 예정</h3>'+payRows : "");
+  container.innerHTML = (rows || (receivedData ? '<p class="empty">' + empty + '</p>' : "")) + (estimateRows ? '<h3 class="payment-heading">예상 배당기준일 · 참고용</h3>'+estimateRows : "") + (payRows ? '<h3 class="payment-heading">배당금 지급 예정</h3>'+payRows : "");
   if (restoreList && receivedData) {
     const saved = restoreList;
     restoreList = null;
