@@ -259,9 +259,13 @@ def main():
     if key:
         try:
             refresh_shareholder_notices(key, today, stocks, data)
+            data["shareholderNoticesStatus"] = "updated"
         except Exception as err:
+            data["shareholderNoticesStatus"] = "quotaExceeded" if safe_error(err) == "OpenDART 상태 100" else "failed"
             print(f"::warning::주주환원 공시 목록 수집 지연 · 기존 자료 유지 ({safe_error(err)})")
-    if key and dividends_ok and not data.get("historyBackfillComplete"):
+    if not key:
+        data["shareholderNoticesStatus"] = "notConfigured"
+    if key and dividends_ok and data.get("shareholderNoticesStatus") != "quotaExceeded" and not data.get("historyBackfillComplete"):
         try:
             backfill_dividend_history(key, today, stocks, data)
         except Exception as err:
