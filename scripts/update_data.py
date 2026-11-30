@@ -180,6 +180,39 @@ def refresh_dividends(key, today, stocks, data):
     return True
 
 
+def backfill_dividend_history(key, today, stocks, data):
+    """Process one bounded historical filing window per successful daily run."""
+    oldest = today - timedelta(days=1096)
+    cursor = date.fromisoformat(data.get("historyBackfillCursor", (today - timedelta(days=86)).isoformat()))
+    if cursor < oldest:
+        data["historyBackfillComplete"] = True
+        return
+    start = max(oldest, cursor - timedelta(days=44))
+    notices = cash_notices(key, stocks, start, cursor)
+    calendar = exchange_calendars.get_calendar("XKRX")
+    added = 0
+    failed = 0
+    for code, rows in notices.items():
+        history = stocks[code].setdefault("recordHistory", {})
+        for row in rows:
+            receipt = row["rcept_no"]
+            if receipt in history:
+                continue
+            try:
+                event = decision_data(row, today, calendar)
+                if event and event.get("recordDate"):
+                    history[receipt] = event
+                    added += 1
+            except Exception as err:
+                failed += 1
+                print(f"::warning::과거 배당 공시 파싱 대기 {code} ({safe_error(err)})")
+    # Do not skip a window with unparsed filings: retry on the next run.
+    if failed == 0:
+        data["historyBackfillCursor"] = (start - timedelta(days=1)).isoformat()
+        data["historyBackfillComplete"] = start <= oldest
+    print(f"과거 공시 {start}~{cursor} · 이력 추가 {added}개 · 확인 대기 {failed}개")
+
+
 def main():
     key = os.environ.get("OPENDART_API_KEY")
     today = datetime.now(ZoneInfo("Asia/Seoul")).date()
@@ -209,6 +242,11 @@ def main():
             print(f"::warning::OpenDART 갱신 실패 · 다른 자료 유지 ({safe_error(err)})")
     else:
         print("::warning::OpenDART 인증키 미설정 · 배당자료 이전 확인일 유지")
+    if key and dividends_ok and not data.get("historyBackfillComplete"):
+        try:
+            backfill_dividend_history(key, today, stocks, data)
+        except Exception as err:
+            print(f"::warning::과거 배당 공시 수집 지연 · 다음 실행에서 재시도 ({safe_error(err)})")
     if not (prices_ok or dividends_ok or ir_ok):
         print("::warning::자료 수집 실패 · 이전 자료 유지")
     data["collectionStatus"] = {
