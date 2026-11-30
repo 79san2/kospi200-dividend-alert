@@ -145,6 +145,8 @@ button {-webkit-tap-highlight-color:transparent}
 .detail-stock {border:0}
 .ticker {display:flex;align-items:center;justify-content:space-between;min-height:42px;font-size:13px;color:var(--sub);letter-spacing:.04em}
 .ticker .bookmark {position:static}
+.toss-link {display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 15px;margin-bottom:4px;border:1px solid #b7cbe7;border-radius:12px;background:#edf4ff;color:#164f98;text-decoration:none;font-size:14px;font-weight:650}
+.toss-link:hover,.toss-link:focus-visible {background:#dceaff}
 .price-pair {display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 14px}
 .price-pair div {border-radius:12px;padding:13px 12px;background:#eef4ee}
 .price-pair dt {color:var(--sub);font-size:12px}

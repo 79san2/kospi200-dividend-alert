@@ -277,6 +277,8 @@ function stockCard(stock, detail = false) {
     <div class="ticker">${code}${bookmark}</div>
     <dl class="price-pair"><div><dt>현재가</dt><dd>${priceText}${stock.quoteDelayed && price ? " (이전)" : ""}${bar(price)}</dd></div>
       <div><dt>평균 목표주가</dt><dd>${targetText}${stock.consensusDelayed && target ? " (이전)" : ""}${bar(target)}</dd></div></dl>
+    <a class="toss-link" href="https://www.tossinvest.com/stocks/A${encodeURIComponent(stock.code)}/order"
+       target="_blank" rel="noopener noreferrer" aria-label="토스증권에서 보기 · ${name} (새 창)">토스증권에서 보기 <span aria-hidden="true">↗</span></a>
     <div class="detail">${outlookSection(stock, signal)}${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
     ${event ? quarterSection(event) : '<p class="caption">확인된 배당 일정 없음</p>'}
     ${history.length ? annualSection(stock.annual) :
