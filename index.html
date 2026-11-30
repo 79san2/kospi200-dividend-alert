@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#173b32">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" href="icons/dividend-192.png">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -42,6 +42,7 @@
         <button type="button" data-period="upcoming" aria-pressed="true">다가오는 일정</button>
       </div>
       <div id="list-tools" hidden>
+        <button type="button" id="outlook-filter" aria-pressed="false" aria-controls="stocks" hidden>빨간 종목만</button>
         <label class="search-field"><svg class="icon"><use href="#i-search"/></svg><input id="search" type="search" aria-label="종목 검색" placeholder="종목명 또는 코드 검색" autocomplete="off"></label>
         <label class="sort-field">정렬 <select id="sort" aria-label="종목 정렬">
           <option value="deadline">매수 마감 가까운 순</option>
@@ -57,7 +58,7 @@
     </section>
     <p id="feedback" role="status" class="sr-only"></p>
   </main>
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
   <script src="install.js"></script>
 </body>
 </html>

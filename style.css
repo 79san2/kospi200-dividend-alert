@@ -104,6 +104,10 @@ button {-webkit-tap-highlight-color:transparent}
 .track i {display:block;height:100%;background:#4b8563;border-radius:4px}
 .updated {margin:18px 0 0;line-height:1.5;letter-spacing:-.02em}
 #list-tools {margin:17px 0 2px}
+#outlook-filter {display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:0 0 10px;padding:0 14px;border:1px solid #d3c1c3;border-radius:12px;background:var(--paper);color:var(--ink);font-size:14px;font-weight:650}
+#outlook-filter::before {content:"";width:8px;height:8px;border-radius:50%;background:#a52030}
+#outlook-filter[aria-pressed=true] {background:#a52030;border-color:#a52030;color:white}
+#outlook-filter[aria-pressed=true]::before {background:white}
 .search-field {display:flex;align-items:center;gap:9px;background:#f3f6f1;border:1px solid var(--line);padding:0 14px;color:var(--sub);border-radius:13px}
 .search-field:focus-within {outline:2px solid var(--green);outline-offset:1px}
 .search-field input {width:100%;border:0;background:transparent;color:var(--ink);min-height:46px;outline:none;font-size:16px}

@@ -1,5 +1,6 @@
 const search = document.getElementById("search");
 const sort = document.getElementById("sort");
+const outlookFilter = document.getElementById("outlook-filter");
 const container = document.getElementById("stocks");
 const updated = document.getElementById("updated");
 const won = new Intl.NumberFormat("ko-KR");
@@ -367,7 +368,10 @@ function render() {
   renderCalendar(upcoming, today, payments);
   const schedule = currentView === "schedule";
   document.getElementById("main").classList.toggle("schedule-layout", schedule);
-  document.getElementById("view-title").textContent = viewTitles[currentView];
+  const outlookOnly = location.hash === "#outlook";
+  title.textContent = outlookOnly ? "빨간 종목" : viewTitles[currentView];
+  outlookFilter.hidden = currentView !== "all";
+  outlookFilter.setAttribute("aria-pressed", String(outlookOnly));
   document.getElementById("schedule-filter").hidden = true;
   document.getElementById("list-tools").hidden = schedule;
   let list;
@@ -377,7 +381,8 @@ function render() {
     list = dated.map(item => item.stock);
   } else {
     list = stocks.filter(stock => (currentView !== "saved" || favorites.has(stock.code)) &&
-      (stock.name.toLowerCase().includes(keyword) || stock.code.toLowerCase().includes(keyword)));
+      (stock.name.toLowerCase().includes(keyword) || stock.code.toLowerCase().includes(keyword)) &&
+      (!outlookOnly || outlook(stock, today).highlighted));
     list.sort((a,b) => {
       if (sort.value === "deadline") {
         const da = visibleEvent(a)?.lastBuyDate || "", db = visibleEvent(b)?.lastBuyDate || "";
@@ -405,7 +410,7 @@ function render() {
     lastDay = day;
     return heading + stockCard(stock);
   }).join("");
-  const empty = keyword && !schedule ? "검색 결과가 없습니다." : currentView === "saved" ? "종목 옆 북마크를 누르면 여기에 모입니다." :
+  const empty = keyword && !schedule ? "검색 결과가 없습니다." : outlookOnly ? "현재 조건에 해당하는 빨간 종목이 없습니다." : currentView === "saved" ? "종목 옆 북마크를 누르면 여기에 모입니다." :
     schedule ? (selectedDay ? "선택한 날짜에 확인된 매수 마감 일정이 없습니다." : "새 매수 마감 일정을 기다리고 있습니다.") : "표시할 종목이 없습니다.";
   const payRows = schedule ? payments.filter(item => !selectedDay || item.day === selectedDay).map(({stock,day}) => '<div class="payment-row"><strong>'+escapeHTML(shortDate(day))+' · 지급 예정</strong>'+stockCard(stock)+'</div>').join("") : "";
   container.innerHTML = (rows || (receivedData ? '<p class="empty">' + empty + '</p>' : "")) + (payRows ? '<h3 class="payment-heading">배당금 지급 예정</h3>'+payRows : "");
@@ -418,7 +423,7 @@ function render() {
 }
 
 function selectView() {
-  const hash = location.hash.slice(1);
+  const hash = location.hash === "#outlook" ? "all" : location.hash.slice(1);
   selectedCode = /^stock\/([A-Z0-9]{6})$/.exec(hash)?.[1] || "";
   currentView = selectedCode ? "stock" : Object.hasOwn(viewTitles, hash) ? hash : "schedule";
   restoreList = currentView === history.state?.list?.view ? history.state.list : null;
@@ -442,7 +447,7 @@ function selectView() {
 }
 
 function navigate(view) {
-  if (currentView === view) return;
+  if (currentView === view && location.hash !== "#outlook") return;
   history.pushState(null, "", "#" + view);
   selectView();
 }
@@ -552,6 +557,12 @@ function resetList() {
 }
 search.addEventListener("input", resetList);
 sort.addEventListener("change", resetList);
+outlookFilter.addEventListener("click", () => {
+  const nextHash = location.hash === "#outlook" ? "#all" : "#outlook";
+  history.replaceState(null, "", nextHash);
+  restoreList = null;
+  resetList();
+});
 more.addEventListener("click", () => {
   limit += pageSize;
   render();
