@@ -25,8 +25,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15890,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 15910,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 24250,
@@ -95,7 +95,7 @@
       },
       "quote": {
         "amount": 81700,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 117500,
@@ -164,7 +164,7 @@
       },
       "quote": {
         "amount": 71100,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 102273,
@@ -245,8 +245,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 625000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 627000,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 1570000,
@@ -301,6 +301,19 @@
           "exDate": "2026-11-23",
           "lastBuyDate": "2026-11-20",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260723800798": {
+          "receipt": "20260723800798",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800798",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1000,
+          "recordDate": "2026-08-07",
+          "paymentDate": "2026-08-25",
+          "exDate": "2026-08-06",
+          "lastBuyDate": "2026-08-05",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -325,7 +338,7 @@
       },
       "quote": {
         "amount": 40300,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 82000,
@@ -393,8 +406,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 19110,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 19160,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 31000,
@@ -436,7 +449,21 @@
         "forecast": 4049.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260806800421": {
+          "receipt": "20260806800421",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260806800421",
+          "publishedOn": "2026-08-06",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 330,
+          "recordDate": "2026-08-21",
+          "paymentDate": null,
+          "exDate": "2026-08-20",
+          "lastBuyDate": "2026-08-19",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "000270",
@@ -463,7 +490,7 @@
       },
       "quote": {
         "amount": 98300,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 155583,
@@ -544,8 +571,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1216000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 1217000,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 2929091,
@@ -600,6 +627,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260807800589": {
+          "receipt": "20260807800589",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807800589",
+          "publishedOn": "2026-08-07",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 375,
+          "recordDate": "2026-08-31",
+          "paymentDate": null,
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -627,8 +667,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 27550,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 27500,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": null,
@@ -683,8 +723,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74700,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 74800,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 138174,
@@ -753,7 +793,7 @@
       },
       "quote": {
         "amount": 546000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 743250,
@@ -821,8 +861,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 73600,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 73500,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 137556,
@@ -890,8 +930,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74600,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 74800,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 166667,
@@ -959,8 +999,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 131800,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 131600,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 161556,
@@ -1028,8 +1068,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 36450,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 36550,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 53300,
@@ -1084,8 +1124,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 18760,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 18840,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 36500,
@@ -1146,7 +1186,7 @@
       },
       "quote": {
         "amount": 34800,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 55000,
@@ -1208,8 +1248,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 16360,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 16390,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 35000,
@@ -1278,7 +1318,7 @@
       },
       "quote": {
         "amount": 22400,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 33000,
@@ -1360,7 +1400,7 @@
       },
       "quote": {
         "amount": 190500,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1429,8 +1469,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 367500,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 367000,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 601333,
@@ -1498,8 +1538,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 28350,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 28450,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1568,7 +1608,7 @@
       },
       "quote": {
         "amount": 136000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1638,7 +1678,7 @@
       },
       "quote": {
         "amount": 103400,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 190000,
@@ -1707,7 +1747,7 @@
       },
       "quote": {
         "amount": 17250,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1762,8 +1802,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1310000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 1316000,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 1848750,
@@ -1805,7 +1845,21 @@
         "forecast": 7334.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260812800659": {
+          "receipt": "20260812800659",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812800659",
+          "publishedOn": "2026-08-12",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 3200,
+          "recordDate": "2026-08-27",
+          "paymentDate": null,
+          "exDate": "2026-08-26",
+          "lastBuyDate": "2026-08-25",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "003240",
@@ -1832,7 +1886,7 @@
       },
       "quote": {
         "amount": 898000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": null,
@@ -1887,8 +1941,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 31050,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 31000,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 40000,
@@ -1956,8 +2010,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 93800,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 93600,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 126818,
@@ -1999,7 +2053,21 @@
         "forecast": 14389.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260827800295": {
+          "receipt": "20260827800295",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260827800295",
+          "publishedOn": "2026-08-27",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 1000,
+          "recordDate": "2026-09-11",
+          "paymentDate": "2026-09-23",
+          "exDate": "2026-09-10",
+          "lastBuyDate": "2026-09-09",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "003670",
@@ -2021,8 +2089,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 181100,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 181500,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 225150,
@@ -2090,8 +2158,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 32050,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 32000,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 51600,
@@ -2159,8 +2227,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 27300,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 27350,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 42829,
@@ -2241,8 +2309,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 266000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 267000,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 410941,
@@ -2297,6 +2365,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260811800237": {
+          "receipt": "20260811800237",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811800237",
+          "publishedOn": "2026-08-11",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1300,
+          "recordDate": "2026-08-31",
+          "paymentDate": "2026-09-18",
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -2325,7 +2406,7 @@
       },
       "quote": {
         "amount": 344500,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 549000,
@@ -2393,8 +2474,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22300,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 22350,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 33250,
@@ -2462,8 +2543,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 104200,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 104700,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 146250,
@@ -2545,7 +2626,7 @@
       },
       "quote": {
         "amount": 280000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 486250,
@@ -2600,6 +2681,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260723800323": {
+          "receipt": "20260723800323",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800323",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 2500,
+          "recordDate": "2026-08-31",
+          "paymentDate": "2026-09-30",
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -2615,7 +2709,7 @@
       },
       "quote": {
         "amount": 8670,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": null,
@@ -2683,8 +2777,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 261000,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 261500,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 466111,
@@ -2739,6 +2833,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260807800561": {
+          "receipt": "20260807800561",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807800561",
+          "publishedOn": "2026-08-07",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 2000,
+          "recordDate": "2026-08-24",
+          "paymentDate": "2026-09-07",
+          "exDate": "2026-08-21",
+          "lastBuyDate": "2026-08-20",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -2766,8 +2873,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 160400,
-        "tradedAt": "2026-11-30T14:13:35+09:00"
+        "amount": 159900,
+        "tradedAt": "2026-11-30T14:21:59+09:00"
       },
       "consensus": {
         "amount": 241133,
@@ -2829,8 +2936,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40550,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 40600,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 71000,
@@ -2923,8 +3030,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 188300,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 188000,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 458182,
@@ -2979,6 +3086,19 @@
           "exDate": "2026-09-29",
           "lastBuyDate": "2026-09-28",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260730800137": {
+          "receipt": "20260730800137",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260730800137",
+          "publishedOn": "2026-07-30",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 374,
+          "recordDate": "2026-06-30",
+          "paymentDate": "2026-08-28",
+          "exDate": "2026-06-29",
+          "lastBuyDate": "2026-06-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -3006,8 +3126,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 25100,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 25000,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 32700,
@@ -3089,7 +3209,7 @@
       },
       "quote": {
         "amount": 31400,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 54000,
@@ -3171,8 +3291,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 181100,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 181400,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 362800,
@@ -3240,8 +3360,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 128000,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 128100,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 186667,
@@ -3305,8 +3425,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 465000,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 467000,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 767136,
@@ -3374,8 +3494,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 81700,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 81800,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 156000,
@@ -3443,8 +3563,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 25000,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 24800,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 37656,
@@ -3512,8 +3632,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 20850,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 20900,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 33714,
@@ -3581,8 +3701,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 289500,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 290000,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3637,8 +3757,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 41000,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 40950,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 69500,
@@ -3706,8 +3826,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 75300,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 75400,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 137727,
@@ -3775,8 +3895,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 9220,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 9170,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3823,8 +3943,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 38650,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 38700,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 57500,
@@ -3892,8 +4012,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 59900,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 59800,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": null,
@@ -3955,7 +4075,7 @@
       },
       "quote": {
         "amount": 918000,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 2178947,
@@ -4019,8 +4139,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 30400,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 30450,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 42500,
@@ -4075,8 +4195,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60800,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 60900,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 83750,
@@ -4140,8 +4260,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 239500,
-        "tradedAt": "2026-11-30T14:13:36+09:00"
+        "amount": 239000,
+        "tradedAt": "2026-11-30T14:22:00+09:00"
       },
       "consensus": {
         "amount": 437688,
@@ -4183,7 +4303,21 @@
         "forecast": 60620.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260729800490": {
+          "receipt": "20260729800490",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729800490",
+          "publishedOn": "2026-07-29",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 6500,
+          "recordDate": "2026-08-13",
+          "paymentDate": "2026-09-01",
+          "exDate": "2026-08-12",
+          "lastBuyDate": "2026-08-11",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "009830",
@@ -4205,8 +4339,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 21600,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 21550,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 36923,
@@ -4287,8 +4421,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 164750,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 164700,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": null,
@@ -4357,8 +4491,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 183400,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 184300,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 360000,
@@ -4426,8 +4560,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 130700,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 131000,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 260500,
@@ -4508,8 +4642,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 826000,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 827000,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 1346667,
@@ -4564,6 +4698,19 @@
           "exDate": "2026-11-18",
           "lastBuyDate": "2026-11-17",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260805800536": {
+          "receipt": "20260805800536",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805800536",
+          "publishedOn": "2026-08-05",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 5000,
+          "recordDate": "2026-08-20",
+          "paymentDate": "2026-09-04",
+          "exDate": "2026-08-19",
+          "lastBuyDate": "2026-08-18",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -4578,8 +4725,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15010,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 15025,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 28333,
@@ -4648,7 +4795,7 @@
       },
       "quote": {
         "amount": 101600,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 186083,
@@ -4690,7 +4837,21 @@
         "forecast": 48440.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260811800009": {
+          "receipt": "20260811800009",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811800009",
+          "publishedOn": "2026-08-11",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 800,
+          "recordDate": "2026-08-25",
+          "paymentDate": "2026-09-15",
+          "exDate": "2026-08-24",
+          "lastBuyDate": "2026-08-21",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "011070",
@@ -4716,8 +4877,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 312000,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 311000,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 728947,
@@ -4785,8 +4946,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 44500,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 44550,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 74154,
@@ -4828,7 +4989,21 @@
         "forecast": -2780.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260820800655": {
+          "receipt": "20260820800655",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820800655",
+          "publishedOn": "2026-08-20",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 500,
+          "recordDate": "2026-09-03",
+          "paymentDate": "2026-09-18",
+          "exDate": "2026-09-02",
+          "lastBuyDate": "2026-09-01",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "011200",
@@ -4854,8 +5029,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22550,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 22575,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 26167,
@@ -4923,8 +5098,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 50700,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 50600,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 74308,
@@ -4992,8 +5167,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 95200,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 95400,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 147167,
@@ -5048,8 +5223,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 72100,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 72200,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -5118,7 +5293,7 @@
       },
       "quote": {
         "amount": 354000,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 591250,
@@ -5160,7 +5335,21 @@
         "forecast": 37090.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260724800076": {
+          "receipt": "20260724800076",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260724800076",
+          "publishedOn": "2026-07-24",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1500,
+          "recordDate": "2026-08-10",
+          "paymentDate": "2026-08-31",
+          "exDate": "2026-08-07",
+          "lastBuyDate": "2026-08-06",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "012450",
@@ -5186,8 +5375,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 677000,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 679000,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 1219524,
@@ -5242,8 +5431,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 381750,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 382500,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 550000,
@@ -5311,8 +5500,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 101900,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 101700,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 118333,
@@ -5380,8 +5569,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 198200,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 197700,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 318571,
@@ -5450,7 +5639,7 @@
       },
       "quote": {
         "amount": 20250,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": null,
@@ -5479,7 +5668,21 @@
         "2026-11-27": 20150
       },
       "annualOperatingProfit": null,
-      "recordHistory": {}
+      "recordHistory": {
+        "20260812800108": {
+          "receipt": "20260812800108",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812800108",
+          "publishedOn": "2026-08-12",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 300,
+          "recordDate": "2026-08-27",
+          "paymentDate": "2026-09-09",
+          "exDate": "2026-08-26",
+          "lastBuyDate": "2026-08-25",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "015760",
@@ -5501,8 +5704,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 26500,
-        "tradedAt": "2026-11-30T14:13:37+09:00"
+        "amount": 26600,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 39333,
@@ -5570,8 +5773,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 80900,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 81000,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 121313,
@@ -5652,8 +5855,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 66600,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 66650,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 123563,
@@ -5708,6 +5911,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260723800522": {
+          "receipt": "20260723800522",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800522",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 830,
+          "recordDate": "2026-08-31",
+          "paymentDate": "2026-09-17",
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -5749,7 +5965,7 @@
       },
       "quote": {
         "amount": 64550,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 102500,
@@ -5804,6 +6020,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260813800947": {
+          "receipt": "20260813800947",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813800947",
+          "publishedOn": "2026-08-13",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1000,
+          "recordDate": "2026-08-31",
+          "paymentDate": "2026-09-18",
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -5844,8 +6073,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 13440,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 13460,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 24667,
@@ -5927,8 +6156,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 204000,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 204500,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 285200,
@@ -5988,8 +6217,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 3175,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 3170,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 4716,
@@ -6071,7 +6300,7 @@
       },
       "quote": {
         "amount": 98400,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 140000,
@@ -6126,6 +6355,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260807800594": {
+          "receipt": "20260807800594",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807800594",
+          "publishedOn": "2026-08-07",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 700,
+          "recordDate": "2026-08-31",
+          "paymentDate": null,
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -6134,8 +6376,8 @@
       "name": "한화머시너리앤서비스홀딩스",
       "corpCode": "02042949",
       "quote": {
-        "amount": 7380,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 7390,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": null,
@@ -6190,8 +6432,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 22350,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 22300,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 27000,
@@ -6259,8 +6501,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 77700,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 77900,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 133385,
@@ -6329,7 +6571,7 @@
       },
       "quote": {
         "amount": 18770,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 26667,
@@ -6398,7 +6640,7 @@
       },
       "quote": {
         "amount": 25450,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": null,
@@ -6449,8 +6691,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 60750,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 60600,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 82455,
@@ -6518,8 +6760,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 275500,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 276000,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 488000,
@@ -6587,8 +6829,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 5010,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 5000,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 8700,
@@ -6656,8 +6898,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 43500,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 43300,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 56500,
@@ -6726,7 +6968,7 @@
       },
       "quote": {
         "amount": 19470,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 23045,
@@ -6807,8 +7049,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 44050,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 44100,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 73850,
@@ -6891,7 +7133,7 @@
       },
       "quote": {
         "amount": 14430,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 20350,
@@ -6933,7 +7175,21 @@
         "forecast": 11490.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260729800969": {
+          "receipt": "20260729800969",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729800969",
+          "publishedOn": "2026-07-29",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 270,
+          "recordDate": "2026-08-13",
+          "paymentDate": "2026-08-28",
+          "exDate": "2026-08-12",
+          "lastBuyDate": "2026-08-11",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "032830",
@@ -6959,8 +7215,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 258500,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 257500,
+        "tradedAt": "2026-11-30T14:22:01+09:00"
       },
       "consensus": {
         "amount": 353643,
@@ -7029,7 +7285,7 @@
       },
       "quote": {
         "amount": 173300,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 247600,
@@ -7071,7 +7327,21 @@
         "forecast": 15119.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260806800319": {
+          "receipt": "20260806800319",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260806800319",
+          "publishedOn": "2026-08-06",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 2000,
+          "recordDate": "2026-08-21",
+          "paymentDate": "2026-09-07",
+          "exDate": "2026-08-20",
+          "lastBuyDate": "2026-08-19",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "034020",
@@ -7084,8 +7354,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 46700,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 46850,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 100429,
@@ -7140,8 +7410,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 6870,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 6860,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 11333,
@@ -7209,8 +7479,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11300,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 11330,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 15500,
@@ -7278,8 +7548,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 523000,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 524000,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 701818,
@@ -7321,7 +7591,21 @@
         "forecast": 146439.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260803800012": {
+          "receipt": "20260803800012",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260803800012",
+          "publishedOn": "2026-08-03",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 1500,
+          "recordDate": "2026-08-18",
+          "paymentDate": "2026-08-31",
+          "exDate": "2026-08-14",
+          "lastBuyDate": "2026-08-13",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "035250",
@@ -7347,8 +7631,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 13770,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 13780,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 18444,
@@ -7416,8 +7700,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 163050,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 163000,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 292048,
@@ -7485,8 +7769,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 31100,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 31200,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 43421,
@@ -7551,7 +7835,7 @@
       },
       "quote": {
         "amount": 35650,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 49818,
@@ -7620,7 +7904,7 @@
       },
       "quote": {
         "amount": 187400,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 330750,
@@ -7688,8 +7972,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 253000,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 252000,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 332438,
@@ -7745,7 +8029,7 @@
       },
       "quote": {
         "amount": 46300,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 93864,
@@ -7813,8 +8097,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 166000,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 166600,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 240000,
@@ -7869,8 +8153,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11000,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 10990,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 17695,
@@ -7938,8 +8222,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 47750,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 47800,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 88933,
@@ -7981,7 +8265,21 @@
         "forecast": 14960.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260731800707": {
+          "receipt": "20260731800707",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260731800707",
+          "publishedOn": "2026-07-31",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 1480,
+          "recordDate": "2026-08-18",
+          "paymentDate": "2026-09-03",
+          "exDate": "2026-08-14",
+          "lastBuyDate": "2026-08-13",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "047810",
@@ -8007,8 +8305,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 105300,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 105700,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 159130,
@@ -8076,8 +8374,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 34900,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 34950,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 51750,
@@ -8145,8 +8443,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 237000,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 238000,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 301563,
@@ -8188,7 +8486,21 @@
         "forecast": 3081.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260729800735": {
+          "receipt": "20260729800735",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729800735",
+          "publishedOn": "2026-07-29",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 1500,
+          "recordDate": "2026-08-14",
+          "paymentDate": "2026-08-28",
+          "exDate": "2026-08-13",
+          "lastBuyDate": "2026-08-12",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "051910",
@@ -8214,8 +8526,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 222500,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 223500,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 352250,
@@ -8283,8 +8595,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 68400,
-        "tradedAt": "2026-11-30T14:13:38+09:00"
+        "amount": 68500,
+        "tradedAt": "2026-11-30T14:22:02+09:00"
       },
       "consensus": {
         "amount": 134000,
@@ -8365,8 +8677,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 84200,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 84400,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 133550,
@@ -8421,6 +8733,19 @@
           "exDate": "2026-11-02",
           "lastBuyDate": "2026-10-30",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260723800287": {
+          "receipt": "20260723800287",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800287",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 740,
+          "recordDate": "2026-07-30",
+          "paymentDate": "2026-08-28",
+          "exDate": "2026-07-29",
+          "lastBuyDate": "2026-07-28",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -8448,8 +8773,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 114300,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 114800,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 263556,
@@ -8517,8 +8842,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 66400,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 66300,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 157045,
@@ -8586,8 +8911,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 73300,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 73400,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 98538,
@@ -8629,7 +8954,21 @@
         "forecast": 5884.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260805800811": {
+          "receipt": "20260805800811",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805800811",
+          "publishedOn": "2026-08-05",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 750,
+          "recordDate": "2026-08-20",
+          "paymentDate": "2026-09-04",
+          "exDate": "2026-08-19",
+          "lastBuyDate": "2026-08-18",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "066570",
@@ -8655,8 +8994,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 152700,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 153500,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 243235,
@@ -8698,7 +9037,21 @@
         "forecast": 41981.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260729800572": {
+          "receipt": "20260729800572",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729800572",
+          "publishedOn": "2026-07-29",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 500,
+          "recordDate": "2026-08-13",
+          "paymentDate": "2026-08-28",
+          "exDate": "2026-08-12",
+          "lastBuyDate": "2026-08-11",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "066970",
@@ -8711,8 +9064,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 74200,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 74300,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 163000,
@@ -8781,7 +9134,7 @@
       },
       "quote": {
         "amount": 222000,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 297500,
@@ -8850,7 +9203,7 @@
       },
       "quote": {
         "amount": 11000,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": null,
@@ -8910,7 +9263,7 @@
       },
       "quote": {
         "amount": 94300,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 171429,
@@ -8978,8 +9331,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 85800,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 85700,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 127688,
@@ -9021,7 +9374,21 @@
         "forecast": 4154.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260805800355": {
+          "receipt": "20260805800355",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805800355",
+          "publishedOn": "2026-08-05",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 500,
+          "recordDate": "2026-09-30",
+          "paymentDate": "2026-10-30",
+          "exDate": "2026-09-29",
+          "lastBuyDate": "2026-09-28",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "071050",
@@ -9048,7 +9415,7 @@
       },
       "quote": {
         "amount": 151400,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 234667,
@@ -9112,8 +9479,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 65100,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 65000,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 108000,
@@ -9168,8 +9535,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 37100,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 37050,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 85125,
@@ -9225,7 +9592,7 @@
       },
       "quote": {
         "amount": 5050,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 7611,
@@ -9293,8 +9660,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 71400,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 71200,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 117667,
@@ -9362,8 +9729,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 433000,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 434000,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 677857,
@@ -9444,8 +9811,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 32500,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 32550,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 54714,
@@ -9514,8 +9881,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 24850,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 24900,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 65300,
@@ -9583,8 +9950,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 209500,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 209000,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 308278,
@@ -9665,8 +10032,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 117850,
-        "tradedAt": "2026-11-30T14:13:39+09:00"
+        "amount": 117750,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 166333,
@@ -9721,6 +10088,19 @@
           "exDate": "2026-11-06",
           "lastBuyDate": "2026-11-05",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260724800419": {
+          "receipt": "20260724800419",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260724800419",
+          "publishedOn": "2026-07-24",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1155,
+          "recordDate": "2026-08-10",
+          "paymentDate": "2026-08-21",
+          "exDate": "2026-08-07",
+          "lastBuyDate": "2026-08-06",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -9740,8 +10120,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 3705,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 3710,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 5609,
@@ -9810,7 +10190,7 @@
       },
       "quote": {
         "amount": 136300,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 184429,
@@ -9866,7 +10246,7 @@
       },
       "quote": {
         "amount": 9270,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 15000,
@@ -9926,8 +10306,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 96800,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 96700,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 197909,
@@ -10008,8 +10388,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 185100,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 185000,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 275417,
@@ -10064,6 +10444,19 @@
           "exDate": "2026-11-27",
           "lastBuyDate": "2026-11-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260810800750": {
+          "receipt": "20260810800750",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810800750",
+          "publishedOn": "2026-08-10",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1500,
+          "recordDate": "2026-08-31",
+          "paymentDate": null,
+          "exDate": "2026-08-28",
+          "lastBuyDate": "2026-08-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -10091,8 +10484,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 49400,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 49550,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 87800,
@@ -10173,8 +10566,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 144600,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 144400,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 219380,
@@ -10229,6 +10622,19 @@
           "exDate": "2026-11-11",
           "lastBuyDate": "2026-11-10",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260723800477": {
+          "receipt": "20260723800477",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800477",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1155,
+          "recordDate": "2026-08-07",
+          "paymentDate": null,
+          "exDate": "2026-08-06",
+          "lastBuyDate": "2026-08-05",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -10256,8 +10662,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 69700,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 69600,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -10299,7 +10705,21 @@
         "forecast": 6128.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260811800745": {
+          "receipt": "20260811800745",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811800745",
+          "publishedOn": "2026-08-11",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 1050,
+          "recordDate": "2026-08-28",
+          "paymentDate": "2026-09-18",
+          "exDate": "2026-08-27",
+          "lastBuyDate": "2026-08-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "112610",
@@ -10325,8 +10745,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40450,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 40525,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 74000,
@@ -10394,8 +10814,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 36300,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 36400,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 68800,
@@ -10437,7 +10857,21 @@
         "forecast": 2453.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260806800577": {
+          "receipt": "20260806800577",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260806800577",
+          "publishedOn": "2026-08-06",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 900,
+          "recordDate": "2026-08-21",
+          "paymentDate": "2026-09-04",
+          "exDate": "2026-08-20",
+          "lastBuyDate": "2026-08-19",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "128940",
@@ -10463,8 +10897,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 493000,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 492000,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 678750,
@@ -10528,8 +10962,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 6970,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 7020,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": null,
@@ -10580,8 +11014,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 127900,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 128300,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 154167,
@@ -10662,8 +11096,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 12480,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 12520,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 18767,
@@ -10718,6 +11152,19 @@
           "exDate": "2026-11-09",
           "lastBuyDate": "2026-11-06",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260728800533": {
+          "receipt": "20260728800533",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260728800533",
+          "publishedOn": "2026-07-28",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 150,
+          "recordDate": "2026-08-12",
+          "paymentDate": "2026-08-27",
+          "exDate": "2026-08-11",
+          "lastBuyDate": "2026-08-10",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -10745,8 +11192,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 15540,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 15520,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 23067,
@@ -10814,8 +11261,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 64600,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 64500,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 83273,
@@ -10883,8 +11330,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 59100,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 59000,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 85867,
@@ -10926,7 +11373,21 @@
         "forecast": 22400.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260810800633": {
+          "receipt": "20260810800633",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810800633",
+          "publishedOn": "2026-08-10",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 900,
+          "recordDate": "2026-08-25",
+          "paymentDate": "2026-09-09",
+          "exDate": "2026-08-24",
+          "lastBuyDate": "2026-08-21",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "161890",
@@ -10952,8 +11413,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 128100,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 128400,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 166300,
@@ -11034,8 +11495,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 24050,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 24100,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": 37100,
@@ -11090,6 +11551,19 @@
           "exDate": "2026-11-10",
           "lastBuyDate": "2026-11-09",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260723800823": {
+          "receipt": "20260723800823",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800823",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 314,
+          "recordDate": "2026-08-07",
+          "paymentDate": "2026-08-27",
+          "exDate": "2026-08-06",
+          "lastBuyDate": "2026-08-05",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -11117,8 +11591,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 271000,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 269500,
+        "tradedAt": "2026-11-30T14:22:03+09:00"
       },
       "consensus": {
         "amount": null,
@@ -11173,8 +11647,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 59800,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 59600,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 84800,
@@ -11243,7 +11717,7 @@
       },
       "quote": {
         "amount": 57700,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 80300,
@@ -11312,7 +11786,7 @@
       },
       "quote": {
         "amount": 316500,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 390150,
@@ -11380,8 +11854,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 37950,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 38050,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 52474,
@@ -11436,8 +11910,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1338000,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 1340000,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 1946431,
@@ -11519,7 +11993,7 @@
       },
       "quote": {
         "amount": 49200,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 78429,
@@ -11574,6 +12048,19 @@
           "exDate": "2026-11-12",
           "lastBuyDate": "2026-11-11",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260723800487": {
+          "receipt": "20260723800487",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800487",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 400,
+          "recordDate": "2026-08-07",
+          "paymentDate": "2026-08-24",
+          "exDate": "2026-08-06",
+          "lastBuyDate": "2026-08-05",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -11598,7 +12085,7 @@
       },
       "quote": {
         "amount": 31650,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 45947,
@@ -11658,8 +12145,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 210500,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 209500,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 301905,
@@ -11740,8 +12227,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 126500,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 126600,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 248500,
@@ -11796,6 +12283,19 @@
           "exDate": "2026-11-10",
           "lastBuyDate": "2026-11-09",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260729800577": {
+          "receipt": "20260729800577",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729800577",
+          "publishedOn": "2026-07-29",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1300,
+          "recordDate": "2026-08-13",
+          "paymentDate": "2026-09-04",
+          "exDate": "2026-08-12",
+          "lastBuyDate": "2026-08-11",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -11836,8 +12336,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 449500,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 450500,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 837889,
@@ -11892,6 +12392,19 @@
           "exDate": "2026-11-10",
           "lastBuyDate": "2026-11-09",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260728800434": {
+          "receipt": "20260728800434",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260728800434",
+          "publishedOn": "2026-07-28",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 1300,
+          "recordDate": "2026-08-12",
+          "paymentDate": "2026-08-27",
+          "exDate": "2026-08-11",
+          "lastBuyDate": "2026-08-10",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -11920,7 +12433,7 @@
       },
       "quote": {
         "amount": 86100,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 144000,
@@ -11988,8 +12501,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 130200,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 129200,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": null,
@@ -12044,8 +12557,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 112600,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 112900,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 176545,
@@ -12113,8 +12626,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 57300,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 57400,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 96563,
@@ -12174,8 +12687,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 303000,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 303250,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 459348,
@@ -12244,7 +12757,7 @@
       },
       "quote": {
         "amount": 126300,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 176786,
@@ -12313,7 +12826,7 @@
       },
       "quote": {
         "amount": 133500,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 188625,
@@ -12381,8 +12894,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 41500,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 41450,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 64000,
@@ -12424,7 +12937,21 @@
         "forecast": 452.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260723800800": {
+          "receipt": "20260723800800",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723800800",
+          "publishedOn": "2026-07-23",
+          "checkedOn": "2026-11-30",
+          "period": "중간배당",
+          "amount": 400,
+          "recordDate": "2026-08-07",
+          "paymentDate": null,
+          "exDate": "2026-08-06",
+          "lastBuyDate": "2026-08-05",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "298020",
@@ -12450,8 +12977,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 267000,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 266500,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 428000,
@@ -12519,8 +13046,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 1893000,
-        "tradedAt": "2026-11-30T14:13:40+09:00"
+        "amount": 1891000,
+        "tradedAt": "2026-11-30T14:22:04+09:00"
       },
       "consensus": {
         "amount": 3441176,
@@ -12588,8 +13115,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 167000,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 167100,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 219286,
@@ -12658,7 +13185,7 @@
       },
       "quote": {
         "amount": 15460,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 20000,
@@ -12713,8 +13240,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 40000,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 39950,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 52000,
@@ -12782,8 +13309,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 390500,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 391000,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 468750,
@@ -12865,7 +13392,7 @@
       },
       "quote": {
         "amount": 30950,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 43524,
@@ -12920,6 +13447,19 @@
           "exDate": "2026-11-09",
           "lastBuyDate": "2026-11-06",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260724800545": {
+          "receipt": "20260724800545",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260724800545",
+          "publishedOn": "2026-07-24",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 220,
+          "recordDate": "2026-08-10",
+          "paymentDate": "2026-08-31",
+          "exDate": "2026-08-07",
+          "lastBuyDate": "2026-08-06",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -12948,7 +13488,7 @@
       },
       "quote": {
         "amount": 23000,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 27800,
@@ -13003,8 +13543,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 96700,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 96300,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 142667,
@@ -13068,8 +13608,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 255000,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 255500,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 562522,
@@ -13111,7 +13651,21 @@
         "forecast": 38605.0,
         "forecastPeriod": "2026-12"
       },
-      "recordHistory": {}
+      "recordHistory": {
+        "20260729800512": {
+          "receipt": "20260729800512",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729800512",
+          "publishedOn": "2026-07-29",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 6090,
+          "recordDate": "2026-08-13",
+          "paymentDate": "2026-08-31",
+          "exDate": "2026-08-12",
+          "lastBuyDate": "2026-08-11",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        }
+      }
     },
     {
       "code": "352820",
@@ -13138,7 +13692,7 @@
       },
       "quote": {
         "amount": 188000,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 264500,
@@ -13193,8 +13747,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 11270,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 11300,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13242,8 +13796,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 320500,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 321000,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 509952,
@@ -13311,8 +13865,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 45100,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 45200,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 82522,
@@ -13368,7 +13922,7 @@
       },
       "quote": {
         "amount": 33750,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 52333,
@@ -13437,7 +13991,7 @@
       },
       "quote": {
         "amount": 60200,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 90875,
@@ -13492,8 +14046,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 773000,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 772000,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 1435714,
@@ -13574,8 +14128,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 190200,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 190100,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 293538,
@@ -13630,6 +14184,19 @@
           "exDate": "2026-11-09",
           "lastBuyDate": "2026-11-06",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20260727800682": {
+          "receipt": "20260727800682",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260727800682",
+          "publishedOn": "2026-07-27",
+          "checkedOn": "2026-11-30",
+          "period": "분기배당",
+          "amount": 900,
+          "recordDate": "2026-08-11",
+          "paymentDate": "2026-08-25",
+          "exDate": "2026-08-10",
+          "lastBuyDate": "2026-08-07",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -13644,8 +14211,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 28750,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 28800,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13688,7 +14255,7 @@
       },
       "quote": {
         "amount": 56400,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 65333,
@@ -13752,8 +14319,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 50000,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 50200,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 90500,
@@ -13808,8 +14375,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 89800,
-        "tradedAt": "2026-11-30T14:13:41+09:00"
+        "amount": 89700,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": null,
@@ -13870,8 +14437,8 @@
         "checkedOn": "2026-11-30"
       },
       "quote": {
-        "amount": 137700,
-        "tradedAt": "2026-11-30T14:13:42+09:00"
+        "amount": 137900,
+        "tradedAt": "2026-11-30T14:22:05+09:00"
       },
       "consensus": {
         "amount": 229737,
@@ -13917,10 +14484,10 @@
     }
   ],
   "membershipDate": "2026-11-30",
-  "updatedAt": "2026-11-30T14:21:35+09:00",
+  "updatedAt": "2026-11-30T14:28:20+09:00",
   "noticesThrough": "2026-11-30",
   "collectionStatus": {
-    "checkedAt": "2026-11-30T14:21:35+09:00",
+    "checkedAt": "2026-11-30T14:28:20+09:00",
     "market": true,
     "publicIR": true,
     "dart": "updated",
@@ -13929,5 +14496,7 @@
     "noticesThrough": "2026-11-30"
   },
   "expandedNoticesThrough": "2026-11-30",
-  "historyNoticesThrough": "2026-11-30"
+  "historyNoticesThrough": "2026-11-30",
+  "historyBackfillCursor": "2026-07-22",
+  "historyBackfillComplete": false
 }
