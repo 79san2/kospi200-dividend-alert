@@ -87,6 +87,50 @@ function quarterSection(q) {
       ${q.tradingSource ? " · " + sourceLink(q.tradingSource, q.receipt ? "매수·배당락일 계산 근거" : "매수일 근거") : ""}</p></section>`;
 }
 
+function estimatedDividendSection(stock) {
+  const today = koreaDate.format(new Date());
+  const confirmed = visibleEvent(stock);
+  const records = Object.values(stock.recordHistory || {})
+    .map(event => event.recordDate)
+    .filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day || "") && day < today);
+  const byYear = new Map();
+  for (const day of records) {
+    const year = Number(day.slice(0, 4));
+    if (!byYear.has(year)) byYear.set(year, new Set());
+    byYear.get(year).add(day.slice(5));
+  }
+  const candidates = [];
+  const years = [...byYear.keys()].sort((a, b) => b - a);
+  for (const year of years) for (const monthDay of byYear.get(year)) {
+    const month = Number(monthDay.slice(0, 2));
+    const day = Number(monthDay.slice(3));
+    if (!month || !day) continue;
+    const matches = years.filter(other => other !== year && [...byYear.get(other)].some(md => {
+      if (md.slice(0, 2) !== monthDay.slice(0, 2)) return false;
+      return Math.abs(Number(md.slice(3)) - day) <= 7;
+    }));
+    if (!matches.length) continue;
+    for (const targetYear of [Number(today.slice(0,4)), Number(today.slice(0,4)) + 1]) {
+      const target = targetYear + "-" + monthDay;
+      const horizon = new Date(today + "T00:00:00Z").getTime() + 93 * dayMs;
+      if (target > today && Date.parse(target + "T00:00:00Z") <= horizon && !Number.isNaN(Date.parse(target))) {
+        candidates.push({target, evidence: [...new Set([year, ...matches])].sort()});
+      }
+    }
+  }
+  candidates.sort((a, b) => a.target.localeCompare(b.target));
+  const estimate = candidates[0];
+  if (!estimate || (confirmed?.recordDate && confirmed.recordDate === estimate.target)) return "";
+  return `<section><h3>예상 배당기준일 · 참고용</h3>
+    <p class="caption">과거 서로 다른 2개 연도 이상에서 같은 달, 날짜 차이 7일 이내의 공시 이력이 확인된 경우만 표시합니다.</p>
+    <p class="amount">${escapeHTML(estimate.target.slice(0,7))} 중순·하순 등 실제 날짜 변동 가능</p>
+    <dl>${line("과거 날짜를 대입한 참고일", estimate.target)}
+    ${line("근거 연도", estimate.evidence.join(", ") + "년")}
+    ${line("매수 마감일", "확정 공시 전 계산하지 않음")}</dl>
+    <p class="caption">확정 배당 일정이 아닙니다. 배당정책 변경, 휴장일, 이사회 결정에 따라 달라질 수 있습니다.</p>
+  </section>`;
+}
+
 function recordHistorySection(stock) {
   const records = Object.values(stock.recordHistory || {})
     .filter(event => /^\d{4}-\d{2}-\d{2}$/.test(event.recordDate || "") && /^https:\/\//.test(event.source || ""))
@@ -294,7 +338,7 @@ function stockCard(stock, detail = false) {
        target="_blank" rel="noopener noreferrer" aria-label="토스증권에서 보기 · ${name} (새 창)">토스증권에서 보기 <span aria-hidden="true">↗</span></a>
     <div class="detail">${outlookSection(stock, signal)}${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
     ${event ? quarterSection(event) : '<p class="caption">확인된 배당 일정 없음</p>'}
-    ${recordHistorySection(stock)}
+    ${recordHistorySection(stock)}${estimatedDividendSection(stock)}
     ${history.length ? annualSection(stock.annual) :
       (stock.annual ? '<p class="sources">' + escapeHTML(stock.annual.reportYear) + '년 보통주 주당배당금 확인 대기 · ' + sourceLink(stock.annual.source, "연간 공시") + '</p>' : "")}
     ${!event && previous.length ? "<dl>" + previous.map(pair => line(...pair)).join("") + "</dl>" : ""}
