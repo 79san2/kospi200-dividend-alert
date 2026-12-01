@@ -302,11 +302,30 @@ function investmentSignals(stock, today = koreaDate.format(new Date())) {
     dividend: Boolean(result.dividend), result};
 }
 
+function evidenceScore(stock) {
+  const signals = investmentSignals(stock);
+  const notices = stock.shareholderNotices || [];
+  const recent = notices.filter(item => /^\\d{8}$/.test(item.date || "") &&
+    recentDay(item.date.slice(0,4) + "-" + item.date.slice(4,6) + "-" + item.date.slice(6), koreaDate.format(new Date()), 90));
+  const buyback = recent.some(item => item.category === "자사주 취득 관련 공시");
+  const cancellation = recent.some(item => item.category === "자사주 소각 관련 공시");
+  const policy = recent.some(item => item.category === "배당정책 관련 공시");
+  const evidence = [
+    signals.profitUp && "영업이익 개선 전망",
+    signals.targetUp && "평균 목표주가 상승",
+    cancellation && "자사주 소각 결정 공시",
+    buyback && "자사주 취득 관련 공시",
+    policy && "배당정책 관련 공시"
+  ].filter(Boolean);
+  return {score: evidence.length, evidence};
+}
+
 function investmentSignalSection(stock) {
   const signals = investmentSignals(stock);
   const p = stock.annualOperatingProfit;
   const percentage = n => (n > 0 ? "+" : "") + n.toFixed(1) + "%";
-  return `<section><h3>실적·목표주가·주주환원 점검</h3><dl>
+  const evidence = evidenceScore(stock);
+  return `<section><h3>실적·목표주가·주주환원 점검</h3><p class="caption">최근 확인 가능한 긍정 근거 ${evidence.score}개 · ${evidence.evidence.length ? escapeHTML(evidence.evidence.join(" / ")) : "확인된 조건 없음"} (투자 추천·상승 예측 점수 아님)</p><dl>
     ${line("영업이익 개선 전망", signals.growth === null ? "비교 가능한 최신 자료 부족" : percentage(signals.growth) + (signals.profitUp ? " · 개선 예상" : " · 개선 조건 미충족"))}
     ${line("평균 목표주가 변화", signals.targetChange === null ? "최근 변경 자료 확인 대기" : percentage(signals.targetChange) + " · " + signals.targetFrom + " → " + signals.targetTo)}
     ${line("현금배당 근거", signals.dividend ? "확인" : "확인 대기")}
@@ -493,7 +512,10 @@ function render() {
       (stock.name.toLowerCase().includes(keyword) || stock.code.toLowerCase().includes(keyword)) &&
       (!outlookOnly || outlook(stock, today).highlighted));
     list.sort((a,b) => {
-      if (sort.value === "deadline") {
+      if (sort.value === "evidence") {
+        const order = evidenceScore(b).score - evidenceScore(a).score;
+        if (order) return order;
+      } else if (sort.value === "deadline") {
         const da = visibleEvent(a)?.lastBuyDate || "", db = visibleEvent(b)?.lastBuyDate || "";
         const order = (da >= today ? da : "9999").localeCompare(db >= today ? db : "9999") || db.localeCompare(da);
         if (order) return order;
