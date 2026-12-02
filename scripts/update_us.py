@@ -141,25 +141,34 @@ def main():
     evidence, fetched = dividend_evidence()
 
     prior_by_ticker = {x.get("ticker"): x for x in prior.get("stocks", [])}
-    watchlist = set("ABBV ABT AEP AMGN APD AVGO AXP BAC BDX BLK BMY CAT CL CLX CME COP COST CSCO CVX D DHR DUK EMR EOG ETN FDX GD GILD GIS GS HD HON IBM ITW JNJ JPM KO LIN LLY LMT LOW MA MCD MDT MET MMM MO MRK MS MSFT NEE NKE O PEP PFE PG PM PRU QCOM RTX SBUX SCHW SHW SO SPG T TGT TJX TMO TXN UNH UNP UPS USB V VZ WFC WM WMT XOM YUM".split())
-    # Expand coverage in bounded batches; preserve previously verified records.
-    # Each run checks 70 additional constituents without making 500 simultaneous requests.
-    unknown = [x["ticker"] for x in rows if not prior_by_ticker.get(x["ticker"], {}).get("marketDividend", {}).get("events")]
-    offset = (date.today().toordinal() * 70) % max(1, len(unknown))
-    extra = set((unknown + unknown)[offset:offset + 70])
-    watchlist.update(extra)
-    print(f"미국 배당 수집 대상 {len(watchlist)}개 (신규 확인 {len(extra)}개)")
+    # Prioritize never-checked constituents; avoid repeated retries for no-history stocks.
+    # A missing two-year dividend event is NOT proof of a non-dividend payer.
+    unchecked = [x["ticker"] for x in rows if not prior_by_ticker.get(x["ticker"], {}).get("dividendCheck", {}).get("checkedAt")
+                 and not prior_by_ticker.get(x["ticker"], {}).get("marketDividend", {}).get("events")]
+    retry = [x["ticker"] for x in rows if x["ticker"] not in unchecked
+             and not prior_by_ticker.get(x["ticker"], {}).get("marketDividend", {}).get("events")]
+    retry.sort(key=lambda t: prior_by_ticker.get(t, {}).get("dividendCheck", {}).get("checkedAt", ""))
+    watchlist = set((unchecked + retry)[:70])
+    # Refresh established payers in rotating batches, preserving all prior records.
+    established = [x["ticker"] for x in rows if prior_by_ticker.get(x["ticker"], {}).get("marketDividend", {}).get("events")]
+    established.sort(key=lambda t: prior_by_ticker.get(t, {}).get("marketDividend", {}).get("checkedAt", ""))
+    watchlist.update(established[:35])
+    print(f"미국 배당 조회 대상 {len(watchlist)}개 / 미확인 {len(unchecked)}개")
     target_count = 0
     verified_count = 0
     for stock in rows:
         ticker = stock["ticker"]
         old = prior_by_ticker.get(ticker, {})
+        if old.get("dividendCheck"):
+            stock["dividendCheck"] = old["dividendCheck"]
         if old.get("consensus"):
             stock["consensus"] = old["consensus"]
         if old.get("marketDividend"):
             stock["marketDividend"] = old["marketDividend"]
         if ticker in watchlist:
             info = yahoo_dividends(ticker)
+            if info is not None:
+                stock["dividendCheck"] = {"checkedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds"), "result": "historicalEventsFound" if info["events"] else "noEventsInTwoYearWindow"}
             if info and info["events"]:
                 stock["marketDividend"] = info
                 verified_count += 1
