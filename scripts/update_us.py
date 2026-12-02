@@ -80,6 +80,28 @@ def yahoo_dividends(ticker):
         print(f"미국 차트 조회 실패 {ticker}: {type(exc).__name__}")
         return None
 
+def yahoo_target(ticker):
+    """Try publicly accessible Yahoo quote-summary analyst consensus; absent on restricted endpoints."""
+    from urllib.parse import quote
+    url = "https://query1.finance.yahoo.com/v7/finance/quote?symbols=" + quote(ticker)
+    try:
+        req = Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+        with urlopen(req, timeout=8) as response:
+            records = json.load(response).get("quoteResponse", {}).get("result", [])
+        if not records:
+            return None
+        item = records[0]
+        value = item.get("targetMeanPrice")
+        count = item.get("numberOfAnalystOpinions")
+        if not isinstance(value, (int, float)) or value <= 0:
+            return None
+        return {"targetPrice": round(float(value), 4), "analystCount": count,
+                "source": url, "checkedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds")}
+    except (HTTPError, URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
+        print(f"목표주가 조회 불가 {ticker}: {type(exc).__name__}")
+        return None
+
+
 def main():
     request = Request(URL, headers={"User-Agent": "DividendAlert/1.0 (public constituent index; GitHub Pages)"})
     with urlopen(request, timeout=40) as response:
@@ -127,10 +149,13 @@ def main():
     extra = set((unknown + unknown)[offset:offset + 70])
     watchlist.update(extra)
     print(f"미국 배당 수집 대상 {len(watchlist)}개 (신규 확인 {len(extra)}개)")
+    target_count = 0
     verified_count = 0
     for stock in rows:
         ticker = stock["ticker"]
         old = prior_by_ticker.get(ticker, {})
+        if old.get("consensus"):
+            stock["consensus"] = old["consensus"]
         if old.get("marketDividend"):
             stock["marketDividend"] = old["marketDividend"]
         if ticker in watchlist:
@@ -138,7 +163,12 @@ def main():
             if info and info["events"]:
                 stock["marketDividend"] = info
                 verified_count += 1
-    print(f"미국 주가·과거 배당 이력 수집 성공 {verified_count}개")
+            if info and info["events"]:
+                target = yahoo_target(ticker)
+                if target:
+                    stock["consensus"] = target
+                    target_count += 1
+    print(f"미국 주가·과거 배당 이력 수집 성공 {verified_count}개 / 목표주가 수집 {target_count}개")
 
     if fetched == 0:
         # Never turn a failed source request into a claim that every company stopped paying.
