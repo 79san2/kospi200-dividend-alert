@@ -49,6 +49,29 @@ def dividend_evidence():
                     }
     return evidence, fetched
 
+
+def yahoo_dividends(ticker):
+    """Public historical chart data, not a confirmed future dividend calendar."""
+    from urllib.parse import quote
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + quote(ticker) + "?range=2y&interval=1d&events=div"
+    try:
+        req = Request(url, headers={"User-Agent": "Mozilla/5.0 DividendAlert/1.0"})
+        with urlopen(req, timeout=12) as response:
+            result = json.load(response)["chart"]["result"][0]
+        meta = result.get("meta", {})
+        dividends = result.get("events", {}).get("dividends", {})
+        events = sorted([{"date": datetime.fromtimestamp(int(x["date"]), ZoneInfo("America/New_York")).date().isoformat(),
+                          "amount": round(float(x["amount"]), 6)}
+                         for x in dividends.values() if float(x.get("amount", 0)) > 0],
+                        key=lambda x: x["date"])
+        price = meta.get("regularMarketPrice")
+        return {"events": events[-12:], "lastPrice": round(float(price), 4) if price else None,
+                "currency": meta.get("currency"), "source": "Yahoo Finance public chart (unofficial)",
+                "checkedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds")}
+    except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as exc:
+        print(f"미국 차트 조회 실패 {ticker}: {type(exc).__name__}")
+        return None
+
 def main():
     request = Request(URL, headers={"User-Agent": "DividendAlert/1.0 (public constituent index; GitHub Pages)"})
     with urlopen(request, timeout=40) as response:
@@ -86,6 +109,22 @@ def main():
         except (ValueError, OSError):
             pass
     evidence, fetched = dividend_evidence()
+
+    prior_by_ticker = {x.get("ticker"): x for x in prior.get("stocks", [])}
+    watchlist = set("ABBV ABT AEP AMGN APD AVGO AXP BAC BDX BLK BMY CAT CL CLX CME COP COST CSCO CVX D DHR DUK EMR EOG ETN FDX GD GILD GIS GS HD HON IBM ITW JNJ JPM KO LIN LLY LMT LOW MA MCD MDT MET MMM MO MRK MS MSFT NEE NKE O PEP PFE PG PM PRU QCOM RTX SBUX SCHW SHW SO SPG T TGT TJX TMO TXN UNH UNP UPS USB V VZ WFC WM WMT XOM YUM".split())
+    verified_count = 0
+    for stock in rows:
+        ticker = stock["ticker"]
+        old = prior_by_ticker.get(ticker, {})
+        if old.get("marketDividend"):
+            stock["marketDividend"] = old["marketDividend"]
+        if ticker in watchlist:
+            info = yahoo_dividends(ticker)
+            if info and info["events"]:
+                stock["marketDividend"] = info
+                verified_count += 1
+    print(f"미국 주가·과거 배당 이력 수집 성공 {verified_count}개")
+
     if fetched == 0:
         # Never turn a failed source request into a claim that every company stopped paying.
         print("::warning::SEC 배당 공시 수집 실패: 이전 검증 결과 유지")
@@ -97,7 +136,7 @@ def main():
         for stock in rows:
             if stock["cik"] in evidence:
                 stock["dividendEvidence"] = evidence[stock["cik"]]
-    if fetched == 0 and not any(x.get("dividendEvidence") for x in rows):
+    if fetched == 0 and not any(x.get("dividendEvidence") or x.get("marketDividend", {}).get("events") for x in rows):
         raise RuntimeError("SEC 배당 공시 데이터 수집 실패: 확인된 배당주가 없어 기존 파일을 보존합니다.")
     payload = {
         "updated": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds"),
@@ -105,9 +144,9 @@ def main():
         "sourceType": "public reference; not official S&P index license",
         "count": len(rows),
         "stocks": sorted(rows, key=lambda x: x["ticker"]),
-        "marketDataStatus": "notConnected",
+        "marketDataStatus": "historicalPartial" if any(x.get("marketDividend", {}).get("events") for x in rows) else "notConnected",
         "dividendDataStatus": "verifiedHistorical" if fetched else "sourceUnavailable",
-        "dividendEvidenceCount": sum(bool(x.get("dividendEvidence")) for x in rows),
+        "dividendEvidenceCount": sum(bool(x.get("dividendEvidence") or x.get("marketDividend", {}).get("events")) for x in rows),
         "dividendEvidenceCheckedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds") if fetched else prior.get("dividendEvidenceCheckedAt")
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
