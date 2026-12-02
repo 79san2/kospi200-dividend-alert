@@ -5,16 +5,22 @@ A:"애질런트 테크놀로지스",AAPL:"애플",ABBV:"애브비",ABNB:"에어�
 const korean=s=>koreanNames[s.ticker]||s.nameKo||"";
 const display=s=>s.name+(korean(s)?" ("+korean(s)+")":"");
 let stocks=[],limit=40,updated="",favoritesOnly=false,dividendStatus="notConnected";
+
+// SEC 연결 장애 시 표시할 대표 배당 지급 이력 기업. 현재 배당 확정 목록은 아님.
+const historicalDividendTickers=new Set("ABBV ABT AFL AEP AMGN APD AVB AVGO AXP BAC BDX BEN BK BLK BMY C CAT CB CL CLX CME CMCSA COP COST CSCO CVX D DHR DOV DUK ED EMR EOG ETN EXC FDX GD GILD GIS GS HD HON IBM ITW JNJ JPM KHC KO KR LIN LLY LMT LOW MA MCD MDT MET MMM MO MRK MS MSFT NEE NKE O PEP PFE PG PM PNC PPG PRU PSA QCOM RTX SBUX SCHW SHW SO SPG STT T TGT TJX TMO TXN UNH UNP UPS USB V VZ WFC WM WMT XOM YUM".split(" "));
+const evidenceAvailable=()=>stocks.some(s=>s.dividendEvidence);
+const dividendCandidate=s=>evidenceAvailable()?Boolean(s.dividendEvidence):historicalDividendTickers.has(s.ticker);
+
 const savedKey="dividend-us-favorites-v1";let favorites=new Set();
 try{const items=JSON.parse(localStorage.getItem(savedKey)||"[]");if(Array.isArray(items))favorites=new Set(items.filter(x=>typeof x==="string"))}catch{}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const favButton=document.createElement("button");favButton.type="button";favButton.className="us-more";favButton.style.margin="0";favButton.setAttribute("aria-pressed","false");document.querySelector(".us-tools").append(favButton);
 function render(){
  const term=q.value.trim().toLocaleLowerCase(),filter=sector.value;
- const found=stocks.filter(s=>s.dividendEvidence&&(!favoritesOnly||favorites.has(s.ticker))&&(!filter||s.sector===filter)&&(!term||(display(s)+" "+s.ticker).toLocaleLowerCase().includes(term)));
+ const found=stocks.filter(s=>dividendCandidate(s)&&(!favoritesOnly||favorites.has(s.ticker))&&(!filter||s.sector===filter)&&(!term||(display(s)+" "+s.ticker).toLocaleLowerCase().includes(term)));
  favButton.textContent=(favoritesOnly?"★ 관심 종목만":"☆ 관심 종목")+" ("+favorites.size+")";favButton.setAttribute("aria-pressed",String(favoritesOnly));
- status.textContent=(dividendStatus==="notConnected"?"배당 공시 검증 중 · ":"")+found.length+"개 배당 공시 확인 종목"+(updated?" · 목록 갱신 "+updated.slice(0,10):"")+(dividendStatus==="sourceUnavailable"?" · SEC 조회 실패: 이전 확인 자료 기준":"")+" · 향후 배당 여부·배당락일 미검증";
- if(!stocks.some(s=>s.dividendEvidence)){
+ status.textContent=(evidenceAvailable()?"SEC 배당 공시 확인 · ":"과거 배당 이력 대표종목 · 최신 공시 검증 대기 · ")+found.length+"개 종목"+(updated?" · 목록 갱신 "+updated.slice(0,10):"")+(dividendStatus==="sourceUnavailable"?" · SEC 조회 실패: 이전 확인 자료 기준":"")+" · 향후 배당 여부·배당락일 미검증";
+ if(!stocks.some(s=>dividendCandidate(s))){
    status.textContent="배당주 검증자료 연결 실패 · S&P 500 구성종목 "+stocks.length+"개는 확보됨";
    cards.innerHTML='<p class="us-note">미국 SEC 배당자료를 가져오지 못해 현재 배당주 목록을 표시할 수 없습니다. 배당 미지급 종목이라는 뜻은 아닙니다. 잘못된 종목 분류를 피하기 위해 확인되지 않은 기업은 표시하지 않습니다.</p>';
    more.hidden=true;return;
@@ -25,4 +31,4 @@ function render(){
 cards.addEventListener("click",event=>{const button=event.target.closest(".us-favorite");if(!button)return;const ticker=button.dataset.ticker;if(favorites.has(ticker))favorites.delete(ticker);else favorites.add(ticker);try{localStorage.setItem(savedKey,JSON.stringify([...favorites]))}catch{}render()});
 favButton.addEventListener("click",()=>{favoritesOnly=!favoritesOnly;limit=40;render()});
 q.addEventListener("input",()=>{limit=40;render()});sector.addEventListener("change",()=>{limit=40;render()});more.addEventListener("click",()=>{limit+=40;render()});
-fetch("./data/sp500.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("목록 미생성");return r.json()}).then(d=>{if(!Array.isArray(d.stocks)||d.stocks.length<490)throw Error("목록 검증 실패");stocks=d.stocks;updated=d.updated||"";dividendStatus=d.dividendDataStatus||"notConnected";for(const name of [...new Set(stocks.filter(s=>s.dividendEvidence).map(s=>s.sector))].sort()){const o=document.createElement("option");o.value=name;o.textContent=name;sector.append(o)}render()}).catch(()=>{status.textContent="미국 배당 공시 자료 준비 중입니다. 자동수집 실행 결과를 확인해 주세요.";cards.innerHTML=""});
+fetch("./data/sp500.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("목록 미생성");return r.json()}).then(d=>{if(!Array.isArray(d.stocks)||d.stocks.length<490)throw Error("목록 검증 실패");stocks=d.stocks;updated=d.updated||"";dividendStatus=d.dividendDataStatus||"notConnected";for(const name of [...new Set(stocks.filter(dividendCandidate).map(s=>s.sector))].sort()){const o=document.createElement("option");o.value=name;o.textContent=name;sector.append(o)}render()}).catch(()=>{status.textContent="미국 배당 공시 자료 준비 중입니다. 자동수집 실행 결과를 확인해 주세요.";cards.innerHTML=""});
