@@ -305,7 +305,7 @@ function investmentSignals(stock, today = koreaDate.format(new Date())) {
 function evidenceScore(stock) {
   const signals = investmentSignals(stock);
   const notices = stock.shareholderNotices || [];
-  const recent = notices.filter(item => /^\\d{8}$/.test(item.date || "") &&
+  const recent = notices.filter(item => /^\d{8}$/.test(item.date || "") &&
     recentDay(item.date.slice(0,4) + "-" + item.date.slice(4,6) + "-" + item.date.slice(6), koreaDate.format(new Date()), 90));
   const buyback = recent.some(item => item.category === "자사주 취득 관련 공시");
   const cancellation = recent.some(item => item.category === "자사주 소각 관련 공시");
