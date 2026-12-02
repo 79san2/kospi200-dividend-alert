@@ -14,6 +14,11 @@ function render(){
  const found=stocks.filter(s=>s.dividendEvidence&&(!favoritesOnly||favorites.has(s.ticker))&&(!filter||s.sector===filter)&&(!term||(display(s)+" "+s.ticker).toLocaleLowerCase().includes(term)));
  favButton.textContent=(favoritesOnly?"★ 관심 종목만":"☆ 관심 종목")+" ("+favorites.size+")";favButton.setAttribute("aria-pressed",String(favoritesOnly));
  status.textContent=(dividendStatus==="notConnected"?"배당 공시 검증 중 · ":"")+found.length+"개 배당 공시 확인 종목"+(updated?" · 목록 갱신 "+updated.slice(0,10):"")+(dividendStatus==="sourceUnavailable"?" · SEC 조회 실패: 이전 확인 자료 기준":"")+" · 향후 배당 여부·배당락일 미검증";
+ if(!stocks.some(s=>s.dividendEvidence)){
+   status.textContent="배당주 검증자료 연결 실패 · S&P 500 구성종목 "+stocks.length+"개는 확보됨";
+   cards.innerHTML='<p class="us-note">미국 SEC 배당자료를 가져오지 못해 현재 배당주 목록을 표시할 수 없습니다. 배당 미지급 종목이라는 뜻은 아닙니다. 잘못된 종목 분류를 피하기 위해 확인되지 않은 기업은 표시하지 않습니다.</p>';
+   more.hidden=true;return;
+ }
  cards.innerHTML=found.slice(0,limit).map(s=>'<article class="us-card"><h3>'+esc(display(s))+'</h3><p><strong>'+esc(s.ticker)+'</strong> · <span class="us-tag">'+esc(s.sector)+'</span></p><p class="us-muted">'+esc(s.subIndustry)+'</p><p class="us-tag">SEC 과거 배당 공시: '+esc(s.dividendEvidence.period)+' · 주당 $'+esc(s.dividendEvidence.amount)+' (과거 신고 금액)</p><button type="button" class="us-favorite" data-ticker="'+esc(s.ticker)+'" aria-label="'+esc(display(s))+' 관심 종목 저장">'+(favorites.has(s.ticker)?"★ 관심 등록":"☆ 관심 등록")+'</button><a target="_blank" rel="noopener noreferrer" href="https://www.sec.gov/edgar/browse/?CIK='+encodeURIComponent(s.cik)+'">SEC 공식 공시 확인</a></article>').join("");
  more.hidden=found.length<=limit;more.textContent="더 보기 ("+Math.min(limit,found.length)+"/"+found.length+")";
 }
