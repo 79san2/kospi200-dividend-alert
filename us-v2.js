@@ -33,6 +33,8 @@ function calendar(){
  for(let i=1;i<=lastDay;i++){let dt=ym+"-"+String(i).padStart(2,"0"),n=byDate[dt]?.length||0;cells+='<button class="uc-day '+(day===dt?"active":"")+'" data-day="'+dt+'"><strong>'+i+'</strong>'+(n?'<span>'+n+'건</span>':"")+'</button>'}
  $("uc-calendar").innerHTML='<div class="uc-month"><button data-month="-1">‹</button><strong>'+first.getFullYear()+'년 '+(first.getMonth()+1)+'월</strong><button data-month="1">›</button></div><div class="uc-days">'+cells+'</div>';
  $("uc-calendar").hidden=false;
+ const futurePayments=visible().flatMap(s=>(s.upcomingDividends||[]).filter(e=>e.paymentDate&&e.paymentDate>=today()&&e.confirmed===true).map(e=>({...e,ticker:s.ticker,name:name(s)}))).sort((a,b)=>a.paymentDate.localeCompare(b.paymentDate));
+ $("uc-upcoming").innerHTML='<h3>다가오는 배당금 지급 일정</h3>'+(futurePayments.length?futurePayments.slice(0,50).map(e=>'<div class="uc-schedule-row"><h3>'+esc(e.paymentDate)+' · 지급 예정</h3><button class="uc-event" data-stock="'+esc(e.ticker)+'">'+esc(e.name)+' · '+fmt(e.amount)+' ›</button></div>').join(""):'<p class="uc-muted">미국 기업의 향후 지급일 확정 자료가 아직 연결되지 않았습니다. 과거 배당락일을 미래 지급일로 추정하여 표시하지 않습니다.</p>');
  $("uc-events").innerHTML=day?'<h3>'+esc(day)+' 확정 배당락일</h3>'+(byDate[day]?.length?byDate[day].map(e=>'<button class="uc-event" data-stock="'+esc(e.ticker)+'">'+esc(e.name)+' · 주당 '+fmt(e.amount)+'</button>').join(""):'<p class="uc-muted">확정 배당락 일정이 없습니다.</p>'):'<p class="uc-muted">날짜를 누르면 해당일의 확정 배당락 일정을 확인합니다. 현재 미래 일정 데이터는 연결 대기 중입니다.</p>';
 }
 function detail(s){
@@ -45,7 +47,7 @@ function detail(s){
 function render(){
  $("uc-detail").hidden=true;$("uc-main").hidden=false;
  document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-current",String(b.dataset.view===view)));
- $("uc-calendar").hidden=view!=="schedule";$("uc-events").hidden=view!=="schedule";$("uc-tools").hidden=view==="schedule";
+ $("uc-calendar").hidden=view!=="schedule";$("uc-events").hidden=view!=="schedule";$("uc-upcoming").hidden=view!=="schedule";$("uc-tools").hidden=view==="schedule";
  if(view==="schedule"){calendar();return}
  const term=$("uc-search").value.trim().toLowerCase(),filter=$("uc-sector").value;
  let rows=visible().filter(s=>(view!=="saved"||favs.has(s.ticker))&&(!filter||s.sector===filter)&&(!term||(name(s)+" "+s.ticker).toLowerCase().includes(term)));
