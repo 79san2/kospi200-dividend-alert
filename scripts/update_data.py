@@ -310,6 +310,10 @@ def main():
         "quotes": sum(bool(s.get("quote", {}).get("amount")) and not s.get("quoteDelayed") for s in stocks.values()),
         "targets": sum(bool(s.get("consensus", {}).get("amount")) and not s.get("consensusDelayed") for s in stocks.values()),
         "noticesThrough": data.get("noticesThrough"),
+        "membershipSource": roster.get("source"),
+        "membershipSourceDate": roster.get("updated"),
+        "membershipVerifiedByKRX": False,
+        "membershipCount": len(stocks),
     }
     data.update(updatedAt=datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds"),
                 membershipDate=roster["updated"], stocks=list(stocks.values()))
