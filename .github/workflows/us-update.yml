@@ -1,6 +1,11 @@
 name: Weekly US S&P 500 Constituents
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update_us.py'
+      - '.github/workflows/us-update.yml'
   schedule:
     - cron: "45 0 * * 1"
   workflow_dispatch:
