@@ -1,0 +1,60 @@
+const koreanNames={
+A:"애질런트 테크놀로지스",AAPL:"애플",ABBV:"애브비",ABNB:"에어비앤비",ABT:"애보트 래버러토리스",ACN:"액센츄어",ADBE:"어도비",ADI:"아날로그 디바이시스",ADM:"아처 대니얼스 미들랜드",ADP:"오토매틱 데이터 프로세싱",AEE:"아메렌",AEP:"아메리칸 일렉트릭 파워",AES:"AES",AFL:"애플랙",AIG:"아메리칸 인터내셔널 그룹",AIZ:"어슈어런트",AJG:"아서 J. 갤러거",AKAM:"아카마이",ALB:"앨버말",ALL:"올스테이트",ALLE:"알레지온",AMAT:"어플라이드 머티어리얼즈",AMCR:"앰코어",AMD:"AMD",AME:"아메텍",AMGN:"암젠",AMP:"아메리프라이즈 파이낸셜",AMT:"아메리칸 타워",AMZN:"아마존",ANET:"아리스타 네트웍스",AON:"에이온",APA:"APA",APD:"에어 프로덕츠 앤드 케미컬스",APH:"암페놀",APTV:"앱티브",ARE:"알렉산드리아 리얼에스테이트",ATO:"애트모스 에너지",AVB:"아발론베이 커뮤니티스",AVGO:"브로드컴",AVY:"에이버리 데니슨",AWK:"아메리칸 워터 웍스",AXP:"아메리칸 익스프레스",AZO:"오토존",BA:"보잉",BAC:"뱅크오브아메리카",BAX:"박스터 인터내셔널",BBY:"베스트바이",BDX:"벡턴 디킨슨",BEN:"프랭클린 리소시스",BIIB:"바이오젠",BK:"뉴욕멜론은행",BKNG:"부킹 홀딩스",BLK:"블랙록",BMY:"브리스톨 마이어스 스퀴브","BRK-B":"버크셔 해서웨이",BSX:"보스턴 사이언티픽",C:"씨티그룹",CAT:"캐터필러",CB:"처브",CCI:"크라운 캐슬",CL:"콜게이트 팜올리브",CLX:"클로락스",CME:"CME 그룹",CMCSA:"컴캐스트",CNC:"센틴",CNP:"센터포인트 에너지",COP:"코노코필립스",COST:"코스트코",CRM:"세일즈포스",CSCO:"시스코 시스템즈",CSX:"CSX",CTAS:"신타스",CVS:"CVS 헬스",CVX:"셰브런",D:"도미니언 에너지",DAL:"델타항공",DD:"듀폰",DE:"디어 앤 컴퍼니",DHR:"다나허",DIS:"월트 디즈니",DLR:"디지털 리얼티",DOV:"도버",DOW:"다우",DUK:"듀크 에너지",EBAY:"이베이",ECL:"이콜랩",ED:"콘솔리데이티드 에디슨",EL:"에스티 로더",EMR:"에머슨 일렉트릭",EOG:"EOG 리소시스",EQIX:"에퀴닉스",ETN:"이튼",EXC:"엑셀론",F:"포드",FAST:"패스널",FCX:"프리포트 맥모란",FDX:"페덱스",FE:"퍼스트에너지",FI:"파이서브",FIS:"피델리티 내셔널 인포메이션 서비스",FMC:"FMC",GD:"제너럴 다이내믹스",GE:"GE 에어로스페이스",GILD:"길리어드 사이언스",GIS:"제너럴 밀스",GM:"제너럴 모터스",GOOG:"알파벳",GOOGL:"알파벳",GS:"골드만삭스",GWW:"그레인저",HAL:"할리버튼",HAS:"해즈브로",HD:"홈디포",HON:"허니웰",HPQ:"HP",HRL:"호멜 푸즈",HSY:"허쉬",HUM:"휴매나",IBM:"IBM",ICE:"인터컨티넨털 익스체인지",INTC:"인텔",INTU:"인튜이트",IP:"인터내셔널 페이퍼",ISRG:"인튜이티브 서지컬",ITW:"일리노이 툴 웍스",JNJ:"존슨앤드존슨",JPM:"JP모건 체이스",K:"켈라노바",KHC:"크래프트 하인즈",KIM:"킴코 리얼티",KLAC:"KLA",KO:"코카콜라",KR:"크로거",L:"로우스",LEN:"레나",LIN:"린데",LLY:"일라이 릴리",LMT:"록히드 마틴",LOW:"로우스",LRCX:"램리서치",LUV:"사우스웨스트 항공",MA:"마스터카드",MAR:"메리어트 인터내셔널",MCD:"맥도날드",MCHP:"마이크로칩 테크놀로지",MDLZ:"몬델리즈 인터내셔널",MDT:"메드트로닉",MET:"메트라이프",META:"메타 플랫폼스",MMM:"3M",MO:"알트리아 그룹",MRK:"머크",MS:"모건스탠리",MSFT:"마이크로소프트",MSI:"모토로라 솔루션스",MU:"마이크론 테크놀로지",NEE:"넥스트에라 에너지",NFLX:"넷플릭스",NKE:"나이키",NOC:"노스럽 그러먼",NOW:"서비스나우",NVDA:"엔비디아",NVO:"노보 노디스크",O:"리얼티인컴",ORCL:"오라클",OXY:"옥시덴털 페트롤리엄",PANW:"팔로알토 네트웍스",PAYX:"페이첵스",PCAR:"팩카",PEP:"펩시코",PFE:"화이자",PG:"프록터 앤드 갬블",PLD:"프로로지스",PM:"필립모리스 인터내셔널",PNC:"PNC 파이낸셜",PPG:"PPG 인더스트리즈",PRU:"프루덴셜 파이낸셜",PSA:"퍼블릭 스토리지",PYPL:"페이팔",QCOM:"퀄컴",REG:"리젠시 센터스",RTX:"RTX",SBUX:"스타벅스",SCHW:"찰스 슈왑",SHW:"셔윈 윌리엄스",SLB:"슐럼버거",SO:"서던 컴퍼니",SPG:"사이먼 프로퍼티 그룹",STT:"스테이트 스트리트",SYK:"스트라이커",T:"AT&T",TGT:"타깃",TJX:"TJX 컴퍼니스",TMO:"써모 피셔 사이언티픽",TMUS:"티모바일 US",TSLA:"테슬라",TXN:"텍사스 인스트루먼트",UBER:"우버",UNH:"유나이티드헬스 그룹",UNP:"유니언 퍼시픽",UPS:"UPS",USB:"US 뱅코프",V:"비자",VLO:"발레로 에너지",VRSN:"베리사인",VZ:"버라이즌",WBA:"월그린 부츠 얼라이언스",WFC:"웰스파고",WM:"웨이스트 매니지먼트",WMT:"월마트",XOM:"엑슨모빌",YUM:"얌 브랜즈",ZTS:"조에티스"
+};
+
+const $=id=>document.getElementById(id),esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=v=>v==null?"확인 대기":"$"+Number(v).toLocaleString("en-US",{maximumFractionDigits:2});
+const today=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"America/New_York"});
+const key="dividend-us-favorites-v1";
+let stocks=[],view="schedule",month=0,day="",selected="",limit=30,sort="name",favs=new Set();
+try{favs=new Set(JSON.parse(localStorage.getItem(key)||"[]"))}catch{}
+const name=s=>s.name+(koreanNames[s.ticker]?" ("+koreanNames[s.ticker]+")":"");
+const events=s=>s.marketDividend?.events||[];
+const last=s=>events(s).at(-1);
+const price=s=>s.marketDividend?.lastPrice||null;
+const annual=s=>{let t=Date.parse(today());return events(s).filter(e=>t-Date.parse(e.date)>=0&&t-Date.parse(e.date)<=365*86400000).reduce((a,e)=>a+Number(e.amount),0)};
+const yieldPct=s=>price(s)&&annual(s)>0?annual(s)/price(s)*100:null;
+const upside=s=>price(s)&&s.consensus?.targetPrice?(s.consensus.targetPrice/price(s)-1)*100:null;
+const verified=s=>events(s).length>0;
+const candidates=new Set("ABBV ABT AEP AMGN APD AVGO AXP BAC BDX BLK BMY CAT CL CLX CME COP COST CSCO CVX D DHR DUK EMR EOG ETN FDX GD GILD GIS GS HD HON IBM ITW JNJ JPM KO LIN LLY LMT LOW MA MCD MDT MET MMM MO MRK MS MSFT NEE NKE O PEP PFE PG PM PRU QCOM RTX SBUX SCHW SHW SO SPG T TGT TJX TMO TXN UNH UNP UPS USB V VZ WFC WM WMT XOM YUM".split(" "));
+const visible=()=>stocks.filter(s=>verified(s)||( !stocks.some(verified)&&candidates.has(s.ticker)));
+const dateKey=d=>d.toLocaleDateString("sv-SE",{timeZone:"America/New_York"});
+const future=s=>(s.upcomingDividends||[]).filter(e=>e.exDate&&e.exDate>=today()&&e.confirmed===true);
+const link=(url,label)=>url&&/^https:\/\//.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>':"";
+const quoteLink=s=>"https://www.nasdaq.com/market-activity/stocks/"+encodeURIComponent(s.ticker.toLowerCase());
+function setView(next){view=next;selected="";day="";limit=30;render()}
+function calendar(){
+ const d=new Date();let first=new Date(d.getFullYear(),d.getMonth()+month,1),lastDay=new Date(first.getFullYear(),first.getMonth()+1,0).getDate();
+ const ym=first.getFullYear()+"-"+String(first.getMonth()+1).padStart(2,"0");
+ const all=visible().flatMap(s=>future(s).map(e=>({...e,ticker:s.ticker,name:name(s)})));
+ let byDate={};for(let e of all){(byDate[e.exDate]??=[]).push(e)}
+ let cells=["일","월","화","수","목","금","토"].map(x=>'<div class="uc-week">'+x+'</div>').join("");
+ for(let i=0;i<first.getDay();i++)cells+='<div></div>';
+ for(let i=1;i<=lastDay;i++){let dt=ym+"-"+String(i).padStart(2,"0"),n=byDate[dt]?.length||0;cells+='<button class="uc-day '+(day===dt?"active":"")+'" data-day="'+dt+'"><strong>'+i+'</strong>'+(n?'<span>'+n+'건</span>':"")+'</button>'}
+ $("uc-calendar").innerHTML='<div class="uc-month"><button data-month="-1">‹</button><strong>'+first.getFullYear()+'년 '+(first.getMonth()+1)+'월</strong><button data-month="1">›</button></div><div class="uc-days">'+cells+'</div>';
+ $("uc-calendar").hidden=false;
+ $("uc-events").innerHTML=day?'<h3>'+esc(day)+' 확정 배당락일</h3>'+(byDate[day]?.length?byDate[day].map(e=>'<button class="uc-event" data-stock="'+esc(e.ticker)+'">'+esc(e.name)+' · 주당 '+fmt(e.amount)+'</button>').join(""):'<p class="uc-muted">확정 배당락 일정이 없습니다.</p>'):'<p class="uc-muted">날짜를 누르면 해당일의 확정 배당락 일정을 확인합니다. 현재 미래 일정 데이터는 연결 대기 중입니다.</p>';
+}
+function detail(s){
+ const history=events(s).slice().reverse();
+ const y=yieldPct(s),u=upside(s);
+ const chart=history.length>1?'<div class="uc-bars">'+history.slice(0,12).reverse().map(e=>'<div title="'+esc(e.date)+'"><span style="height:'+Math.max(3,Math.min(100,e.amount/Math.max(...history.map(x=>x.amount))*100))+'%"></span><small>'+esc(e.date.slice(5))+'</small></div>').join("")+'</div>':'<p class="uc-muted">그래프를 위한 배당 이력 수집 대기</p>';
+ $("uc-detail").innerHTML='<button id="uc-back">‹ 목록으로</button><h2>'+esc(name(s))+'</h2><p class="uc-muted">'+esc(s.ticker)+' · '+esc(s.sector)+'</p><div class="uc-metrics"><div><small>최근 확인 시세</small><b>'+fmt(price(s))+'</b></div><div><small>목표주가 평균</small><b>'+fmt(s.consensus?.targetPrice)+'</b></div><div><small>상승여력</small><b class="'+(u>0?"uc-red":"")+'">'+(u==null?"자료 미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></div><div><small>과거 12개월 배당수익률</small><b>'+(y==null?"자료 미확보":y.toFixed(2)+"%")+'</b></div></div><section><h3>배당 일정</h3><p>향후 확정 배당락일: '+(future(s)[0]?.exDate||"확인 대기")+'</p><p>마지막 매수일: '+(future(s)[0]?.lastBuyDate||"확인 대기")+'</p><p>지급예정일: '+(future(s)[0]?.paymentDate||"확인 대기")+'</p><p class="uc-muted">미래 배당일은 공식 확인된 자료만 표시합니다.</p></section><section><h3>최근 과거 배당 이력</h3>'+(history.length?'<div class="uc-history">'+history.map(e=>'<div><span>'+esc(e.date)+'</span><strong>'+fmt(e.amount)+'</strong></div>').join("")+'</div>':'<p class="uc-muted">과거 지급 내역 수집 대기</p>')+chart+'</section><section><h3>주가·분석 자료</h3><p>주가 그래프: '+(s.dailyCloses?'자료 연결':'일별 종가 수집 대기')+'</p><p>목표주가 평균 및 상승여력은 검증된 목표주가가 있을 때만 계산합니다.</p><p>'+link(quoteLink(s),"나스닥 주가·차트")+' · '+link(quoteLink(s)+"/dividend-history","배당 이력")+' · '+link("https://www.sec.gov/edgar/browse/?CIK="+encodeURIComponent(s.cik),"SEC 기업 공시")+'</p></section>';
+ $("uc-detail").hidden=false;$("uc-main").hidden=true;$("uc-back").onclick=()=>{selected="";render()};
+}
+function render(){
+ $("uc-detail").hidden=true;$("uc-main").hidden=false;
+ document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-current",String(b.dataset.view===view)));
+ $("uc-calendar").hidden=view!=="schedule";$("uc-events").hidden=view!=="schedule";$("uc-tools").hidden=view==="schedule";
+ if(view==="schedule"){calendar();return}
+ const term=$("uc-search").value.trim().toLowerCase(),filter=$("uc-sector").value;
+ let rows=visible().filter(s=>(view!=="saved"||favs.has(s.ticker))&&(!filter||s.sector===filter)&&(!term||(name(s)+" "+s.ticker).toLowerCase().includes(term)));
+ let order=$("uc-sort").value;
+ rows.sort((a,b)=>order==="yield"?(yieldPct(b)??-999)-(yieldPct(a)??-999):order==="upside"?(upside(b)??-999)-(upside(a)??-999):name(a).localeCompare(name(b),"ko"));
+ $("uc-count").textContent=rows.length+"개 종목";
+ $("uc-list").innerHTML=rows.slice(0,limit).map(s=>{let u=upside(s),y=yieldPct(s),e=last(s);return '<article class="uc-stock"><button class="uc-stock-open" data-stock="'+esc(s.ticker)+'"><h3>'+esc(name(s))+'</h3><small>'+esc(s.ticker)+'</small><div class="uc-metrics"><div><small>현재가</small><b>'+fmt(price(s))+'</b></div><div><small>목표주가 평균</small><b>'+fmt(s.consensus?.targetPrice)+'</b></div><div><small>상승여력</small><b class="'+(u>0?"uc-red":"")+'">'+(u==null?"미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></div><div><small>최근 배당 / 배당수익률</small><b>'+(e?fmt(e.amount)+" / "+(y?.toFixed(2)||"—")+"%":"미확보")+'</b></div></div><small>종목을 누르면 상세 정보 보기 ›</small></button><button class="uc-save" data-save="'+esc(s.ticker)+'">'+(favs.has(s.ticker)?"★ 관심 등록":"☆ 관심 등록")+'</button></article>'}).join("")||'<p class="uc-muted">조건에 맞는 종목이 없습니다.</p>';
+ $("uc-more").hidden=rows.length<=limit;
+}
+document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.view)setView(b.dataset.view);else if(b.dataset.stock){let s=stocks.find(x=>x.ticker===b.dataset.stock);if(s)detail(s)}else if(b.dataset.save){let t=b.dataset.save;favs.has(t)?favs.delete(t):favs.add(t);try{localStorage.setItem(key,JSON.stringify([...favs]))}catch{}render()}else if(b.dataset.month){month+=Number(b.dataset.month);day="";render()}else if(b.dataset.day){day=b.dataset.day;render()}});
+$("uc-search").oninput=render;$("uc-sector").onchange=render;$("uc-sort").onchange=render;$("uc-more").onclick=()=>{limit+=30;render()};
+fetch("./data/sp500.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(d=>{stocks=d.stocks||[];for(let sec of [...new Set(visible().map(s=>s.sector))].sort()){let o=document.createElement("option");o.value=sec;o.textContent=sec;$("uc-sector").append(o)}$("uc-health").textContent="S&P 500 "+stocks.length+"개 구성종목 · 과거 배당 자료 "+stocks.filter(verified).length+"개 검증 · 갱신 "+(d.updated||"확인 대기")+(stocks.some(verified)?"":" · 배당 자료 연결 대기, 대표 과거 배당주 목록 표시");render()}).catch(e=>{$("uc-health").textContent="데이터를 불러오지 못했습니다: "+e.message});
