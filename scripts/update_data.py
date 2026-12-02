@@ -222,7 +222,7 @@ def refresh_shareholder_notices(key, today, stocks, data):
         history = {item["receipt"]: item for item in stock.get("shareholderNotices", []) if item.get("receipt")}
         for item in notices.get(code, []):
             history[item["receipt"]] = item
-        stock["shareholderNotices"] = sorted(history.values(), key=lambda item: item["receipt"], reverse=True)[:30]
+        stock["shareholderNotices"] = sorted(history.values(), key=lambda item: item["receipt"], reverse=True)[:100]
     data["shareholderNoticesThrough"] = today.isoformat()
     print(f"주주환원 공시 {start}~{today} 조회 완료 · {sum(len(items) for items in notices.values())}건")
 
