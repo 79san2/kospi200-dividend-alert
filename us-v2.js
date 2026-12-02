@@ -54,13 +54,13 @@ function detail(s){
 function render(){
  $("uc-detail").hidden=true;$("uc-main").hidden=false;
  document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-current",String(b.dataset.view===view)));
- $("uc-calendar").hidden=view!=="schedule";$("uc-events").hidden=view!=="schedule";$("uc-upcoming").hidden=view!=="schedule";$("uc-tools").hidden=view==="schedule";
- if(view==="schedule"){calendar();return}
+ $("uc-calendar").hidden=view!=="schedule";$("uc-events").hidden=view!=="schedule";$("uc-upcoming").hidden=view!=="schedule";$("uc-tools").hidden=false;
+ if(view==="schedule"){calendar();$("uc-count").textContent="배당 이력 확인 종목 "+visible().length+"개 · 종목을 누르면 상세정보";}else{$("uc-count").textContent="";}
  const term=$("uc-search").value.trim().toLowerCase(),filter=$("uc-sector").value;
  let rows=visible().filter(s=>(view!=="saved"||favs.has(s.ticker))&&(!filter||s.sector===filter)&&(!term||(name(s)+" "+s.ticker).toLowerCase().includes(term)));
  let order=$("uc-sort").value;
  rows.sort((a,b)=>order==="yield"?(yieldPct(b)??-999)-(yieldPct(a)??-999):order==="upside"?(upside(b)??-999)-(upside(a)??-999):name(a).localeCompare(name(b),"ko"));
- $("uc-count").textContent=rows.length+"개 종목";
+ $("uc-count").textContent=(view==="schedule"?"배당 이력 확인 종목 ":"")+rows.length+"개 종목";
  $("uc-list").innerHTML=rows.slice(0,limit).map(s=>{let u=upside(s),y=yieldPct(s),e=last(s);return '<article class="uc-stock"><button class="uc-stock-open" data-stock="'+esc(s.ticker)+'"><h3>'+esc(name(s))+'</h3><small>'+esc(s.ticker)+'</small><div class="uc-metrics"><div><small>현재가</small><b>'+fmt(price(s))+'</b></div><div><small>목표주가 평균</small><b>'+fmt(s.consensus?.targetPrice)+'</b></div><div><small>상승여력</small><b class="'+(u>0?"uc-red":"")+'">'+(u==null?"미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></div><div><small>최근 배당 / 배당수익률</small><b>'+(e?fmt(e.amount)+" / "+(y?.toFixed(2)||"—")+"%":"미확보")+'</b></div></div><small>종목을 누르면 상세 정보 보기 ›</small></button><button class="uc-save" data-save="'+esc(s.ticker)+'">'+(favs.has(s.ticker)?"★ 관심 등록":"☆ 관심 등록")+'</button></article>'}).join("")||'<p class="uc-muted">조건에 맞는 종목이 없습니다.</p>';
  $("uc-more").hidden=rows.length<=limit;
 }
