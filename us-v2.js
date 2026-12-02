@@ -37,6 +37,13 @@ function calendar(){
  $("uc-upcoming").innerHTML='<h3>다가오는 배당금 지급 일정</h3>'+(futurePayments.length?futurePayments.slice(0,50).map(e=>'<div class="uc-schedule-row"><h3>'+esc(e.paymentDate)+' · 지급 예정</h3><button class="uc-event" data-stock="'+esc(e.ticker)+'">'+esc(e.name)+' · '+fmt(e.amount)+' ›</button></div>').join(""):'<p class="uc-muted">미국 기업의 향후 지급일 확정 자료가 아직 연결되지 않았습니다. 과거 배당락일을 미래 지급일로 추정하여 표시하지 않습니다.</p>');
  $("uc-events").innerHTML=day?'<h3>'+esc(day)+' 확정 배당락일</h3>'+(byDate[day]?.length?byDate[day].map(e=>'<button class="uc-event" data-stock="'+esc(e.ticker)+'">'+esc(e.name)+' · 주당 '+fmt(e.amount)+'</button>').join(""):'<p class="uc-muted">확정 배당락 일정이 없습니다.</p>'):'<p class="uc-muted">날짜를 누르면 해당일의 확정 배당락 일정을 확인합니다. 현재 미래 일정 데이터는 연결 대기 중입니다.</p>';
 }
+function priceChart(s){
+ const entries=Object.entries(s.marketDividend?.dailyCloses||{}).filter(([d,v])=>Number.isFinite(v)&&v>0).sort(([a],[b])=>a.localeCompare(b));
+ if(entries.length<2)return '<p class="uc-muted">주가 그래프 데이터 수집 대기</p>';
+ const vals=entries.map(x=>x[1]),min=Math.min(...vals),max=Math.max(...vals);
+ const coords=vals.map((v,i)=>(12+i*316/(vals.length-1)).toFixed(1)+","+(120-(max===min?0.5:(v-min)/(max-min))*100).toFixed(1)).join(" ");
+ return '<svg viewBox="0 0 350 145" role="img" aria-label="최근 '+entries.length+'거래일 종가 그래프" style="width:100%;max-width:520px"><polyline points="'+coords+'" fill="none" stroke="#216b50" stroke-width="2.5"/><text x="12" y="140" font-size="11">'+esc(entries[0][0])+'</text><text x="330" y="140" text-anchor="end" font-size="11">'+esc(entries.at(-1)[0])+'</text></svg><p class="uc-muted">최저 '+fmt(min)+' · 최고 '+fmt(max)+' · 종가 기준</p>';
+}
 function detail(s){
  const history=events(s).slice().reverse();
  const y=yieldPct(s),u=upside(s);
