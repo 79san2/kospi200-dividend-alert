@@ -120,6 +120,12 @@ def main():
 
     prior_by_ticker = {x.get("ticker"): x for x in prior.get("stocks", [])}
     watchlist = set("ABBV ABT AEP AMGN APD AVGO AXP BAC BDX BLK BMY CAT CL CLX CME COP COST CSCO CVX D DHR DUK EMR EOG ETN FDX GD GILD GIS GS HD HON IBM ITW JNJ JPM KO LIN LLY LMT LOW MA MCD MDT MET MMM MO MRK MS MSFT NEE NKE O PEP PFE PG PM PRU QCOM RTX SBUX SCHW SHW SO SPG T TGT TJX TMO TXN UNH UNP UPS USB V VZ WFC WM WMT XOM YUM".split())
+    # Expand coverage in bounded batches; preserve previously verified records.
+    # Each run checks 70 additional constituents without making 500 simultaneous requests.
+    unknown = [x["ticker"] for x in rows if not prior_by_ticker.get(x["ticker"], {}).get("marketDividend", {}).get("events")]
+    extra = set(unknown[:70])
+    watchlist.update(extra)
+    print(f"미국 배당 수집 대상 {len(watchlist)}개 (신규 확인 {len(extra)}개)")
     verified_count = 0
     for stock in rows:
         ticker = stock["ticker"]
