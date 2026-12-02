@@ -123,7 +123,8 @@ def main():
     # Expand coverage in bounded batches; preserve previously verified records.
     # Each run checks 70 additional constituents without making 500 simultaneous requests.
     unknown = [x["ticker"] for x in rows if not prior_by_ticker.get(x["ticker"], {}).get("marketDividend", {}).get("events")]
-    extra = set(unknown[:70])
+    offset = (date.today().toordinal() * 70) % max(1, len(unknown))
+    extra = set((unknown + unknown)[offset:offset + 70])
     watchlist.update(extra)
     print(f"미국 배당 수집 대상 {len(watchlist)}개 (신규 확인 {len(extra)}개)")
     verified_count = 0
