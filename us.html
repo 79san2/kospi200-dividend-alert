@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173b32">
+<title>미국 S&P 500 | 배당 알리미</title>
+<link rel="stylesheet" href="style.css?v=9">
+<style>
+.us-shell{max-width:1100px;margin:0 auto;padding:20px 14px 70px}.us-head{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.us-head a{color:inherit}.us-tools{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.us-tools input,.us-tools select{padding:12px;border:1px solid #cbd5d1;border-radius:10px;background:white;color:#163b32;flex:1;min-width:160px}
+.us-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.us-card{border:1px solid #d9e5df;border-radius:14px;padding:14px;background:white;color:#173b32}
+.us-card h3{margin:0 0 7px;font-size:17px}.us-card p{margin:5px 0;font-size:13px}.us-card a{font-size:13px;color:#176b59}.us-muted{color:#65746d}.us-tag{font-size:12px;color:#4b6358}.us-note{background:#eef5f0;padding:13px;border-radius:12px;font-size:13px;line-height:1.6}
+.us-more{display:block;margin:18px auto;padding:12px 26px;border-radius:10px;border:1px solid #b9ccc2;background:white;color:#173b32}
+</style>
+</head>
+<body>
+<main class="us-shell">
+<div class="us-head"><div><a href="./index.html">← 한국 코스피200</a><h1>🇺🇸 미국 S&P 500</h1><p class="us-muted">구성종목 검색 · 업종별 탐색</p></div></div>
+<p class="us-note">현재는 <strong>구성종목 목록만 연결</strong>되어 있습니다. 미국 현재가·목표주가·배당락일·배당금은 아직 검증된 공급원을 연결하지 않아 표시하지 않습니다. S&P 500은 약 500개 기업의 지수이며 복수 종류 주식으로 구성종목 수는 500개를 넘을 수 있습니다.</p>
+<div class="us-tools"><input id="q" type="search" placeholder="기업명 또는 티커 검색" aria-label="미국 주식 검색"><select id="sector" aria-label="업종 선택"><option value="">전체 업종</option></select></div>
+<p id="status" role="status">구성종목을 불러오는 중입니다.</p>
+<div id="cards" class="us-grid"></div><button id="more" class="us-more" hidden>더 보기</button>
+<p class="us-muted">구성종목 출처: <a href="https://en.wikipedia.org/wiki/List_of_S%26P_500_companies" target="_blank" rel="noopener noreferrer">S&P 500 구성종목 공개 목록</a>. 공식 지수 제공자의 실시간 데이터가 아닙니다.</p>
+</main><script src="us.js?v=1"></script>
+</body></html>
