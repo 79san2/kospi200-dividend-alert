@@ -97,6 +97,8 @@ def main():
         for stock in rows:
             if stock["cik"] in evidence:
                 stock["dividendEvidence"] = evidence[stock["cik"]]
+    if fetched == 0 and not any(x.get("dividendEvidence") for x in rows):
+        raise RuntimeError("SEC 배당 공시 데이터 수집 실패: 확인된 배당주가 없어 기존 파일을 보존합니다.")
     payload = {
         "updated": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds"),
         "source": URL,
