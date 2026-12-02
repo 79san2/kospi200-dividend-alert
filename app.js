@@ -417,8 +417,9 @@ function renderOverview(upcoming, today) {
   const next = upcoming[0]?.day;
   overview.hidden = currentView !== "schedule" || !receivedData;
   if (overview.hidden) return;
+  const rosterNotice = today < "2026-12-11" ? '<p class="hero-info">구성종목 정기변경 예정: 12월 11일부터 11개 편입·12개 편출. 현재 구성종목에는 적용 전입니다. <a href="https://www.kif.re.kr/KIF/Publication/OthersDetail.aspx?ControlNo=369925&amp;NodeID=402" target="_blank" rel="noopener noreferrer">한국거래소 발표 확인</a></p>' : "";
   if (!next) {
-    overview.innerHTML = '<div class="hero"><p class="hero-label">가장 가까운 매수 마감</p><h2 class="no-date">확인된 매수 일정 없음</h2><p class="hero-info">' + (dividendStatus === "updated" ? "배당 결정 공시를 확인하면 날짜가 표시됩니다." : "배당 공시 갱신이 확인되지 않아 신규 일정이 누락될 수 있습니다.") + '</p></div>';
+    overview.innerHTML = '<div class="hero"><p class="hero-label">가장 가까운 매수 마감</p><h2 class="no-date">확인된 매수 일정 없음</h2><p class="hero-info">' + (dividendStatus === "updated" ? "배당 결정 공시를 확인하면 날짜가 표시됩니다." : "배당 공시 갱신이 확인되지 않아 신규 일정이 누락될 수 있습니다.") + '</p>' + rosterNotice + '</div>';
     return;
   }
   const day = new Date(next + "T00:00:00Z");
@@ -435,7 +436,7 @@ function renderOverview(upcoming, today) {
     <span class="dday">${diff ? "D−" + diff : "D-DAY"}</span></div>
     <h2>${day.getUTCMonth() + 1}월 ${day.getUTCDate()}일</h2>
     <p class="hero-info">${weekdays[day.getUTCDay()]}요일 · ${upcoming.filter(item => item.day === next).length}개 종목 매수 마감</p>
-    <ul class="week" aria-label="매수 마감 주간">${week}</ul></div>`;
+    <ul class="week" aria-label="매수 마감 주간">${week}</ul>${rosterNotice}</div>`;
 }
 
 function renderCalendar(upcoming, today, payments, estimates) {
