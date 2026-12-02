@@ -64,8 +64,16 @@ def yahoo_dividends(ticker):
                           "amount": round(float(x["amount"]), 6)}
                          for x in dividends.values() if float(x.get("amount", 0)) > 0],
                         key=lambda x: x["date"])
+        timestamps = result.get("timestamp", [])
+        closes = result.get("indicators", {}).get("quote", [{}])[0].get("close", [])
+        daily = {}
+        for ts, close in zip(timestamps, closes):
+            if close is not None and float(close) > 0:
+                day = datetime.fromtimestamp(int(ts), ZoneInfo("America/New_York")).date().isoformat()
+                daily[day] = round(float(close), 4)
+        daily = dict(sorted(daily.items())[-90:])
         price = meta.get("regularMarketPrice")
-        return {"events": events[-12:], "lastPrice": round(float(price), 4) if price else None,
+        return {"events": events[-12:], "dailyCloses": daily, "lastPrice": round(float(price), 4) if price else None,
                 "currency": meta.get("currency"), "source": "Yahoo Finance public chart (unofficial)",
                 "checkedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds")}
     except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as exc:
