@@ -1,0 +1,39 @@
+name: Weekly US S&P 500 Constituents
+
+on:
+  schedule:
+    - cron: "45 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-constituents-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install parser
+        run: python -m pip install "lxml>=5,<7"
+      - name: Refresh S&P 500 membership
+        run: python scripts/update_us.py
+      - name: Save verified membership
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sp500.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update S&P 500 constituents"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
