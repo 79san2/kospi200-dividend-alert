@@ -9,6 +9,9 @@ const key="dividend-us-favorites-v1";
 let stocks=[],view="schedule",month=0,day="",selected="",limit=30,sort="name",favs=new Set();
 try{favs=new Set(JSON.parse(localStorage.getItem(key)||"[]"))}catch{}
 const name=s=>s.name+(koreanNames[s.ticker]?" ("+koreanNames[s.ticker]+")":"");
+const sectorsKo={"Communication Services":"커뮤니케이션 서비스","Consumer Discretionary":"경기소비재","Consumer Staples":"필수소비재","Energy":"에너지","Financials":"금융","Health Care":"헬스케어","Industrials":"산업재","Information Technology":"정보기술","Materials":"소재","Real Estate":"부동산","Utilities":"유틸리티"};
+const sectorKo=s=>sectorsKo[s.sector]||s.sector;
+const quoteStamp=s=>s.marketDividend?.checkedAt?.slice(0,10)||null;
 const events=s=>s.marketDividend?.events||[];
 const last=s=>events(s).at(-1);
 const price=s=>s.marketDividend?.lastPrice||null;
@@ -61,8 +64,8 @@ function detail(s){
  const history=events(s).slice().reverse(),y=yieldPct(s),u=upside(s),f=future(s)[0],lastDividend=last(s);
  const maxAmount=Math.max(1,...history.map(e=>Number(e.amount)||0));
  const bars=history.length>1?'<div class="uc-bars">'+history.slice(0,12).reverse().map(e=>'<div title="'+esc(e.date)+' · '+fmt(e.amount)+'"><span style="height:'+Math.max(3,Math.min(100,e.amount/maxAmount*100))+'%"></span><small>'+esc(e.date.slice(5))+'</small></div>').join("")+'</div>':'<p class="uc-muted">배당 막대그래프용 자료가 부족합니다.</p>';
- $("uc-detail").innerHTML='<button type="button" id="uc-back">‹ 목록으로</button><div class="panel-heading"><h2>'+esc(name(s))+'</h2></div><p class="uc-muted">'+esc(s.ticker)+' · '+esc(s.sector)+'</p>'+
- '<dl class="price-pair"><div><dt>현재가 (지연 시세)</dt><dd>'+fmt(price(s))+'</dd></div><div><dt>평균 목표주가</dt><dd>'+fmt(s.consensus?.targetPrice)+'</dd></div></dl>'+
+ $("uc-detail").innerHTML='<button type="button" id="uc-back">‹ 목록으로</button><div class="panel-heading"><h2>'+esc(name(s))+'</h2></div><p class="uc-muted">'+esc(s.ticker)+' · '+esc(sectorKo(s))+'</p>'+
+ '<dl class="price-pair"><div><dt>최근 확인 시세</dt><dd>'+fmt(price(s))+'</dd></div><div><dt>평균 목표주가</dt><dd>'+fmt(s.consensus?.targetPrice)+'</dd></div></dl><p class="uc-muted">시세 수집일: '+(quoteStamp(s)||"미확보")+' · 실시간 체결가가 아닐 수 있습니다.</p>'+
  '<div class="uc-detail-badges"><span>상승여력 <b class="'+(u>0?"uc-red":"")+'">'+(u==null?"자료 미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></span><span>과거 12개월 배당수익률 <b>'+(y==null?"자료 미확보":y.toFixed(2)+"%")+'</b></span></div>'+
  '<section class="uc-detail-section"><h3>배당 일정</h3><dl class="uc-kv"><div><dt>향후 확정 배당락일</dt><dd>'+(f?.exDate||"공시 확인 대기")+'</dd></div><div><dt>마지막 매수일</dt><dd>'+(f?.lastBuyDate||"공시 확인 대기")+'</dd></div><div><dt>향후 지급일</dt><dd>'+(f?.paymentDate||"공시 확인 대기")+'</dd></div><div><dt>최근 과거 배당락일</dt><dd>'+(lastDividend?.date||"기록 없음")+'</dd></div></dl><p class="uc-muted">향후 일정은 공식 확인된 날짜만 표시합니다. 과거 배당락일은 매수 기한이 아닙니다.</p></section>'+
  '<section class="uc-detail-section"><h3>주가 추이 (최근 최대 90거래일)</h3>'+priceChart(s)+'</section>'+
@@ -104,7 +107,7 @@ function render(){
   $("uc-count").textContent=rows.length+"개 종목";
   $("uc-list").innerHTML=rows.slice(0,limit).map(s=>{
    const u=upside(s),y=yieldPct(s),e=last(s),saved=favs.has(s.ticker);
-   return '<article class="stock uc-list-row"><button type="button" class="bookmark uc-save" data-save="'+esc(s.ticker)+'" aria-pressed="'+saved+'" aria-label="'+esc(name(s))+' 관심 종목 '+(saved?"해제":"등록")+'"><svg class="icon"><use href="#i-bookmark"/></svg></button><button type="button" class="stock-link uc-stock-open" data-stock="'+esc(s.ticker)+'"><span class="identity"><strong>'+esc(name(s))+'</strong><small>'+esc(s.ticker)+' · '+esc(s.sector)+(verified(s)?" · 배당 이력 확인":" · 배당 자료 미확보")+'</small></span><span class="quote"><small>최근 확인 시세</small><strong>'+fmt(price(s))+'</strong></span><svg class="icon chevron"><use href="#i-chevron"/></svg><span class="market-preview"><span>목표주가 <b>'+fmt(s.consensus?.targetPrice)+'</b></span><span class="'+(u>0?"outlook-label":"")+'">상승여력 <b>'+(u==null?"미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></span><span>과거 배당수익률 <b>'+(y==null?"미확보":y.toFixed(2)+"%")+'</b></span><span>최근 배당 <b>'+(e?fmt(e.amount):"미확보")+'</b></span></span></button></article>';
+   return '<article class="stock uc-list-row"><button type="button" class="bookmark uc-save" data-save="'+esc(s.ticker)+'" aria-pressed="'+saved+'" aria-label="'+esc(name(s))+' 관심 종목 '+(saved?"해제":"등록")+'"><svg class="icon"><use href="#i-bookmark"/></svg></button><button type="button" class="stock-link uc-stock-open" data-stock="'+esc(s.ticker)+'"><span class="identity"><strong>'+esc(name(s))+'</strong><small>'+esc(s.ticker)+' · '+esc(sectorKo(s))+(verified(s)?" · 배당 이력 확인":" · 배당 자료 미확보")+'</small></span><span class="quote"><small>최근 확인 시세</small><strong>'+fmt(price(s))+'</strong><small>'+(quoteStamp(s)?esc(quoteStamp(s))+' 수집':'가격 미확보')+'</small></span><svg class="icon chevron"><use href="#i-chevron"/></svg><span class="market-preview"><span>목표주가 <b>'+fmt(s.consensus?.targetPrice)+'</b></span><span class="'+(u>0?"outlook-label":"")+'">상승여력 <b>'+(u==null?"미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></span><span>과거 배당수익률 <b>'+(y==null?"미확보":y.toFixed(2)+"%")+'</b></span><span>최근 배당 <b>'+(e?fmt(e.amount):"미확보")+'</b></span></span></button></article>';
   }).join("")||(view==="saved"?'<p class="empty">관심 종목이 없습니다. 종목 옆 북마크로 등록하세요.</p>':'<p class="empty">검색 조건에 맞는 배당 이력 종목이 없습니다.</p>');
  }
  $("uc-more").hidden=schedule||rows.length<=limit;
@@ -140,7 +143,7 @@ async function loadUS(){
   const sectors=[...new Set(stocks.map(s=>s.sector).filter(Boolean))].sort();
   const existing=$("uc-sector").value;
   $("uc-sector").innerHTML='<option value="">전체 업종</option>';
-  for(const sec of sectors){const o=document.createElement("option");o.value=sec;o.textContent=sec;$("uc-sector").append(o)}
+  for(const sec of sectors){const o=document.createElement("option");o.value=sec;o.textContent=sectorsKo[sec]||sec;$("uc-sector").append(o)}
   $("uc-sector").value=sectors.includes(existing)?existing:"";
   const confirmed=stocks.filter(verified).length,withPrices=stocks.filter(s=>price(s)>0).length,withTargets=stocks.filter(s=>Number(s.consensus?.targetPrice)>0).length;
   const checkedAt=Date.parse(d.updated||"");
@@ -151,4 +154,9 @@ async function loadUS(){
  }));
  if(!successful)$("uc-health").textContent="미국 종목 자료를 불러오지 못했습니다. 연결을 확인한 뒤 새로고침해 주세요.";
 }
+$("uc-refresh").addEventListener("click",async event=>{
+ const btn=event.currentTarget;if(btn.disabled)return;
+ btn.disabled=true;$("uc-health").textContent="최신 미국 배당·시세 자료를 확인하는 중입니다.";
+ try{await loadUS()}finally{btn.disabled=false}
+});
 loadUS();
