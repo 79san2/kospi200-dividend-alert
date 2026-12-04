@@ -387,7 +387,7 @@ function stockCard(stock, detail = false) {
       <svg class="icon chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
       <span class="market-preview">
         ${signal.highlighted ? '<span class="outlook-label">실적 개선 전망 · 상승여력 +' + signal.upside.toFixed(1) + '%</span>' : ""}
-        <span>현재가 <b>${priceText}</b>${stock.quoteDelayed && price ? " (이전)" : ""}</span>
+        <span>최근 확인 시세 <b>${priceText}</b>${stock.quoteDelayed && price ? " (이전)" : ""}</span>
         <span>평균 목표주가 <b>${targetText}</b>${stock.consensusDelayed && target ? " (이전)" : ""}</span>
         ${quoteStamp ? '<small>' + escapeHTML(quoteStamp) + ' 시세</small>' : ""}
       </span>
@@ -395,9 +395,9 @@ function stockCard(stock, detail = false) {
   const bar = value => price && target ? `<span class="compare-track" aria-hidden="true"><i style="width:${100 * value / Math.max(price,target)}%"></i></span>` : "";
   return `<article class="stock detail-stock" data-code="${code}">
     <div class="ticker">${code}${bookmark}</div>
-    <dl class="price-pair"><div><dt>현재가</dt><dd>${priceText}${stock.quoteDelayed && price ? " (이전)" : ""}${bar(price)}</dd></div>
+    <dl class="price-pair"><div><dt>최근 확인 시세</dt><dd>${priceText}${stock.quoteDelayed && price ? " (이전)" : ""}${bar(price)}</dd></div>
       <div><dt>평균 목표주가</dt><dd>${targetText}${stock.consensusDelayed && target ? " (이전)" : ""}${bar(target)}</dd></div></dl>
-    <a class="toss-link" href="https://www.tossinvest.com/stocks/A${encodeURIComponent(stock.code)}/order"
+    <p class="caption">주가와 목표주가는 수집 시점의 자료이며 실시간 시세·확정 수익을 의미하지 않습니다. 정확한 기준 시점은 아래 ‘주가 기준’을 확인하세요.</p>\n    <a class="toss-link" href="https://www.tossinvest.com/stocks/A${encodeURIComponent(stock.code)}/order"
        target="_blank" rel="noopener noreferrer" aria-label="토스증권에서 보기 · ${name} (새 창)">토스증권에서 보기 <span aria-hidden="true">↗</span></a>
     <div class="detail">${outlookSection(stock, signal)}${investmentSignalSection(stock)}${investmentSection(stock)}${priceChart(stock)}${marketDetails(stock, upside)}
     ${event ? quarterSection(event) : '<p class="caption">확인된 배당 일정 없음</p>'}
@@ -714,6 +714,15 @@ document.getElementById("calendar")?.addEventListener("click", event => {
     selectedDay = "";
   }
   resetList();
+});
+document.getElementById("refresh-data")?.addEventListener("click", async event => {
+ const button=event.currentTarget;
+ if(button.disabled)return;
+ button.disabled=true;
+ const before=updated.textContent;
+ updated.textContent="최신 공시·시세를 확인하는 중입니다.";
+ try{await loadStocks()}catch{updated.textContent=before+" · 새로고침 확인 실패"}
+ finally{button.disabled=false}
 });
 selectView();
 loadStocks();
