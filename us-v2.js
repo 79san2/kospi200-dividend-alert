@@ -17,7 +17,7 @@ const yieldPct=s=>price(s)&&annual(s)>0?annual(s)/price(s)*100:null;
 const upside=s=>price(s)&&Number.isFinite(Number(s.consensus?.targetPrice))&&Number(s.consensus.targetPrice)>0?(Number(s.consensus.targetPrice)/price(s)-1)*100:null;
 const verified=s=>events(s).length>0;
 const candidates=new Set("ABBV ABT AEP AMGN APD AVGO AXP BAC BDX BLK BMY CAT CL CLX CME COP COST CSCO CVX D DHR DUK EMR EOG ETN FDX GD GILD GIS GS HD HON IBM ITW JNJ JPM KO LIN LLY LMT LOW MA MCD MDT MET MMM MO MRK MS MSFT NEE NKE O PEP PFE PG PM PRU QCOM RTX SBUX SCHW SHW SO SPG T TGT TJX TMO TXN UNH UNP UPS USB V VZ WFC WM WMT XOM YUM".split(" "));
-const visible=()=>stocks.filter(s=>verified(s));
+const visible=()=>stocks; // The complete S&P 500 roster belongs in the All Stocks view, including stocks with no verified dividend event.
 const dateKey=d=>d.toLocaleDateString("sv-SE",{timeZone:"America/New_York"});
 const future=s=>(s.upcomingDividends||[]).filter(e=>e.exDate&&e.exDate>=today()&&e.confirmed===true);
 const link=(url,label)=>url&&/^https:\/\//.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>':"";
@@ -96,15 +96,15 @@ function render(){
  $("uc-title").textContent=schedule?"배당 일정":view==="saved"?"관심 종목":"전체 종목";
  $("uc-calendar").hidden=!schedule;$("uc-events").hidden=!schedule;$("uc-upcoming").hidden=!schedule;$("uc-tools").hidden=schedule;$("uc-list").hidden=schedule;
  if(schedule){calendar();$("uc-count").textContent="이달 배당락 기록";}
- const term=$("uc-search").value.trim().toLowerCase(),filter=$("uc-sector").value;
- let rows=visible().filter(s=>(view!=="saved"||favs.has(s.ticker))&&(!filter||s.sector===filter)&&(!term||(name(s)+" "+s.ticker).toLowerCase().includes(term)));
+ const term=$("uc-search").value.trim().toLowerCase(),filter=$("uc-sector").value,dividendFilter=$("uc-dividend-filter").value;
+ let rows=visible().filter(s=>(view!=="saved"||favs.has(s.ticker))&&(!filter||s.sector===filter)&&(dividendFilter==="all"||(dividendFilter==="with"&&verified(s))||(dividendFilter==="without"&&!verified(s)))&&(!term||(name(s)+" "+s.ticker).toLowerCase().includes(term)));
  const order=$("uc-sort").value;
- rows.sort((a,b)=>order==="yield"?(yieldPct(b)??-999)-(yieldPct(a)??-999):order==="upside"?(upside(b)??-999)-(upside(a)??-999):name(a).localeCompare(name(b),"ko"));
+ rows.sort((a,b)=>order==="dividends"?Number(verified(b))-Number(verified(a))||name(a).localeCompare(name(b),"ko"):order==="yield"?(yieldPct(b)??-999)-(yieldPct(a)??-999):order==="upside"?(upside(b)??-999)-(upside(a)??-999):name(a).localeCompare(name(b),"ko"));
  if(!schedule){
   $("uc-count").textContent=rows.length+"개 종목";
   $("uc-list").innerHTML=rows.slice(0,limit).map(s=>{
    const u=upside(s),y=yieldPct(s),e=last(s),saved=favs.has(s.ticker);
-   return '<article class="stock uc-list-row"><button type="button" class="bookmark uc-save" data-save="'+esc(s.ticker)+'" aria-pressed="'+saved+'" aria-label="'+esc(name(s))+' 관심 종목 '+(saved?"해제":"등록")+'"><svg class="icon"><use href="#i-bookmark"/></svg></button><button type="button" class="stock-link uc-stock-open" data-stock="'+esc(s.ticker)+'"><span class="identity"><strong>'+esc(name(s))+'</strong><small>'+esc(s.ticker)+' · '+esc(s.sector)+'</small></span><span class="quote"><small>최근 확인 시세</small><strong>'+fmt(price(s))+'</strong></span><svg class="icon chevron"><use href="#i-chevron"/></svg><span class="market-preview"><span>목표주가 <b>'+fmt(s.consensus?.targetPrice)+'</b></span><span class="'+(u>0?"outlook-label":"")+'">상승여력 <b>'+(u==null?"미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></span><span>과거 배당수익률 <b>'+(y==null?"미확보":y.toFixed(2)+"%")+'</b></span><span>최근 배당 <b>'+(e?fmt(e.amount):"미확보")+'</b></span></span></button></article>';
+   return '<article class="stock uc-list-row"><button type="button" class="bookmark uc-save" data-save="'+esc(s.ticker)+'" aria-pressed="'+saved+'" aria-label="'+esc(name(s))+' 관심 종목 '+(saved?"해제":"등록")+'"><svg class="icon"><use href="#i-bookmark"/></svg></button><button type="button" class="stock-link uc-stock-open" data-stock="'+esc(s.ticker)+'"><span class="identity"><strong>'+esc(name(s))+'</strong><small>'+esc(s.ticker)+' · '+esc(s.sector)+(verified(s)?" · 배당 이력 확인":" · 배당 자료 미확보")+'</small></span><span class="quote"><small>최근 확인 시세</small><strong>'+fmt(price(s))+'</strong></span><svg class="icon chevron"><use href="#i-chevron"/></svg><span class="market-preview"><span>목표주가 <b>'+fmt(s.consensus?.targetPrice)+'</b></span><span class="'+(u>0?"outlook-label":"")+'">상승여력 <b>'+(u==null?"미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></span><span>과거 배당수익률 <b>'+(y==null?"미확보":y.toFixed(2)+"%")+'</b></span><span>최근 배당 <b>'+(e?fmt(e.amount):"미확보")+'</b></span></span></button></article>';
   }).join("")||(view==="saved"?'<p class="empty">관심 종목이 없습니다. 종목 옆 북마크로 등록하세요.</p>':'<p class="empty">검색 조건에 맞는 배당 이력 종목이 없습니다.</p>');
  }
  $("uc-more").hidden=schedule||rows.length<=limit;
@@ -112,5 +112,43 @@ function render(){
 }
 
 document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.copyTicker){const ticker=b.dataset.copyTicker;if(navigator.clipboard?.writeText){navigator.clipboard.writeText(ticker).then(()=>{b.textContent="복사 완료: "+ticker}).catch(()=>{b.textContent="티커: "+ticker})}else{b.textContent="티커: "+ticker}return}if(b.dataset.view)setView(b.dataset.view);else if(b.dataset.stock){let s=stocks.find(x=>x.ticker===b.dataset.stock);if(s)detail(s)}else if(b.dataset.save){let t=b.dataset.save;favs.has(t)?favs.delete(t):favs.add(t);try{localStorage.setItem(key,JSON.stringify([...favs]))}catch{}render()}else if(b.dataset.month){month=Math.max(-24,Math.min(12,month+Number(b.dataset.month)));day="";render()}else if(b.hasAttribute("data-clear-day")){day="";render()}else if(b.dataset.day){day=day===b.dataset.day?"":b.dataset.day;render()}});
-$("uc-search").oninput=render;$("uc-sector").onchange=render;$("uc-sort").onchange=render;$("uc-more").onclick=()=>{limit+=30;render()};
-fetch("./data/sp500.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(d=>{stocks=d.stocks||[];for(let sec of [...new Set(visible().map(s=>s.sector))].sort()){let o=document.createElement("option");o.value=sec;o.textContent=sec;$("uc-sector").append(o)}$("uc-health").textContent="S&P 500 "+stocks.length+"개 구성종목 · 과거 배당 자료 "+stocks.filter(verified).length+"개 검증 · 갱신 "+(d.updated||"확인 대기")+(stocks.some(verified)?"":" · 배당 자료 연결 대기, 대표 과거 배당주 목록 표시");render()}).catch(e=>{$("uc-health").textContent="데이터를 불러오지 못했습니다: "+e.message});
+$("uc-search").oninput=render;$("uc-sector").onchange=render;$("uc-dividend-filter").onchange=render;$("uc-sort").onchange=render;$("uc-more").onclick=()=>{limit+=30;render()};
+// Fetch both published Pages data and the latest committed source. A Pages
+// deployment can lag behind the scheduled data collector; never silently
+// overwrite a newer successful response with an older response.
+let latestUS="";
+async function readUS(url){
+ const ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),12000);
+ try{
+  const response=await fetch(url,{cache:"no-store",signal:ctrl.signal});
+  if(!response.ok)throw Error("HTTP "+response.status);
+  const d=await response.json();
+  if(!Array.isArray(d.stocks)||d.stocks.length<490||d.stocks.length>530)throw Error("구성종목 자료 오류");
+  return d;
+ }finally{clearTimeout(timeout)}
+}
+async function loadUS(){
+ const urls=["./data/sp500.json"];
+ if(location.hostname==="79san2.github.io")urls.push("https://raw.githubusercontent.com/79san2/kospi200-dividend-alert/main/data/sp500.json");
+ let successful=0;
+ await Promise.allSettled(urls.map(async url=>{
+  const d=await readUS(url);
+  successful++;
+  if(latestUS&&String(d.updated||"")<latestUS)return;
+  latestUS=String(d.updated||"");
+  stocks=d.stocks;
+  const sectors=[...new Set(stocks.map(s=>s.sector).filter(Boolean))].sort();
+  const existing=$("uc-sector").value;
+  $("uc-sector").innerHTML='<option value="">전체 업종</option>';
+  for(const sec of sectors){const o=document.createElement("option");o.value=sec;o.textContent=sec;$("uc-sector").append(o)}
+  $("uc-sector").value=sectors.includes(existing)?existing:"";
+  const confirmed=stocks.filter(verified).length,withPrices=stocks.filter(s=>price(s)>0).length,withTargets=stocks.filter(s=>Number(s.consensus?.targetPrice)>0).length;
+  const checkedAt=Date.parse(d.updated||"");
+  const days=Number.isFinite(checkedAt)?Math.max(0,Math.floor((Date.now()-checkedAt)/86400000)):null;
+  const stale=days===null?" · 갱신일 미확인":days>3?" · ⚠ "+days+"일 전 자료 · 자동수집 확인 필요":"";
+  $("uc-health").textContent="수록 "+stocks.length+"개 · 배당 이력 "+confirmed+"개 · 주가 "+withPrices+"개 · 목표주가 "+withTargets+"개 · 갱신 "+(d.updated||"확인 대기")+stale+" · 향후 배당일은 공식 확정 시에만 표시";
+  render();
+ }));
+ if(!successful)$("uc-health").textContent="미국 종목 자료를 불러오지 못했습니다. 연결을 확인한 뒤 새로고침해 주세요.";
+}
+loadUS();
