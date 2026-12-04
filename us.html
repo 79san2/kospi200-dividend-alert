@@ -9,6 +9,12 @@
  <link rel="stylesheet" href="style.css?v=9">
  <style>
  .us-layout{max-width:840px;padding-top:26px}
+ .us-layout.schedule-layout{max-width:1120px}
+ .us-layout.schedule-layout .panel{max-width:none;width:100%;margin:0}
+ .us-layout.schedule-layout .hero{min-width:0}
+ .us-hero-summary{font-size:13px;color:#d4e8d9;margin:12px 0}
+ .us-hero-summary strong{font-size:17px;color:#f0f8e6}
+ .us-hero-week{margin-top:22px}
  .us-layout .panel{max-width:780px;margin:0 auto}
  .us-country{display:inline-flex;align-items:center;gap:6px;padding:9px 12px;border:1px solid #b8d0c1;border-radius:12px;color:var(--green);text-decoration:none;font-size:13px;font-weight:700;margin-left:auto;white-space:nowrap}
  .uc-note{font-size:12px;color:var(--sub);line-height:1.65;margin:14px 0 8px}
@@ -53,6 +59,8 @@
  .cal-footer button{font-size:12px}
  @media(max-width:760px){
   .us-layout{padding-top:17px}
+  .us-layout.schedule-layout{display:block}
+  .us-layout.schedule-layout .hero{margin-bottom:16px}
   .us-country{font-size:12px;padding:8px 10px}
   .uc-date-row .uc-event{align-items:flex-start;flex-direction:column;gap:2px}
   .uc-event small{text-align:left}
@@ -80,6 +88,7 @@
   <a class="us-country" href="./index.html">🇰🇷 한국 코스피200</a>
  </div></header>
  <main class="layout us-layout">
+  <aside id="uc-overview" class="hero" aria-label="미국 배당 일정 요약"></aside>
   <section id="uc-main" class="panel" aria-label="미국 S&amp;P 500 배당">
    <div class="panel-heading"><h2 id="uc-title">배당 일정</h2><span class="count" id="uc-count"></span></div>
    <p class="uc-note">미국 현지 기준 배당락일입니다. 과거 기록과 향후 공식 확정 일정을 구분하며, 미확정 매수일·지급일은 추정하지 않습니다.</p>
@@ -97,6 +106,6 @@
   </section>
   <article id="uc-detail" class="panel" hidden></article>
  </main>
- <script src="us-v2.js?v=10"></script>
+ <script src="us-v2.js?v=11"></script>
 </body>
 </html>
