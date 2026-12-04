@@ -80,8 +80,13 @@ def yahoo_dividends(ticker):
         print(f"미국 차트 조회 실패 {ticker}: {type(exc).__name__}")
         return None
 
+TARGET_SOURCE_AVAILABLE = True
+
 def yahoo_target(ticker):
-    """Try publicly accessible Yahoo quote-summary analyst consensus; absent on restricted endpoints."""
+    """Try a public analyst quote once per run when its endpoint is not blocked."""
+    global TARGET_SOURCE_AVAILABLE
+    if not TARGET_SOURCE_AVAILABLE:
+        return None
     from urllib.parse import quote
     url = "https://query1.finance.yahoo.com/v7/finance/quote?symbols=" + quote(ticker)
     try:
@@ -97,7 +102,14 @@ def yahoo_target(ticker):
             return None
         return {"targetPrice": round(float(value), 4), "analystCount": count,
                 "source": url, "checkedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds")}
-    except (HTTPError, URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
+    except HTTPError as exc:
+        if exc.code in (401, 403, 429):
+            TARGET_SOURCE_AVAILABLE = False
+            print(f"::warning::미국 목표주가 제공처 접근 제한 (HTTP {exc.code}); 이번 실행에서 추가 호출 중단")
+        else:
+            print(f"목표주가 조회 불가 {ticker}: HTTP {exc.code}")
+        return None
+    except (URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
         print(f"목표주가 조회 불가 {ticker}: {type(exc).__name__}")
         return None
 
