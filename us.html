@@ -1,3 +1,102 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173b32"><title>미국 S&P 500 배당 알리미</title><link rel="stylesheet" href="style.css?v=9"><style>
-.uc-wrap{max-width:1050px;margin:auto;padding:20px 14px 70px}.uc-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.uc-top h1{font-size:23px;margin:8px 0}.uc-nav{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0}.uc-nav button,.uc-month button,.uc-save,#uc-back{border:0;border-radius:11px;background:#eaf0e9;padding:11px 15px;cursor:pointer}.uc-nav button[aria-current=true]{background:#174d38;color:white}.uc-muted{color:#66746d;font-size:13px;line-height:1.6}.uc-panel{background:white;border:1px solid #d8e3dc;border-radius:18px;padding:18px}.uc-tools{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}.uc-tools input,.uc-tools select{min-width:150px;flex:1;padding:12px;border:1px solid #d8e3dc;border-radius:10px}.uc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.uc-stock{border:1px solid #dbe5dd;border-radius:15px;padding:12px}.uc-stock-open{display:block;width:100%;border:0;background:none;text-align:left;cursor:pointer;color:inherit}.uc-stock h3{font-size:16px;margin:5px 0}.uc-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.uc-metrics div{padding:10px;background:#f2f6f2;border-radius:10px;display:flex;flex-direction:column;gap:5px;min-width:0}.uc-metrics small{font-size:11px;color:#60736a}.uc-metrics b{font-size:14px;overflow-wrap:anywhere}.uc-red{color:#c12d36}.uc-month{display:flex;justify-content:space-between;align-items:center;margin:12px 0}.uc-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.uc-week{text-align:center;font-size:12px;color:#60736a;padding:9px 0}.uc-day{border:1px solid #e0e9e2;border-radius:9px;min-height:57px;background:white;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}.uc-day.active{background:#e4f1e9;border-color:#187250}.uc-day span{font-size:10px;color:#167453}.uc-event{display:block;width:100%;padding:12px;border:1px solid #d8e3dc;background:white;border-radius:10px;text-align:left;margin:5px 0}.uc-history>div{display:flex;justify-content:space-between;border-bottom:1px solid #e6ebe6;padding:9px}.uc-bars{display:flex;align-items:end;height:130px;gap:5px;margin:16px 0}.uc-bars div{flex:1;display:flex;align-items:center;flex-direction:column;justify-content:end;height:100%;min-width:0}.uc-bars span{width:80%;background:#2b8062;border-radius:4px 4px 0 0}.uc-bars small{font-size:9px}.uc-panel section{padding:12px 0;border-bottom:1px solid #e6ebe6}.uc-panel a{color:#126a4e}.uc-more{display:block;margin:20px auto;padding:12px 20px}.uc-note{background:#eef4ef;border-radius:12px;padding:12px;font-size:13px;line-height:1.7}
-body{padding-bottom:76px}.uc-nav{position:fixed;bottom:0;left:0;right:0;margin:0;z-index:20;display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:#fff;border-top:1px solid #dce6dd;padding:8px 5px max(9px,env(safe-area-inset-bottom));box-shadow:0 -4px 15px #152e2610}.uc-nav button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;background:transparent;border-radius:13px;font-size:12px;font-weight:700;padding:9px 2px}.uc-nav button[aria-current=true]{background:#e4f3e9;color:#185a3c}.uc-stock-open h3{font-size:18px;color:#a92c46}.uc-stock-open .uc-red{color:#b52b42}.uc-schedule-row{padding:14px 3px;border-bottom:1px solid #e4e9e5}.uc-schedule-row h3{font-size:15px;color:#35638a;margin:0 0 12px}.uc-schedule-row .uc-event{font-size:16px;font-weight:700}.uc-schedule-row small{font-weight:400;color:#6a776e}</style></head><body><main class="uc-wrap"><header class="uc-top"><div><a href="./index.html">← 한국 코스피200</a><h1>🇺🇸 S&P 500 배당 알리미</h1></div></header><nav class="uc-nav"><button data-view="schedule" aria-current="true">▦<span>배당 달력</span></button><button data-view="all">▦<span>전체 종목</span></button><button data-view="saved">☆<span>관심 종목</span></button></nav><p class="uc-note">한국 배당주 앱과 같은 달력·종목 목록·상세정보 구조입니다. 미국은 확인된 과거 배당 이력과 지연 시세를 우선 수집하며, 미래 배당락일과 목표주가는 확인된 경우에만 표시합니다. 빈 달력은 배당이 없다는 의미가 아닙니다.</p><p id="uc-health" class="uc-muted">미국 종목 자료를 불러오는 중입니다.</p><div id="uc-main" class="uc-panel"><div id="uc-calendar"></div><div id="uc-events"></div><div id="uc-upcoming"></div><h3 id="uc-stocks-heading">미국 배당주 종목 목록</h3><div id="uc-tools" class="uc-tools" hidden><input id="uc-search" type="search" placeholder="영어·한국어 종목명 / 티커 검색"><select id="uc-sector"><option value="">전체 업종</option></select><select id="uc-sort"><option value="name">종목명순</option><option value="upside">상승여력순</option><option value="yield">배당수익률순</option></select></div><p id="uc-count" class="uc-muted"></p><div id="uc-list" class="uc-grid"></div><button id="uc-more" class="uc-more" hidden>종목 더 보기</button></div><article id="uc-detail" class="uc-panel" hidden></article></main><script src="us-v2.js?v=7"></script></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#173b32">
+ <title>S&amp;P 500 배당 알리미</title>
+ <link rel="icon" type="image/png" href="icons/dividend-192.png">
+ <link rel="stylesheet" href="style.css?v=9">
+ <style>
+ .us-layout{max-width:840px;padding-top:26px}
+ .us-layout .panel{max-width:780px;margin:0 auto}
+ .us-country{display:inline-flex;align-items:center;gap:6px;padding:9px 12px;border:1px solid #b8d0c1;border-radius:12px;color:var(--green);text-decoration:none;font-size:13px;font-weight:700;margin-left:auto;white-space:nowrap}
+ .uc-note{font-size:12px;color:var(--sub);line-height:1.65;margin:14px 0 8px}
+ .uc-schedule-title{font-size:17px;letter-spacing:-.03em;margin:22px 0 12px}
+ .uc-date-row{padding:12px 1px 11px;border-bottom:1px solid var(--line)}
+ .uc-date-row>span{display:block;font-size:12px;color:var(--green);font-weight:650;margin:0 0 5px}
+ .uc-event{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:left;border:0;background:transparent;padding:8px 1px;min-height:42px;color:var(--ink);cursor:pointer}
+ .uc-event strong{font-size:15px;font-weight:700}
+ .uc-event small{font-size:12px;font-weight:550;color:var(--sub);white-space:normal;text-align:right}
+ .uc-event:hover{background:#eef5ed;border-radius:8px}
+ .uc-muted{font-size:12px;line-height:1.7;color:var(--sub)}
+ .uc-list-row .uc-stock-open{border:0;background:transparent;width:100%;text-align:left;cursor:pointer;color:inherit}
+ .uc-list-row .uc-stock-open:hover{background:#f0f5ef;border-radius:10px}
+ .uc-list-row .market-preview>span{white-space:nowrap}
+ .uc-list-row .bookmark{top:11px}
+ .uc-red{color:#b52734}
+ .uc-detail-badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:8px 0 18px}
+ .uc-detail-badges>span{display:flex;flex-direction:column;gap:5px;background:#f3f7f3;border-radius:12px;padding:13px;font-size:12px;color:var(--sub)}
+ .uc-detail-badges b{font-size:17px;color:var(--green)}
+ .uc-detail-badges b.uc-red{color:#b52734}
+ .uc-detail-section{border-top:1px solid var(--line);padding:17px 0}
+ .uc-detail-section h3{font-size:17px;margin:0 0 12px}
+ .uc-kv{margin:0}
+ .uc-kv>div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #edf0eb;font-size:13px}
+ .uc-kv dt{color:var(--sub)}
+ .uc-kv dd{text-align:right;font-weight:700;margin:0}
+ .uc-history>div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #edf0eb;font-size:13px}
+ .uc-bars{display:flex;align-items:end;gap:5px;height:126px;margin:20px 0 12px}
+ .uc-bars>div{flex:1;display:flex;align-items:center;flex-direction:column;justify-content:end;height:100%;min-width:0}
+ .uc-bars span{width:78%;background:#2b8062;border-radius:4px 4px 0 0}
+ .uc-bars small{font-size:9px;color:var(--sub)}
+ .uc-copy-ticker{border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#eff5f0;font-size:13px;color:var(--green);font-weight:650;min-height:44px}
+ .uc-sources{font-size:12px;line-height:1.8}
+ .uc-sources a{color:var(--green);text-underline-offset:2px}
+ #uc-back{min-height:42px;border:0;background:transparent;color:var(--green);font-size:14px;font-weight:650;padding:0 6px;margin:0 0 8px -6px}
+ #uc-tools{margin:17px 0 6px}
+ #uc-tools .uc-filters{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:10px}
+ #uc-sector{border:1px solid var(--line);background:#f3f6f1;min-height:40px;border-radius:10px;padding:0 8px;color:var(--ink);font-size:12px;max-width:100%}
+ .us-layout .calendar{margin-bottom:8px}
+ .cal-grid button small{font-size:10px}
+ .cal-footer{font-size:11px}
+ .cal-footer button{font-size:12px}
+ @media(max-width:760px){
+  .us-layout{padding-top:17px}
+  .us-country{font-size:12px;padding:8px 10px}
+  .uc-date-row .uc-event{align-items:flex-start;flex-direction:column;gap:2px}
+  .uc-event small{text-align:left}
+  .uc-list-row .market-preview{gap:3px 12px}
+  .uc-detail-badges{gap:6px}
+  .us-layout .panel-heading h2{font-size:21px}
+ }
+ </style>
+</head>
+<body>
+ <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 5h2m4 0h2"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 5.5A2.5 2.5 0 0 1 8.5 3h7A2.5 2.5 0 0 1 18 5.5V21l-6-4-6 4z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m8 10 4 4 4-4"/></symbol>
+  </svg>
+ <header class="mast"><div class="mast-inner">
+  <div class="brand"><img src="icons/dividend-192.png" width="40" height="40" alt=""><div><span>S&amp;P 500 · UNITED STATES</span><h1>배당 알리미</h1></div></div>
+  <nav class="nav" aria-label="주 메뉴">
+   <button type="button" data-view="schedule" aria-current="page"><svg class="icon"><use href="#i-calendar"/></svg>배당 달력</button>
+   <button type="button" data-view="all"><svg class="icon"><use href="#i-grid"/></svg>전체 종목</button>
+   <button type="button" data-view="saved"><svg class="icon"><use href="#i-bookmark"/></svg>관심 종목</button>
+  </nav>
+  <a class="us-country" href="./index.html">🇰🇷 한국 코스피200</a>
+ </div></header>
+ <main class="layout us-layout">
+  <section id="uc-main" class="panel" aria-label="미국 S&amp;P 500 배당">
+   <div class="panel-heading"><h2 id="uc-title">배당 일정</h2><span class="count" id="uc-count"></span></div>
+   <p class="uc-note">미국 현지 기준 배당락일입니다. 과거 기록과 향후 공식 확정 일정을 구분하며, 미확정 매수일·지급일은 추정하지 않습니다.</p>
+   <section id="uc-calendar" class="calendar" aria-label="월간 배당 달력"></section>
+   <div id="uc-events"></div>
+   <div id="uc-upcoming"></div>
+   <div id="uc-tools" hidden>
+    <label class="search-field"><svg class="icon"><use href="#i-search"/></svg><input id="uc-search" type="search" placeholder="영어·한국어 종목명 / 티커 검색" aria-label="미국 종목 검색"></label>
+    <div class="uc-filters"><select id="uc-sector" aria-label="업종 선택"><option value="">전체 업종</option></select>
+    <label class="sort-field">정렬 <select id="uc-sort" aria-label="종목 정렬"><option value="name">종목명순</option><option value="upside">목표주가 상승여력순</option><option value="yield">최근 12개월 배당수익률순</option></select></label></div>
+   </div>
+   <div id="uc-list" class="stocks"></div>
+   <button id="uc-more" type="button" class="more" hidden>종목 더 보기</button>
+   <p id="uc-health" class="updated" role="status">미국 종목 자료를 불러오는 중입니다.</p>
+  </section>
+  <article id="uc-detail" class="panel" hidden></article>
+ </main>
+ <script src="us-v2.js?v=10"></script>
+</body>
+</html>
