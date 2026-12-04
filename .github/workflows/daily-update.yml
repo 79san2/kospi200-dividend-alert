@@ -43,10 +43,15 @@ jobs:
           git add data/stocks.json data/kospi200.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update stock data"
-          git fetch origin main
-          if ! git rebase origin/main; then
-            git rebase --abort
-            echo "::error::Concurrent data change; rerun on latest main"
-            exit 1
-          fi
-          git push origin HEAD:main
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo "::error::Data merge conflict; existing data retained"
+              exit 1
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Concurrent repository update; retry $attempt/5"
+            sleep $((attempt * 3))
+          done
+          exit 1
