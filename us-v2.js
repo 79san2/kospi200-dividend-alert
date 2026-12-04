@@ -57,7 +57,7 @@ function priceChart(s){
  if(entries.length<2)return '<p class="uc-muted">주가 그래프 데이터 수집 대기</p>';
  const vals=entries.map(x=>x[1]),min=Math.min(...vals),max=Math.max(...vals);
  const coords=vals.map((v,i)=>(12+i*316/(vals.length-1)).toFixed(1)+","+(120-(max===min?0.5:(v-min)/(max-min))*100).toFixed(1)).join(" ");
- return '<svg class="price-chart" viewBox="0 0 350 145" role="img" aria-label="최근 '+entries.length+'거래일 종가 그래프" style="width:100%;max-width:520px"><polyline points="'+coords+'" fill="none" stroke="#216b50" stroke-width="2.5"/><text x="12" y="140" font-size="11">'+esc(entries[0][0])+'</text><text x="330" y="140" text-anchor="end" font-size="11">'+esc(entries.at(-1)[0])+'</text></svg><p class="uc-muted">최저 '+fmt(min)+' · 최고 '+fmt(max)+' · 종가 기준</p>';
+ return '<svg class="price-chart" viewBox="0 0 350 145" role="img" aria-label="최근 '+entries.length+'거래일 종가 그래프" style="width:100%;max-width:520px"><polyline points="'+coords+'" fill="none" stroke="#216b50" stroke-width="2.5"/><text x="12" y="140" font-size="11">'+esc(entries[0][0])+'</text><text x="330" y="140" text-anchor="end" font-size="11">'+esc(entries.at(-1)[0])+'</text></svg><p class="uc-muted">최저 '+fmt(min)+' · 최고 '+fmt(max)+' · 종가 기준 · Yahoo Finance 공개 시세(비공식)</p>';
 }
 
 function detail(s){
@@ -149,7 +149,8 @@ async function loadUS(){
   const checkedAt=Date.parse(d.updated||"");
   const days=Number.isFinite(checkedAt)?Math.max(0,Math.floor((Date.now()-checkedAt)/86400000)):null;
   const stale=days===null?" · 갱신일 미확인":days>3?" · ⚠ "+days+"일 전 자료 · 자동수집 확인 필요":"";
-  $("uc-health").textContent="수록 "+stocks.length+"개 · 배당 이력 "+confirmed+"개 · 주가 "+withPrices+"개 · 목표주가 "+withTargets+"개 · 갱신 "+(d.updated||"확인 대기")+stale+" · 향후 배당일은 공식 확정 시에만 표시";
+  const evidenceNote=d.dividendDataStatus==="sourceUnavailable"?" · SEC 공시 직접 확인 제한, 과거 배당 이력은 Yahoo 공개 시세 참고":"";
+  $("uc-health").textContent="수록 "+stocks.length+"개 · 배당 이력 "+confirmed+"개 · 주가 "+withPrices+"개 · 목표주가 "+withTargets+"개 · 갱신 "+(d.updated||"확인 대기")+stale+evidenceNote+" · 향후 배당일은 공식 확정 시에만 표시";
   render();
  }));
  if(!successful)$("uc-health").textContent="미국 종목 자료를 불러오지 못했습니다. 연결을 확인한 뒤 새로고침해 주세요.";
