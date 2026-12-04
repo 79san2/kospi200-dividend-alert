@@ -73,10 +73,26 @@ function detail(s){
 }
 
 
+function renderOverview(){
+ const ny=today(),upcoming=visible().flatMap(s=>future(s).map(e=>({...e,ticker:s.ticker,name:name(s)}))).sort((a,b)=>a.exDate.localeCompare(b.exDate));
+ const thisMonth=ny.slice(0,7),historyCount=visible().reduce((n,s)=>n+events(s).filter(e=>e.date?.startsWith(thisMonth)&&e.date<=ny).length,0);
+ const next=upcoming[0],dayNames=["일","월","화","수","목","금","토"];
+ const utc=new Date(ny+"T12:00:00Z"),weekStart=new Date(utc);weekStart.setUTCDate(utc.getUTCDate()-utc.getUTCDay());
+ let week='<ul class="week us-hero-week">'+dayNames.map((w,i)=>{const d=new Date(weekStart);d.setUTCDate(weekStart.getUTCDate()+i);const iso=d.toISOString().slice(0,10),has=visible().some(s=>events(s).some(e=>e.date===iso)||future(s).some(e=>e.exDate===iso));return '<li class="'+(iso===ny?"selected":"")+'"><span>'+w+'</span><b>'+d.getUTCDate()+'</b><i class="'+(has?"dot":"")+'"></i></li>'}).join("")+'</ul>';
+ let heading,primary,info;
+ if(next){
+  const remaining=Math.round((Date.parse(next.exDate+"T12:00:00Z")-Date.parse(ny+"T12:00:00Z"))/86400000);
+  heading="가장 가까운 확정 배당락일";primary=next.exDate.slice(5).replace("-","월 ")+"일";info=esc(next.name)+" · "+(remaining===0?"오늘":remaining+"일 후")+" · 마지막 매수일은 공시 확인 필요";
+ }else{heading="이달의 과거 배당락 기록";primary=historyCount+"건";info="향후 공식 확정 배당 일정은 아직 수집 대기 중입니다.";}
+ $("uc-overview").innerHTML='<div class="hero-top"><p class="hero-label">'+heading+'</p><span class="dday">S&amp;P 500</span></div><h2 class="'+(!next?"no-date":"")+'">'+primary+'</h2><p class="hero-info">'+info+'</p>'+week+'<p class="us-hero-summary">미국 현지 날짜 기준 · 이번 달 과거 기록 <strong>'+historyCount+'건</strong></p>';
+}
 function render(){
  $("uc-detail").hidden=true;$("uc-main").hidden=false;
  document.querySelectorAll("[data-view]").forEach(b=>{if(b.dataset.view===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
  const schedule=view==="schedule";
+ $("uc-overview").hidden=!schedule;
+ $("uc-overview").closest("main")?.classList.toggle("schedule-layout",schedule);
+ if(schedule)renderOverview();
  $("uc-title").textContent=schedule?"배당 일정":view==="saved"?"관심 종목":"전체 종목";
  $("uc-calendar").hidden=!schedule;$("uc-events").hidden=!schedule;$("uc-upcoming").hidden=!schedule;$("uc-tools").hidden=schedule;$("uc-list").hidden=schedule;
  if(schedule){calendar();$("uc-count").textContent="이달 배당락 기록";}
