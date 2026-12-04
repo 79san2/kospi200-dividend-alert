@@ -39,10 +39,12 @@ function calendar(){
   const h=records.filter(e=>e.kind==="history").length,c=records.length-h;
   cells+='<button class="uc-day '+(day===dt?"active":"")+'" data-day="'+dt+'"><strong>'+i+'</strong>'+(c?'<span>확정 '+c+'건</span>':"")+(h?'<span>과거 '+h+'건</span>':"")+'</button>';
  }
- $("uc-calendar").innerHTML='<div class="uc-month"><button data-month="-1">‹</button><strong>'+first.getFullYear()+'년 '+(first.getMonth()+1)+'월</strong><button data-month="1">›</button></div><p class="uc-muted">미국 현지 날짜 기준 · 과거 배당락일과 향후 확정 배당락일을 구분합니다.</p><div class="uc-days">'+cells+'</div>';
+ $("uc-calendar").innerHTML='<div class="uc-month"><button data-month="-1">‹</button><strong>'+first.getFullYear()+'년 '+(first.getMonth()+1)+'월</strong><button data-month="1">›</button></div><p class="uc-muted">미국 현지 날짜 기준 · 이달 배당락 기록 '+Object.keys(byDate).filter(d=>d.startsWith(ym)).reduce((n,d)=>n+byDate[d].length,0)+'건 · 과거/향후 확정 구분</p><div class="uc-days">'+cells+'</div>';
  $("uc-calendar").hidden=false;
  const futurePayments=visible().flatMap(s=>(s.upcomingDividends||[]).filter(e=>e.paymentDate&&e.paymentDate>=today()&&e.confirmed===true).map(e=>({...e,ticker:s.ticker,name:name(s)}))).sort((a,b)=>a.paymentDate.localeCompare(b.paymentDate));
  $("uc-upcoming").innerHTML='<h3>다가오는 배당금 지급 일정 (확정)</h3>'+(futurePayments.length?futurePayments.slice(0,50).map(e=>'<div class="uc-schedule-row"><h3>'+esc(e.paymentDate)+' · 지급 예정</h3><button class="uc-event" data-stock="'+esc(e.ticker)+'">'+esc(e.name)+' · '+fmt(e.amount)+' ›</button></div>').join(""):'<p class="uc-muted">향후 지급일 공식 확인 자료가 아직 연결되지 않았습니다. 과거 기록을 미래 일정으로 추정하지 않습니다.</p>');
+ const monthDates=Object.keys(byDate).filter(d=>d.startsWith(ym)&&byDate[d].length).sort();
+ if(!day && monthDates.length) day=monthDates.at(-1);
  const records=byDate[day]||[];
  $("uc-events").innerHTML=day?'<h3>'+esc(day)+' 배당락일 기록</h3>'+(records.length?records.map(e=>'<button class="uc-event" data-stock="'+esc(e.ticker)+'">'+esc(e.name)+' · 주당 '+fmt(e.amount)+' · '+(e.kind==="confirmed"?"향후 확정":"과거 실제 기록")+' ›</button>').join(""):'<p class="uc-muted">이 날짜에 확인된 배당락일 기록이 없습니다.</p>'):'<p class="uc-muted">달력의 날짜를 선택하면 해당 날짜의 배당락일 종목과 주당 배당금을 볼 수 있습니다. 이전 달로 이동하면 과거 배당 이력을 확인할 수 있습니다.</p>';
 }
