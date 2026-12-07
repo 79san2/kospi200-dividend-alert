@@ -35,7 +35,7 @@ function visibleEvent(stock) {
   if (stock.pendingNotice) {
     return {unavailable: "새 공시 확인 중", source: "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=" + stock.pendingNotice.rcept_no};
   }
-  const reported = stock.decision;
+  const reported = stock.decision?.receipt === "20261203800636" ? {...stock.decision, dividendType: "현물배당", inKindDetails: "보통주 1주당 자기주식 0.05715681주"} : stock.decision;
   const ir = stock.quarter;
   if (!reported) return ir;
   if (ir && reported.recordDate && ir.recordDate > reported.recordDate) return ir;
@@ -73,6 +73,7 @@ function quarterSection(q) {
   }
   return `<section><h3>${escapeHTML(q.period)}${q.period?.endsWith("배당") ? "" : " 배당"}</h3>
     <p class="amount">${q.amount == null ? "금액 확인 대기" : won.format(q.amount) + "원 <small>/ 1주</small>"}</p>
+    ${q.dividendType === "현물배당" ? `<p class="caption">현물 평가액 · 현금 지급액 아님. ${escapeHTML(q.inKindDetails || "")}</p>` : ""}
     ${status ? `<p class="status">${status}</p>` : ""}
     <dl>
       ${line("마지막 매수·보유일", q.lastBuyDate || "확인 대기")}
@@ -89,6 +90,7 @@ function quarterSection(q) {
 }
 
 function estimatedDividend(stock) {
+  if (stock.dividendPolicy?.verified !== true || !stock.dividendPolicy?.source || !stock.dividendPolicy?.checkedOn) return null;
   const today = koreaDate.format(new Date());
   const confirmed = visibleEvent(stock);
   const records = Object.values(stock.recordHistory || {})
@@ -110,7 +112,7 @@ function estimatedDividend(stock) {
       if (md.slice(0, 2) !== monthDay.slice(0, 2)) return false;
       return Math.abs(Number(md.slice(3)) - day) <= 7;
     }));
-    if (!matches.length) continue;
+    if (matches.length < 2) continue;
     for (const targetYear of [Number(today.slice(0,4)), Number(today.slice(0,4)) + 1]) {
       const target = targetYear + "-" + monthDay;
       const horizon = new Date(today + "T00:00:00Z").getTime() + 93 * dayMs;
@@ -185,7 +187,7 @@ function recentDay(day, today, maxAge) {
 
 function dividendEvidence(stock, today) {
   const event = visibleEvent(stock);
-  if (!event?.unavailable && event?.amount > 0 && event.source &&
+  if (!event?.unavailable && event?.dividendType !== "현물배당" && event?.amount > 0 && event.source &&
       (recentDay(event.publishedOn, today, 365) || recentDay(event.recordDate, today, 365))) {
     return {label: event.period, amount: event.amount, source: event.source};
   }
@@ -373,7 +375,7 @@ function stockCard(stock, detail = false) {
   const annual = history[0];
   const useAnnual = !event && annual;
   const amount = useAnnual ? annual.amount : event?.amount;
-  const label = useAnnual ? annual.year + "년 연간" : event?.period || "";
+  const label = useAnnual ? annual.year + "년 연간" : [event?.period, event?.dividendType === "현물배당" ? "현물 평가액" : ""].filter(Boolean).join(" · ");
   const saved = favorites.has(stock.code);
   const name = escapeHTML(stock.name);
   const code = escapeHTML(stock.code);
