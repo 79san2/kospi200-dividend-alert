@@ -94,17 +94,13 @@ function detail(s){
 
 
 function renderOverview(){
- const ny=today(),upcoming=visible().flatMap(s=>future(s).map(e=>({...e,ticker:s.ticker,name:name(s)}))).sort((a,b)=>a.exDate.localeCompare(b.exDate));
- const thisMonth=ny.slice(0,7),historyCount=visible().reduce((n,s)=>n+events(s).filter(e=>e.date?.startsWith(thisMonth)&&e.date<=ny).length,0);
- const next=upcoming[0],dayNames=["일","월","화","수","목","금","토"];
- const utc=new Date(ny+"T12:00:00Z"),weekStart=new Date(utc);weekStart.setUTCDate(utc.getUTCDate()-utc.getUTCDay());
- let week='<ul class="week us-hero-week">'+dayNames.map((w,i)=>{const d=new Date(weekStart);d.setUTCDate(weekStart.getUTCDate()+i);const iso=d.toISOString().slice(0,10),has=visible().some(s=>events(s).some(e=>e.date===iso)||future(s).some(e=>e.exDate===iso));return '<li class="'+(iso===ny?"selected":"")+'"><span>'+w+'</span><b>'+d.getUTCDate()+'</b><i class="'+(has?"dot":"")+'"></i></li>'}).join("")+'</ul>';
- let heading,primary,info;
- if(next){
-  const remaining=Math.round((Date.parse(next.exDate+"T12:00:00Z")-Date.parse(ny+"T12:00:00Z"))/86400000);
-  heading="가장 가까운 확정 배당락일";primary=next.exDate.slice(5).replace("-","월 ")+"일";info=esc(next.name)+" · "+(remaining===0?"오늘":remaining+"일 후")+" · 마지막 매수일은 공시 확인 필요";
- }else{heading="이달의 과거 배당락 기록";primary=historyCount+"건";info="향후 공식 확정 배당 일정은 아직 수집 대기 중입니다.";}
- $("uc-overview").innerHTML='<div class="hero-top"><p class="hero-label">'+heading+'</p><span class="dday">S&amp;P 500</span></div><h2 class="'+(!next?"no-date":"")+'">'+primary+'</h2><p class="hero-info">'+info+'</p>'+week+'<p class="us-hero-summary">미국 현지 날짜 기준 · 이번 달 과거 기록 <strong>'+historyCount+'건</strong></p>';
+ const ny=today(),items=scheduleRecords(visible(),ny),next=items.find(e=>e.kind==="buy"),ex=items.find(e=>e.kind==="ex"),payments=items.filter(e=>e.kind==="payment");
+ const dayNames=["일","월","화","수","목","금","토"],utc=new Date(ny+"T12:00:00Z"),weekStart=new Date(utc);weekStart.setUTCDate(utc.getUTCDate()-utc.getUTCDay());
+ const week='<ul class="week us-hero-week">'+dayNames.map((w,i)=>{const d=new Date(weekStart);d.setUTCDate(weekStart.getUTCDate()+i);const iso=d.toISOString().slice(0,10),has=items.some(e=>e.date===iso);return '<li class="'+(iso===ny?"selected":"")+'"><span>'+w+'</span><b>'+d.getUTCDate()+'</b><i class="'+(has?"dot":"")+'"></i></li>'}).join("")+'</ul>';
+ const item=next||ex,heading=next?"가장 가까운 마지막 매수일":ex?"가장 가까운 확정 배당락일":"다가오는 배당 일정";
+ const primary=item?item.date.slice(5).replace("-","월 ")+"일":"공시 확인 대기";
+ const info=item?esc(item.name)+(next?" · 미국 현지 매수 마감":" · 마지막 매수일 미확인"):"미국 공식 배당 일정 수집 대기 중입니다.";
+ $("uc-overview").innerHTML='<div class="hero-top"><p class="hero-label">'+heading+'</p><span class="dday">S&amp;P 500</span></div><h2 class="'+(!item?"no-date":"")+'">'+primary+'</h2><p class="hero-info">'+info+'</p>'+week+'<p class="us-hero-summary">미국 현지 기준 · 매수 마감 <strong>'+items.filter(e=>e.kind==="buy").length+'건</strong> · 지급 예정 <strong>'+payments.length+'건</strong></p>';
 }
 function render(){
  $("uc-detail").hidden=true;$("uc-main").hidden=false;
