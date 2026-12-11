@@ -1,5 +1,6 @@
 """Refresh the public S&P 500 membership list; no fabricated quotes or dividend dates."""
 import json
+import math
 import os
 from datetime import date
 from urllib.error import HTTPError, URLError
@@ -114,6 +115,51 @@ def yahoo_target(ticker):
         return None
 
 
+def operating_income_frames():
+    """Annual historical US-GAAP operating income; never an analyst forecast."""
+    result = {}
+    for year in (date.today().year - 2, date.today().year - 1):
+        url = f"https://data.sec.gov/api/xbrl/frames/us-gaap/OperatingIncomeLoss/USD/CY{year}.json"
+        try:
+            req = Request(url, headers={"User-Agent": os.environ.get("SEC_USER_AGENT", "DividendAlert contact admin@github.com"), "Accept": "application/json"})
+            with urlopen(req, timeout=30) as response:
+                payload = json.load(response)
+        except (HTTPError, URLError, TimeoutError, ValueError) as exc:
+            print(f"SEC 영업이익 조회 불가 {year}: {type(exc).__name__}")
+            continue
+        for item in payload.get("data", []):
+            try:
+                start, end = date.fromisoformat(item["start"]), date.fromisoformat(item["end"])
+                amount = item["val"]
+                if not 350 <= (end-start).days <= 380 or not isinstance(amount, (int, float)) or not math.isfinite(amount):
+                    continue
+                cik = str(int(item["cik"])).zfill(10)
+                result.setdefault(cik, {})[str(year)] = {
+                    "amount": amount, "start": start.isoformat(), "end": end.isoformat(),
+                    "accession": item.get("accn"), "source": url,
+                    "checkedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds")}
+            except (KeyError, TypeError, ValueError):
+                continue
+    return result
+
+
+def target_history(old, target):
+    """Record only genuinely collected target values, keyed by observation day."""
+    history = dict(old.get("targetHistory") or {})
+    for entry in (old.get("consensus"), target):
+        if not entry:
+            continue
+        stamp = str(entry.get("checkedAt") or entry.get("asOf") or "")[:10]
+        value = entry.get("targetPrice")
+        try:
+            date.fromisoformat(stamp)
+        except ValueError:
+            continue
+        if isinstance(value, (int, float)) and math.isfinite(value) and value > 0:
+            history[stamp] = value
+    return dict(sorted(history.items())[-120:])
+
+
 def main():
     request = Request(URL, headers={"User-Agent": "DividendAlert/1.0 (public constituent index; GitHub Pages)"})
     with urlopen(request, timeout=40) as response:
@@ -151,6 +197,7 @@ def main():
         except (ValueError, OSError):
             pass
     evidence, fetched = dividend_evidence()
+    operating = operating_income_frames()
 
     prior_by_ticker = {x.get("ticker"): x for x in prior.get("stocks", [])}
     # Prioritize never-checked constituents; avoid repeated retries for no-history stocks.
@@ -177,17 +224,28 @@ def main():
             stock["consensus"] = old["consensus"]
         if old.get("marketDividend"):
             stock["marketDividend"] = old["marketDividend"]
+        for field in ("upcomingDividends", "annualOperatingProfit"):
+            if old.get(field):
+                stock[field] = old[field]
+        actuals = dict(old.get("operatingIncomeActuals") or {})
+        actuals.update(operating.get(stock["cik"], {}))
+        if actuals:
+            stock["operatingIncomeActuals"] = dict(sorted(actuals.items())[-3:])
+        stock["targetHistory"] = target_history(old, None)
         if ticker in watchlist:
             info = yahoo_dividends(ticker)
             if info is not None:
                 stock["dividendCheck"] = {"checkedAt": datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds"), "result": "historicalEventsFound" if info["events"] else "noEventsInTwoYearWindow"}
-            if info and info["events"]:
-                stock["marketDividend"] = info
-                verified_count += 1
-            if info and info["events"]:
+            if info is not None:
+                if info["events"] or not old.get("marketDividend", {}).get("events"):
+                    stock["marketDividend"] = info
+                if info["events"]:
+                    verified_count += 1
+            if info is not None:
                 target = yahoo_target(ticker)
                 if target:
                     stock["consensus"] = target
+                    stock["targetHistory"] = target_history(old, target)
                     target_count += 1
     print(f"미국 주가·과거 배당 이력 수집 성공 {verified_count}개 / 목표주가 수집 {target_count}개")
 
