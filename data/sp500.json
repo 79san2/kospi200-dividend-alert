@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:22:49+09:00",
+  "updated": "2026-12-12T11:35:41+09:00",
   "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "sourceType": "public reference; not official S&P index license",
   "count": 503,
@@ -455,10 +455,9 @@
       "cik": "0001559720",
       "founded": "2008",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:35+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -556,8 +555,9 @@
         "lastPrice": 189.61,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:35+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ABT",
@@ -716,10 +716,9 @@
       "cik": "0000947484",
       "founded": "1995",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:36+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -817,8 +816,9 @@
         "lastPrice": 100.17,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:36+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ACN",
@@ -969,10 +969,9 @@
       "cik": "0000796343",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:35+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -1070,8 +1069,9 @@
         "lastPrice": 207.89,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:35+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ADI",
@@ -1524,10 +1524,9 @@
       "cik": "0000769397",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:36+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -1625,8 +1624,9 @@
         "lastPrice": 229.44,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:36+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "AEE",
@@ -2520,10 +2520,9 @@
       "cik": "0001086222",
       "founded": "1998",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:35+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -2621,8 +2620,9 @@
         "lastPrice": 109.33,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:35+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ALB",
@@ -2781,10 +2781,9 @@
       "cik": "0001097149",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:35+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -2882,8 +2881,9 @@
         "lastPrice": 147.63,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:35+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ALL",
@@ -3475,10 +3475,9 @@
       "cik": "0000002488",
       "founded": "1969",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:35+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -3576,8 +3575,9 @@
         "lastPrice": 420.28,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:35+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "AME",
@@ -4181,10 +4181,9 @@
       "cik": "0001018724",
       "founded": "1994",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:35+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -4282,8 +4281,9 @@
         "lastPrice": 252.39,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:35+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ANET",
@@ -4295,10 +4295,9 @@
       "cik": "0001596532",
       "founded": "2004",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:36+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -4396,8 +4395,9 @@
         "lastPrice": 189.56,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:36+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "AON",
@@ -5283,10 +5283,9 @@
       "cik": "0001751008",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:36+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -5384,8 +5383,9 @@
         "lastPrice": 448.53,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:36+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "APTV",
@@ -5397,10 +5397,9 @@
       "cik": "0001521332",
       "founded": "1994",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:36+09:00",
+        "checkedAt": "2026-12-12T11:35:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -5498,8 +5497,9 @@
         "lastPrice": 36.34,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:36+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:31+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ARE",
@@ -6397,10 +6397,9 @@
       "cik": "0001069183",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:36+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -6498,8 +6497,9 @@
         "lastPrice": 394.08,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:36+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "AXP",
@@ -6658,10 +6658,9 @@
       "cik": "0000866787",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:36+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -6759,8 +6758,9 @@
         "lastPrice": 3165.59,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:36+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "BA",
@@ -6772,10 +6772,9 @@
       "cik": "0000012927",
       "founded": "1916",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:37+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -6873,8 +6872,9 @@
         "lastPrice": 159.87,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:37+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "BAC",
@@ -7625,10 +7625,9 @@
       "cik": "0001664703",
       "founded": "2001",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:37+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -7726,8 +7725,9 @@
         "lastPrice": 175.94,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:37+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "BEN",
@@ -7739,7 +7739,7 @@
       "cik": "0000038777",
       "founded": "1947",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:42+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -7778,12 +7778,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 32.39,
-          "2026-07-30": 33.17,
-          "2026-07-31": 33.86,
-          "2026-08-03": 35.24,
-          "2026-08-04": 35.77,
-          "2026-08-05": 34.92,
           "2026-08-06": 34.0,
           "2026-08-07": 33.77,
           "2026-08-10": 33.52,
@@ -7867,12 +7861,18 @@
           "2026-11-30": 34.69,
           "2026-12-01": 35.02,
           "2026-12-02": 34.7,
-          "2026-12-03": 34.7
+          "2026-12-03": 34.7,
+          "2026-12-04": 34.14,
+          "2026-12-07": 33.6,
+          "2026-12-08": 33.54,
+          "2026-12-09": 33.83,
+          "2026-12-10": 32.34,
+          "2026-12-11": 31.72
         },
-        "lastPrice": 34.7,
+        "lastPrice": 31.72,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:42+09:00"
+        "checkedAt": "2026-12-12T11:35:37+09:00"
       },
       "targetHistory": {}
     },
@@ -8176,10 +8176,9 @@
       "cik": "0000875045",
       "founded": "1978",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:37+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -8277,8 +8276,9 @@
         "lastPrice": 301.84,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:37+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "BKNG",
@@ -9176,10 +9176,9 @@
       "cik": "0001067983",
       "founded": "1839",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:37+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -9277,8 +9276,9 @@
         "lastPrice": 560.72,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:37+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "BRO",
@@ -9437,10 +9437,9 @@
       "cik": "0000885725",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:37+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -9538,8 +9537,9 @@
         "lastPrice": 43.96,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:37+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "BX",
@@ -10858,10 +10858,9 @@
       "cik": "0001138118",
       "founded": "1906",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -10959,8 +10958,9 @@
         "lastPrice": 135.02,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CCI",
@@ -11250,10 +11250,9 @@
       "cik": "0000813672",
       "founded": "1988",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:37+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -11351,8 +11350,9 @@
         "lastPrice": 300.29,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:37+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CDW",
@@ -12246,10 +12246,9 @@
       "cik": "0001091667",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -12347,8 +12346,9 @@
         "lastPrice": 175.76,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CI",
@@ -12507,10 +12507,9 @@
       "cik": "0000936395",
       "founded": "1992",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -12608,8 +12607,9 @@
         "lastPrice": 243.01,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CINF",
@@ -13360,10 +13360,9 @@
       "cik": "0001058090",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -13461,8 +13460,9 @@
         "lastPrice": 40.01,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CMI",
@@ -13768,10 +13768,9 @@
       "cik": "0001071739",
       "founded": "1984",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -13869,8 +13868,9 @@
         "lastPrice": 60.89,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CNP",
@@ -14176,10 +14176,9 @@
       "cik": "0000820318",
       "founded": "1971",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -14277,8 +14276,9 @@
         "lastPrice": 255.83,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "COIN",
@@ -14290,10 +14290,9 @@
       "cik": "0001679788",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -14391,8 +14390,9 @@
         "lastPrice": 97.53,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "COO",
@@ -14404,10 +14404,9 @@
       "cik": "0000711404",
       "founded": "1958",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -14505,8 +14504,9 @@
         "lastPrice": 60.74,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "COP",
@@ -14963,10 +14963,9 @@
       "cik": "0001175454",
       "founded": "2000",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -15064,8 +15063,9 @@
         "lastPrice": 436.07,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CPRT",
@@ -15077,10 +15077,9 @@
       "cik": "0000900075",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -15178,8 +15177,9 @@
         "lastPrice": 32.02,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CPT",
@@ -15477,10 +15477,9 @@
       "cik": "0001100682",
       "founded": "1947",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -15578,8 +15577,9 @@
         "lastPrice": 326.71,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CRM",
@@ -15738,10 +15738,9 @@
       "cik": "0001535527",
       "founded": "2011",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -15839,8 +15838,9 @@
         "lastPrice": 231.4,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CSCO",
@@ -15999,10 +15999,9 @@
       "cik": "0001057352",
       "founded": "1987",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -16100,8 +16099,9 @@
         "lastPrice": 32.58,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CSX",
@@ -16554,10 +16554,9 @@
       "cik": "0001690820",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:38+09:00",
+        "checkedAt": "2026-12-12T11:35:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -16655,8 +16654,9 @@
         "lastPrice": 77.97,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:38+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:33+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "CVS",
@@ -17256,10 +17256,9 @@
       "cik": "0001792789",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:40+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -17357,8 +17356,9 @@
         "lastPrice": 172.37,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:40+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "DD",
@@ -17517,10 +17517,9 @@
       "cik": "0001561550",
       "founded": "2010",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -17618,8 +17617,9 @@
         "lastPrice": 165.35,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "DE",
@@ -17778,10 +17778,9 @@
       "cik": "0000910521",
       "founded": "1973",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:40+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -17879,8 +17878,9 @@
         "lastPrice": 75.66,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:40+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "DELL",
@@ -18905,10 +18905,9 @@
       "cik": "0000935703",
       "founded": "1986",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:40+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -19006,8 +19005,9 @@
         "lastPrice": 147.88,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:40+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "DOC",
@@ -20064,10 +20064,9 @@
       "cik": "0000927066",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:39+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -20165,8 +20164,9 @@
         "lastPrice": 160.51,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:39+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "DVN",
@@ -20325,10 +20325,9 @@
       "cik": "0001093557",
       "founded": "1999",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:40+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -20426,8 +20425,9 @@
         "lastPrice": 77.64,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:40+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "EBAY",
@@ -20586,10 +20586,109 @@
       "cik": "0001415404",
       "founded": "2008",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:39+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 87.03,
+          "2026-08-07": 90.04,
+          "2026-08-10": 89.15,
+          "2026-08-11": 87.98,
+          "2026-08-12": 92.5,
+          "2026-08-13": 91.68,
+          "2026-08-14": 91.89,
+          "2026-08-17": 92.51,
+          "2026-08-18": 90.0,
+          "2026-08-19": 88.44,
+          "2026-08-20": 86.92,
+          "2026-08-21": 86.81,
+          "2026-08-24": 85.32,
+          "2026-08-25": 86.52,
+          "2026-08-26": 85.61,
+          "2026-08-27": 86.47,
+          "2026-08-28": 86.84,
+          "2026-08-31": 86.44,
+          "2026-09-01": 86.04,
+          "2026-09-02": 86.69,
+          "2026-09-03": 89.79,
+          "2026-09-04": 89.8,
+          "2026-09-08": 93.42,
+          "2026-09-09": 91.32,
+          "2026-09-10": 91.85,
+          "2026-09-11": 93.14,
+          "2026-09-14": 93.89,
+          "2026-09-15": 92.1,
+          "2026-09-16": 93.46,
+          "2026-09-17": 94.08,
+          "2026-09-18": 93.46,
+          "2026-09-21": 95.36,
+          "2026-09-22": 95.46,
+          "2026-09-23": 92.72,
+          "2026-09-24": 90.38,
+          "2026-09-25": 90.11,
+          "2026-09-28": 89.22,
+          "2026-09-29": 89.89,
+          "2026-09-30": 89.41,
+          "2026-10-01": 88.25,
+          "2026-10-02": 94.25,
+          "2026-10-05": 98.21,
+          "2026-10-06": 100.01,
+          "2026-10-07": 97.69,
+          "2026-10-08": 93.36,
+          "2026-10-09": 94.84,
+          "2026-10-12": 95.1,
+          "2026-10-13": 91.56,
+          "2026-10-14": 87.86,
+          "2026-10-15": 86.85,
+          "2026-10-16": 85.37,
+          "2026-10-19": 86.2,
+          "2026-10-20": 86.39,
+          "2026-10-21": 92.64,
+          "2026-10-22": 85.79,
+          "2026-10-23": 89.08,
+          "2026-10-26": 89.26,
+          "2026-10-27": 90.39,
+          "2026-10-28": 94.3,
+          "2026-10-29": 97.66,
+          "2026-10-30": 96.94,
+          "2026-11-02": 98.23,
+          "2026-11-03": 101.94,
+          "2026-11-04": 98.62,
+          "2026-11-05": 89.92,
+          "2026-11-06": 94.62,
+          "2026-11-09": 101.19,
+          "2026-11-10": 104.16,
+          "2026-11-11": 102.2,
+          "2026-11-12": 98.13,
+          "2026-11-13": 100.0,
+          "2026-11-16": 99.47,
+          "2026-11-17": 99.16,
+          "2026-11-18": 96.92,
+          "2026-11-19": 92.31,
+          "2026-11-20": 84.26,
+          "2026-11-23": 88.25,
+          "2026-11-24": 85.6,
+          "2026-11-25": 85.74,
+          "2026-11-27": 88.77,
+          "2026-11-30": 91.91,
+          "2026-12-01": 93.57,
+          "2026-12-02": 94.87,
+          "2026-12-03": 93.53,
+          "2026-12-04": 90.59,
+          "2026-12-07": 92.55,
+          "2026-12-08": 94.93,
+          "2026-12-09": 96.43,
+          "2026-12-10": 94.19,
+          "2026-12-11": 94.14
+        },
+        "lastPrice": 94.14,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:34+09:00"
+      }
     },
     {
       "ticker": "ECL",
@@ -21042,7 +21141,7 @@
       "cik": "0001095073",
       "founded": "1973",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:40+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -21066,15 +21165,13 @@
           {
             "date": "2026-09-09",
             "amount": 2.0
+          },
+          {
+            "date": "2026-12-04",
+            "amount": 2.0
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 393.89,
-          "2026-07-30": 375.36,
-          "2026-07-31": 374.15,
-          "2026-08-03": 372.05,
-          "2026-08-04": 369.21,
-          "2026-08-05": 373.28,
           "2026-08-06": 370.35,
           "2026-08-07": 374.96,
           "2026-08-10": 369.9,
@@ -21158,12 +21255,18 @@
           "2026-11-30": 430.8,
           "2026-12-01": 424.75,
           "2026-12-02": 427.32,
-          "2026-12-03": 417.15
+          "2026-12-03": 417.15,
+          "2026-12-04": 416.28,
+          "2026-12-07": 415.75,
+          "2026-12-08": 414.03,
+          "2026-12-09": 412.79,
+          "2026-12-10": 402.44,
+          "2026-12-11": 388.3
         },
-        "lastPrice": 417.15,
+        "lastPrice": 388.3,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:40+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -21324,7 +21427,7 @@
       "cik": "0001001250",
       "founded": "1946",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:39+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -21363,12 +21466,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 84.13,
-          "2026-07-30": 84.88,
-          "2026-07-31": 83.9,
-          "2026-08-03": 84.68,
-          "2026-08-04": 86.97,
-          "2026-08-05": 86.96,
           "2026-08-06": 85.49,
           "2026-08-07": 88.35,
           "2026-08-10": 87.19,
@@ -21452,12 +21549,18 @@
           "2026-11-30": 114.94,
           "2026-12-01": 116.46,
           "2026-12-02": 117.72,
-          "2026-12-03": 116.13
+          "2026-12-03": 116.13,
+          "2026-12-04": 114.03,
+          "2026-12-07": 113.44,
+          "2026-12-08": 115.18,
+          "2026-12-09": 112.42,
+          "2026-12-10": 107.24,
+          "2026-12-11": 109.16
         },
-        "lastPrice": 116.13,
+        "lastPrice": 109.16,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:39+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -22353,7 +22456,7 @@
       "cik": "0000922621",
       "founded": "1925",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:39+09:00",
+        "checkedAt": "2026-12-12T11:35:34+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -22392,12 +22495,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 248.55,
-          "2026-07-30": 233.67,
-          "2026-07-31": 242.04,
-          "2026-08-03": 236.86,
-          "2026-08-04": 244.53,
-          "2026-08-05": 250.79,
           "2026-08-06": 254.06,
           "2026-08-07": 252.58,
           "2026-08-10": 252.35,
@@ -22481,12 +22578,18 @@
           "2026-11-30": 277.37,
           "2026-12-01": 272.45,
           "2026-12-02": 277.88,
-          "2026-12-03": 275.03
+          "2026-12-03": 275.03,
+          "2026-12-04": 277.7,
+          "2026-12-07": 276.3,
+          "2026-12-08": 275.38,
+          "2026-12-09": 274.45,
+          "2026-12-10": 268.43,
+          "2026-12-11": 267.88
         },
-        "lastPrice": 275.03,
+        "lastPrice": 267.88,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:39+09:00"
+        "checkedAt": "2026-12-12T11:35:34+09:00"
       },
       "targetHistory": {}
     },
@@ -22500,7 +22603,7 @@
       "cik": "0000072741",
       "founded": "1966",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:40+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -22539,12 +22642,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 74.76,
-          "2026-07-30": 73.84,
-          "2026-07-31": 71.59,
-          "2026-08-03": 71.95,
-          "2026-08-04": 72.7,
-          "2026-08-05": 72.47,
           "2026-08-06": 72.06,
           "2026-08-07": 72.33,
           "2026-08-10": 71.17,
@@ -22628,12 +22725,18 @@
           "2026-11-30": 72.3,
           "2026-12-01": 71.74,
           "2026-12-02": 72.49,
-          "2026-12-03": 71.87
+          "2026-12-03": 71.87,
+          "2026-12-04": 72.25,
+          "2026-12-07": 72.17,
+          "2026-12-08": 71.47,
+          "2026-12-09": 71.18,
+          "2026-12-10": 70.36,
+          "2026-12-11": 69.04
         },
-        "lastPrice": 71.87,
+        "lastPrice": 69.04,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:40+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -22647,7 +22750,7 @@
       "cik": "0000920522",
       "founded": "1971",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:39+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -22686,12 +22789,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 296.8,
-          "2026-07-30": 281.86,
-          "2026-07-31": 284.14,
-          "2026-08-03": 285.88,
-          "2026-08-04": 287.21,
-          "2026-08-05": 288.04,
           "2026-08-06": 285.12,
           "2026-08-07": 288.1,
           "2026-08-10": 283.21,
@@ -22775,12 +22872,18 @@
           "2026-11-30": 278.07,
           "2026-12-01": 273.67,
           "2026-12-02": 272.76,
-          "2026-12-03": 274.04
+          "2026-12-03": 274.04,
+          "2026-12-04": 276.45,
+          "2026-12-07": 274.35,
+          "2026-12-08": 274.27,
+          "2026-12-09": 269.07,
+          "2026-12-10": 268.65,
+          "2026-12-11": 268.45
         },
-        "lastPrice": 274.04,
+        "lastPrice": 268.45,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:39+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -23088,7 +23191,7 @@
       "cik": "0001711269",
       "founded": "1909",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:40+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -23127,12 +23230,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 84.0,
-          "2026-07-30": 83.25,
-          "2026-07-31": 83.01,
-          "2026-08-03": 83.23,
-          "2026-08-04": 83.84,
-          "2026-08-05": 83.06,
           "2026-08-06": 83.02,
           "2026-08-07": 83.38,
           "2026-08-10": 82.09,
@@ -23216,12 +23313,18 @@
           "2026-11-30": 87.02,
           "2026-12-01": 87.37,
           "2026-12-02": 88.18,
-          "2026-12-03": 88.26
+          "2026-12-03": 88.26,
+          "2026-12-04": 88.15,
+          "2026-12-07": 87.11,
+          "2026-12-08": 86.37,
+          "2026-12-09": 85.46,
+          "2026-12-10": 83.56,
+          "2026-12-11": 81.48
         },
-        "lastPrice": 88.26,
+        "lastPrice": 81.48,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:40+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -23238,7 +23341,6 @@
         "checkedAt": "2026-12-12T07:22:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -23337,7 +23439,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:40+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "EXC",
@@ -23349,7 +23452,7 @@
       "cik": "0001109357",
       "founded": "2000",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:40+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -23381,15 +23484,13 @@
           {
             "date": "2026-09-04",
             "amount": 0.42
+          },
+          {
+            "date": "2026-12-04",
+            "amount": 0.42
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 47.03,
-          "2026-07-30": 45.58,
-          "2026-07-31": 45.82,
-          "2026-08-03": 45.63,
-          "2026-08-04": 45.84,
-          "2026-08-05": 45.76,
           "2026-08-06": 45.32,
           "2026-08-07": 45.61,
           "2026-08-10": 44.5,
@@ -23473,12 +23574,18 @@
           "2026-11-30": 45.93,
           "2026-12-01": 45.77,
           "2026-12-02": 46.12,
-          "2026-12-03": 46.26
+          "2026-12-03": 46.26,
+          "2026-12-04": 45.96,
+          "2026-12-07": 45.96,
+          "2026-12-08": 45.35,
+          "2026-12-09": 45.16,
+          "2026-12-10": 44.44,
+          "2026-12-11": 43.6
         },
-        "lastPrice": 46.26,
+        "lastPrice": 43.6,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:40+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -23492,7 +23599,7 @@
       "cik": "0000895126",
       "founded": "1989",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:40+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -23531,12 +23638,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 92.46,
-          "2026-07-30": 92.42,
-          "2026-07-31": 94.03,
-          "2026-08-03": 94.66,
-          "2026-08-04": 93.07,
-          "2026-08-05": 90.82,
           "2026-08-06": 91.96,
           "2026-08-07": 92.84,
           "2026-08-10": 97.56,
@@ -23620,12 +23721,18 @@
           "2026-11-30": 86.79,
           "2026-12-01": 87.78,
           "2026-12-02": 87.66,
-          "2026-12-03": 86.09
+          "2026-12-03": 86.09,
+          "2026-12-04": 84.7,
+          "2026-12-07": 83.54,
+          "2026-12-08": 83.82,
+          "2026-12-09": 84.79,
+          "2026-12-10": 84.66,
+          "2026-12-11": 81.61
         },
-        "lastPrice": 86.09,
+        "lastPrice": 81.61,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:40+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -23639,7 +23746,7 @@
       "cik": "0000746515",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:40+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -23662,12 +23769,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 170.13,
-          "2026-07-30": 167.01,
-          "2026-07-31": 167.89,
-          "2026-08-03": 170.59,
-          "2026-08-04": 181.48,
-          "2026-08-05": 181.41,
           "2026-08-06": 178.56,
           "2026-08-07": 178.71,
           "2026-08-10": 179.0,
@@ -23751,12 +23852,18 @@
           "2026-11-30": 199.15,
           "2026-12-01": 203.45,
           "2026-12-02": 207.4,
-          "2026-12-03": 207.94
+          "2026-12-03": 207.94,
+          "2026-12-04": 206.97,
+          "2026-12-07": 207.56,
+          "2026-12-08": 205.71,
+          "2026-12-09": 203.9,
+          "2026-12-10": 200.59,
+          "2026-12-11": 201.22
         },
-        "lastPrice": 207.94,
+        "lastPrice": 201.22,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:40+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -23770,7 +23877,7 @@
       "cik": "0001324424",
       "founded": "1996",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:40+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -23809,12 +23916,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 304.27,
-          "2026-07-30": 292.93,
-          "2026-07-31": 294.74,
-          "2026-08-03": 298.03,
-          "2026-08-04": 312.06,
-          "2026-08-05": 319.66,
           "2026-08-06": 306.57,
           "2026-08-07": 310.68,
           "2026-08-10": 314.01,
@@ -23898,12 +23999,18 @@
           "2026-11-30": 248.7,
           "2026-12-01": 248.66,
           "2026-12-02": 254.43,
-          "2026-12-03": 252.96
+          "2026-12-03": 252.96,
+          "2026-12-04": 258.23,
+          "2026-12-07": 254.49,
+          "2026-12-08": 251.76,
+          "2026-12-09": 259.61,
+          "2026-12-10": 248.29,
+          "2026-12-11": 256.17
         },
-        "lastPrice": 252.96,
+        "lastPrice": 256.17,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:40+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -23917,7 +24024,7 @@
       "cik": "0001289490",
       "founded": "1977",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:41+09:00",
+        "checkedAt": "2026-12-12T11:35:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -23956,12 +24063,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 152.85,
-          "2026-07-30": 148.21,
-          "2026-07-31": 148.04,
-          "2026-08-03": 149.73,
-          "2026-08-04": 149.86,
-          "2026-08-05": 150.04,
           "2026-08-06": 149.54,
           "2026-08-07": 149.54,
           "2026-08-10": 146.66,
@@ -24045,12 +24146,18 @@
           "2026-11-30": 159.75,
           "2026-12-01": 157.42,
           "2026-12-02": 159.32,
-          "2026-12-03": 160.64
+          "2026-12-03": 160.64,
+          "2026-12-04": 161.63,
+          "2026-12-07": 161.2,
+          "2026-12-08": 160.99,
+          "2026-12-09": 159.76,
+          "2026-12-10": 157.63,
+          "2026-12-11": 157.63
         },
-        "lastPrice": 160.64,
+        "lastPrice": 157.63,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:41+09:00"
+        "checkedAt": "2026-12-12T11:35:35+09:00"
       },
       "targetHistory": {}
     },
@@ -24064,7 +24171,7 @@
       "cik": "0000037996",
       "founded": "1903",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:42+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -24103,12 +24210,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 15.28,
-          "2026-07-30": 14.86,
-          "2026-07-31": 14.68,
-          "2026-08-03": 14.43,
-          "2026-08-04": 14.24,
-          "2026-08-05": 14.13,
           "2026-08-06": 13.79,
           "2026-08-07": 13.98,
           "2026-08-10": 14.0,
@@ -24192,12 +24293,18 @@
           "2026-11-30": 12.31,
           "2026-12-01": 12.32,
           "2026-12-02": 11.47,
-          "2026-12-03": 11.32
+          "2026-12-03": 11.32,
+          "2026-12-04": 11.98,
+          "2026-12-07": 12.11,
+          "2026-12-08": 11.79,
+          "2026-12-09": 11.52,
+          "2026-12-10": 11.41,
+          "2026-12-11": 11.67
         },
-        "lastPrice": 11.32,
+        "lastPrice": 11.67,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:42+09:00"
+        "checkedAt": "2026-12-12T11:35:37+09:00"
       },
       "targetHistory": {}
     },
@@ -24358,7 +24465,7 @@
       "cik": "0000815556",
       "founded": "1967",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:41+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -24397,12 +24504,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 47.78,
-          "2026-07-30": 46.66,
-          "2026-07-31": 47.71,
-          "2026-08-03": 48.11,
-          "2026-08-04": 49.71,
-          "2026-08-05": 49.99,
           "2026-08-06": 50.8,
           "2026-08-07": 51.84,
           "2026-08-10": 52.15,
@@ -24486,12 +24587,18 @@
           "2026-11-30": 52.86,
           "2026-12-01": 53.49,
           "2026-12-02": 53.26,
-          "2026-12-03": 53.61
+          "2026-12-03": 53.61,
+          "2026-12-04": 54.33,
+          "2026-12-07": 53.04,
+          "2026-12-08": 52.89,
+          "2026-12-09": 53.44,
+          "2026-12-10": 51.69,
+          "2026-12-11": 52.41
         },
-        "lastPrice": 53.61,
+        "lastPrice": 52.41,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:41+09:00"
+        "checkedAt": "2026-12-12T11:35:36+09:00"
       },
       "targetHistory": {}
     },
@@ -24505,7 +24612,7 @@
       "cik": "0000831259",
       "founded": "1912",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:43+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -24544,12 +24651,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 59.99,
-          "2026-07-30": 63.44,
-          "2026-07-31": 62.63,
-          "2026-08-03": 63.64,
-          "2026-08-04": 67.3,
-          "2026-08-05": 69.39,
           "2026-08-06": 68.18,
           "2026-08-07": 69.62,
           "2026-08-10": 70.51,
@@ -24633,12 +24734,18 @@
           "2026-11-30": 50.71,
           "2026-12-01": 52.42,
           "2026-12-02": 53.09,
-          "2026-12-03": 53.82
+          "2026-12-03": 53.82,
+          "2026-12-04": 54.06,
+          "2026-12-07": 52.54,
+          "2026-12-08": 52.81,
+          "2026-12-09": 53.89,
+          "2026-12-10": 51.36,
+          "2026-12-11": 51.04
         },
-        "lastPrice": 53.82,
+        "lastPrice": 51.04,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:43+09:00"
+        "checkedAt": "2026-12-12T11:35:37+09:00"
       },
       "targetHistory": {}
     },
@@ -24652,7 +24759,7 @@
       "cik": "0001013237",
       "founded": "1978",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:41+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -24691,12 +24798,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 282.04,
-          "2026-07-30": 263.03,
-          "2026-07-31": 263.2,
-          "2026-08-03": 269.68,
-          "2026-08-04": 274.49,
-          "2026-08-05": 278.03,
           "2026-08-06": 274.58,
           "2026-08-07": 285.57,
           "2026-08-10": 284.12,
@@ -24780,12 +24881,18 @@
           "2026-11-30": 321.34,
           "2026-12-01": 322.78,
           "2026-12-02": 329.48,
-          "2026-12-03": 324.19
+          "2026-12-03": 324.19,
+          "2026-12-04": 332.06,
+          "2026-12-07": 327.52,
+          "2026-12-08": 338.01,
+          "2026-12-09": 330.46,
+          "2026-12-10": 315.58,
+          "2026-12-11": 308.14
         },
-        "lastPrice": 324.19,
+        "lastPrice": 308.14,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:41+09:00"
+        "checkedAt": "2026-12-12T11:35:36+09:00"
       },
       "targetHistory": {}
     },
@@ -24949,7 +25056,6 @@
         "checkedAt": "2026-12-12T07:22:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -25048,7 +25154,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:41+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "FE",
@@ -25060,7 +25167,7 @@
       "cik": "0001031296",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:42+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -25099,12 +25206,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 49.13,
-          "2026-07-30": 48.71,
-          "2026-07-31": 48.31,
-          "2026-08-03": 48.43,
-          "2026-08-04": 48.28,
-          "2026-08-05": 47.79,
           "2026-08-06": 47.37,
           "2026-08-07": 47.47,
           "2026-08-10": 46.76,
@@ -25188,12 +25289,18 @@
           "2026-11-30": 46.97,
           "2026-12-01": 46.88,
           "2026-12-02": 47.12,
-          "2026-12-03": 47.19
+          "2026-12-03": 47.19,
+          "2026-12-04": 47.35,
+          "2026-12-07": 47.03,
+          "2026-12-08": 46.7,
+          "2026-12-09": 46.42,
+          "2026-12-10": 45.57,
+          "2026-12-11": 44.64
         },
-        "lastPrice": 47.19,
+        "lastPrice": 44.64,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:42+09:00"
+        "checkedAt": "2026-12-12T11:35:36+09:00"
       },
       "targetHistory": {}
     },
@@ -25207,7 +25314,7 @@
       "cik": "0002011641",
       "founded": "1953",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:41+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -25250,12 +25357,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 226.2,
-          "2026-07-30": 226.36,
-          "2026-07-31": 234.33,
-          "2026-08-03": 250.08,
-          "2026-08-04": 255.51,
-          "2026-08-05": 255.25,
           "2026-08-06": 253.37,
           "2026-08-07": 256.69,
           "2026-08-10": 263.78,
@@ -25339,12 +25440,18 @@
           "2026-11-30": 255.94,
           "2026-12-01": 258.72,
           "2026-12-02": 259.83,
-          "2026-12-03": 260.63
+          "2026-12-03": 260.63,
+          "2026-12-04": 258.83,
+          "2026-12-07": 253.37,
+          "2026-12-08": 258.29,
+          "2026-12-09": 259.82,
+          "2026-12-10": 244.35,
+          "2026-12-11": 248.33
         },
-        "lastPrice": 260.63,
+        "lastPrice": 248.33,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:41+09:00"
+        "checkedAt": "2026-12-12T11:35:36+09:00"
       },
       "targetHistory": {}
     },
@@ -25361,7 +25468,6 @@
         "checkedAt": "2026-12-12T07:22:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -25460,7 +25566,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:41+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "FICO",
@@ -25475,7 +25582,6 @@
         "checkedAt": "2026-12-12T07:22:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -25574,7 +25680,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:41+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "FIS",
@@ -25586,15 +25693,11 @@
       "cik": "0001136893",
       "founded": "1968",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:41+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
         "events": [
-          {
-            "date": "2024-12-09",
-            "amount": 0.36
-          },
           {
             "date": "2025-03-11",
             "amount": 0.4
@@ -25625,12 +25728,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 46.81,
-          "2026-07-30": 46.0,
-          "2026-07-31": 44.77,
-          "2026-08-03": 44.78,
-          "2026-08-04": 44.26,
-          "2026-08-05": 42.84,
           "2026-08-06": 42.81,
           "2026-08-07": 42.77,
           "2026-08-10": 42.51,
@@ -25714,12 +25811,18 @@
           "2026-11-30": 27.6,
           "2026-12-01": 26.71,
           "2026-12-02": 26.91,
-          "2026-12-03": 26.13
+          "2026-12-03": 26.13,
+          "2026-12-04": 26.39,
+          "2026-12-07": 25.78,
+          "2026-12-08": 25.19,
+          "2026-12-09": 24.7,
+          "2026-12-10": 23.32,
+          "2026-12-11": 22.91
         },
-        "lastPrice": 26.13,
+        "lastPrice": 22.91,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:41+09:00"
+        "checkedAt": "2026-12-12T11:35:36+09:00"
       },
       "targetHistory": {}
     },
@@ -25733,10 +25836,109 @@
       "cik": "0000798354",
       "founded": "1984",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:40+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 54.11,
+          "2026-08-07": 52.41,
+          "2026-08-10": 52.22,
+          "2026-08-11": 52.72,
+          "2026-08-12": 51.56,
+          "2026-08-13": 55.5,
+          "2026-08-14": 54.39,
+          "2026-08-17": 52.21,
+          "2026-08-18": 51.72,
+          "2026-08-19": 52.08,
+          "2026-08-20": 51.38,
+          "2026-08-21": 52.58,
+          "2026-08-24": 52.96,
+          "2026-08-25": 52.44,
+          "2026-08-26": 52.45,
+          "2026-08-27": 52.58,
+          "2026-08-28": 53.18,
+          "2026-08-31": 53.31,
+          "2026-09-01": 51.67,
+          "2026-09-02": 51.98,
+          "2026-09-03": 52.73,
+          "2026-09-04": 53.0,
+          "2026-09-08": 50.86,
+          "2026-09-09": 48.65,
+          "2026-09-10": 48.93,
+          "2026-09-11": 51.58,
+          "2026-09-14": 50.99,
+          "2026-09-15": 50.02,
+          "2026-09-16": 49.45,
+          "2026-09-17": 49.3,
+          "2026-09-18": 47.19,
+          "2026-09-21": 46.47,
+          "2026-09-22": 46.1,
+          "2026-09-23": 45.95,
+          "2026-09-24": 45.98,
+          "2026-09-25": 46.48,
+          "2026-09-28": 46.02,
+          "2026-09-29": 45.36,
+          "2026-09-30": 45.18,
+          "2026-10-01": 45.38,
+          "2026-10-02": 44.36,
+          "2026-10-05": 46.14,
+          "2026-10-06": 45.48,
+          "2026-10-07": 45.31,
+          "2026-10-08": 45.94,
+          "2026-10-09": 45.63,
+          "2026-10-12": 46.05,
+          "2026-10-13": 46.66,
+          "2026-10-14": 46.07,
+          "2026-10-15": 47.21,
+          "2026-10-16": 47.55,
+          "2026-10-19": 47.69,
+          "2026-10-20": 48.25,
+          "2026-10-21": 48.21,
+          "2026-10-22": 50.82,
+          "2026-10-23": 49.86,
+          "2026-10-26": 48.33,
+          "2026-10-27": 47.4,
+          "2026-10-28": 47.86,
+          "2026-10-29": 48.48,
+          "2026-10-30": 50.02,
+          "2026-11-02": 51.93,
+          "2026-11-03": 58.4,
+          "2026-11-04": 62.05,
+          "2026-11-05": 62.74,
+          "2026-11-06": 62.88,
+          "2026-11-09": 63.52,
+          "2026-11-10": 63.32,
+          "2026-11-11": 63.9,
+          "2026-11-12": 61.5,
+          "2026-11-13": 63.78,
+          "2026-11-16": 63.32,
+          "2026-11-17": 62.31,
+          "2026-11-18": 60.48,
+          "2026-11-19": 56.62,
+          "2026-11-20": 55.88,
+          "2026-11-23": 57.02,
+          "2026-11-24": 58.62,
+          "2026-11-25": 59.78,
+          "2026-11-27": 61.49,
+          "2026-11-30": 58.59,
+          "2026-12-01": 57.53,
+          "2026-12-02": 57.2,
+          "2026-12-03": 55.14,
+          "2026-12-04": 54.01,
+          "2026-12-07": 54.71,
+          "2026-12-08": 52.33,
+          "2026-12-09": 51.58,
+          "2026-12-10": 48.78,
+          "2026-12-11": 48.66
+        },
+        "lastPrice": 48.66,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:36+09:00"
+      }
     },
     {
       "ticker": "FITB",
@@ -25748,7 +25950,7 @@
       "cik": "0000035527",
       "founded": "1858",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:42+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -25787,12 +25989,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 56.57,
-          "2026-07-30": 56.59,
-          "2026-07-31": 56.5,
-          "2026-08-03": 56.9,
-          "2026-08-04": 57.77,
-          "2026-08-05": 57.6,
           "2026-08-06": 56.96,
           "2026-08-07": 57.09,
           "2026-08-10": 57.13,
@@ -25876,12 +26072,18 @@
           "2026-11-30": 51.36,
           "2026-12-01": 50.66,
           "2026-12-02": 50.8,
-          "2026-12-03": 49.77
+          "2026-12-03": 49.77,
+          "2026-12-04": 49.58,
+          "2026-12-07": 49.43,
+          "2026-12-08": 49.25,
+          "2026-12-09": 48.86,
+          "2026-12-10": 47.05,
+          "2026-12-11": 46.32
         },
-        "lastPrice": 49.77,
+        "lastPrice": 46.32,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:42+09:00"
+        "checkedAt": "2026-12-12T11:35:36+09:00"
       },
       "targetHistory": {}
     },
@@ -26042,10 +26244,109 @@
       "cik": "0000866374",
       "founded": "1969",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:40+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 122.65,
+          "2026-08-07": 121.35,
+          "2026-08-10": 119.7,
+          "2026-08-11": 122.41,
+          "2026-08-12": 124.53,
+          "2026-08-13": 124.3,
+          "2026-08-14": 126.16,
+          "2026-08-17": 130.0,
+          "2026-08-18": 120.24,
+          "2026-08-19": 113.03,
+          "2026-08-20": 110.32,
+          "2026-08-21": 110.45,
+          "2026-08-24": 106.65,
+          "2026-08-25": 109.25,
+          "2026-08-26": 111.82,
+          "2026-08-27": 115.3,
+          "2026-08-28": 110.5,
+          "2026-08-31": 109.25,
+          "2026-09-01": 106.86,
+          "2026-09-02": 105.95,
+          "2026-09-03": 107.89,
+          "2026-09-04": 109.51,
+          "2026-09-08": 114.31,
+          "2026-09-09": 112.68,
+          "2026-09-10": 108.01,
+          "2026-09-11": 115.78,
+          "2026-09-14": 108.32,
+          "2026-09-15": 108.0,
+          "2026-09-16": 107.9,
+          "2026-09-17": 109.02,
+          "2026-09-18": 108.51,
+          "2026-09-21": 111.61,
+          "2026-09-22": 114.45,
+          "2026-09-23": 112.3,
+          "2026-09-24": 112.4,
+          "2026-09-25": 114.68,
+          "2026-09-28": 113.04,
+          "2026-09-29": 113.83,
+          "2026-09-30": 109.99,
+          "2026-10-01": 112.78,
+          "2026-10-02": 116.61,
+          "2026-10-05": 116.76,
+          "2026-10-06": 121.38,
+          "2026-10-07": 119.34,
+          "2026-10-08": 114.74,
+          "2026-10-09": 119.83,
+          "2026-10-12": 117.24,
+          "2026-10-13": 110.88,
+          "2026-10-14": 100.35,
+          "2026-10-15": 98.5,
+          "2026-10-16": 90.46,
+          "2026-10-19": 87.54,
+          "2026-10-20": 87.49,
+          "2026-10-21": 86.25,
+          "2026-10-22": 76.69,
+          "2026-10-23": 76.55,
+          "2026-10-26": 76.99,
+          "2026-10-27": 83.35,
+          "2026-10-28": 93.03,
+          "2026-10-29": 93.07,
+          "2026-10-30": 86.48,
+          "2026-11-02": 84.2,
+          "2026-11-03": 88.1,
+          "2026-11-04": 77.24,
+          "2026-11-05": 66.73,
+          "2026-11-06": 69.78,
+          "2026-11-09": 78.17,
+          "2026-11-10": 76.09,
+          "2026-11-11": 78.97,
+          "2026-11-12": 78.12,
+          "2026-11-13": 74.98,
+          "2026-11-16": 74.8,
+          "2026-11-17": 73.09,
+          "2026-11-18": 74.84,
+          "2026-11-19": 74.22,
+          "2026-11-20": 66.24,
+          "2026-11-23": 73.94,
+          "2026-11-24": 66.44,
+          "2026-11-25": 67.23,
+          "2026-11-27": 69.77,
+          "2026-11-30": 75.27,
+          "2026-12-01": 80.89,
+          "2026-12-02": 79.05,
+          "2026-12-03": 80.14,
+          "2026-12-04": 73.98,
+          "2026-12-07": 69.55,
+          "2026-12-08": 69.98,
+          "2026-12-09": 71.66,
+          "2026-12-10": 66.63,
+          "2026-12-11": 70.91
+        },
+        "lastPrice": 70.91,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:37+09:00"
+      }
     },
     {
       "ticker": "FOX",
@@ -26057,7 +26358,7 @@
       "cik": "0001754301",
       "founded": "2019",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:42+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26080,12 +26381,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 52.73,
-          "2026-07-30": 52.34,
-          "2026-07-31": 51.94,
-          "2026-08-03": 52.62,
-          "2026-08-04": 52.82,
-          "2026-08-05": 52.2,
           "2026-08-06": 55.37,
           "2026-08-07": 57.03,
           "2026-08-10": 56.33,
@@ -26169,12 +26464,18 @@
           "2026-11-30": 59.58,
           "2026-12-01": 61.02,
           "2026-12-02": 60.91,
-          "2026-12-03": 60.14
+          "2026-12-03": 60.14,
+          "2026-12-04": 61.31,
+          "2026-12-07": 62.41,
+          "2026-12-08": 63.73,
+          "2026-12-09": 63.72,
+          "2026-12-10": 63.46,
+          "2026-12-11": 63.19
         },
-        "lastPrice": 60.14,
+        "lastPrice": 63.19,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:42+09:00"
+        "checkedAt": "2026-12-12T11:35:37+09:00"
       },
       "targetHistory": {}
     },
@@ -26188,7 +26489,7 @@
       "cik": "0001754301",
       "founded": "2019",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:42+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26211,12 +26512,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 58.95,
-          "2026-07-30": 58.82,
-          "2026-07-31": 58.23,
-          "2026-08-03": 58.7,
-          "2026-08-04": 59.08,
-          "2026-08-05": 58.68,
           "2026-08-06": 61.79,
           "2026-08-07": 64.03,
           "2026-08-10": 63.42,
@@ -26300,12 +26595,18 @@
           "2026-11-30": 66.83,
           "2026-12-01": 68.05,
           "2026-12-02": 67.99,
-          "2026-12-03": 67.13
+          "2026-12-03": 67.13,
+          "2026-12-04": 68.37,
+          "2026-12-07": 69.8,
+          "2026-12-08": 71.03,
+          "2026-12-09": 71.03,
+          "2026-12-10": 70.79,
+          "2026-12-11": 70.47
         },
-        "lastPrice": 67.13,
+        "lastPrice": 70.47,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:42+09:00"
+        "checkedAt": "2026-12-12T11:35:37+09:00"
       },
       "targetHistory": {}
     },
@@ -26319,7 +26620,7 @@
       "cik": "0000034903",
       "founded": "1962",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:41+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26358,12 +26659,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 125.78,
-          "2026-07-30": 124.09,
-          "2026-07-31": 124.09,
-          "2026-08-03": 123.65,
-          "2026-08-04": 122.82,
-          "2026-08-05": 121.83,
           "2026-08-06": 117.91,
           "2026-08-07": 118.69,
           "2026-08-10": 117.13,
@@ -26447,12 +26742,18 @@
           "2026-11-30": 112.72,
           "2026-12-01": 112.59,
           "2026-12-02": 112.36,
-          "2026-12-03": 112.38
+          "2026-12-03": 112.38,
+          "2026-12-04": 113.18,
+          "2026-12-07": 112.15,
+          "2026-12-08": 112.09,
+          "2026-12-09": 111.9,
+          "2026-12-10": 110.27,
+          "2026-12-11": 109.67
         },
-        "lastPrice": 112.38,
+        "lastPrice": 109.67,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:41+09:00"
+        "checkedAt": "2026-12-12T11:35:36+09:00"
       },
       "targetHistory": {}
     },
@@ -26466,10 +26767,109 @@
       "cik": "0001274494",
       "founded": "1999",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:40+09:00",
+        "checkedAt": "2026-12-12T11:35:36+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 244.14,
+          "2026-08-07": 250.05,
+          "2026-08-10": 239.33,
+          "2026-08-11": 240.91,
+          "2026-08-12": 226.77,
+          "2026-08-13": 223.69,
+          "2026-08-14": 225.56,
+          "2026-08-17": 217.85,
+          "2026-08-18": 220.01,
+          "2026-08-19": 222.4,
+          "2026-08-20": 214.06,
+          "2026-08-21": 214.28,
+          "2026-08-24": 208.31,
+          "2026-08-25": 206.82,
+          "2026-08-26": 205.93,
+          "2026-08-27": 210.1,
+          "2026-08-28": 204.46,
+          "2026-08-31": 201.9,
+          "2026-09-01": 199.65,
+          "2026-09-02": 202.6,
+          "2026-09-03": 207.42,
+          "2026-09-04": 204.45,
+          "2026-09-08": 213.25,
+          "2026-09-09": 203.1,
+          "2026-09-10": 207.17,
+          "2026-09-11": 209.03,
+          "2026-09-14": 207.04,
+          "2026-09-15": 202.34,
+          "2026-09-16": 191.07,
+          "2026-09-17": 201.16,
+          "2026-09-18": 195.96,
+          "2026-09-21": 199.84,
+          "2026-09-22": 200.78,
+          "2026-09-23": 191.97,
+          "2026-09-24": 172.16,
+          "2026-09-25": 177.71,
+          "2026-09-28": 172.97,
+          "2026-09-29": 176.93,
+          "2026-09-30": 175.16,
+          "2026-10-01": 172.11,
+          "2026-10-02": 174.61,
+          "2026-10-05": 176.16,
+          "2026-10-06": 179.8,
+          "2026-10-07": 180.13,
+          "2026-10-08": 178.85,
+          "2026-10-09": 177.82,
+          "2026-10-12": 179.72,
+          "2026-10-13": 186.6,
+          "2026-10-14": 179.08,
+          "2026-10-15": 178.81,
+          "2026-10-16": 172.64,
+          "2026-10-19": 171.8,
+          "2026-10-20": 174.43,
+          "2026-10-21": 174.82,
+          "2026-10-22": 171.25,
+          "2026-10-23": 171.99,
+          "2026-10-26": 168.15,
+          "2026-10-27": 175.85,
+          "2026-10-28": 176.3,
+          "2026-10-29": 176.89,
+          "2026-10-30": 174.4,
+          "2026-11-02": 182.05,
+          "2026-11-03": 185.9,
+          "2026-11-04": 194.51,
+          "2026-11-05": 195.76,
+          "2026-11-06": 201.14,
+          "2026-11-09": 191.61,
+          "2026-11-10": 180.98,
+          "2026-11-11": 178.11,
+          "2026-11-12": 172.3,
+          "2026-11-13": 171.39,
+          "2026-11-16": 162.45,
+          "2026-11-17": 152.97,
+          "2026-11-18": 150.98,
+          "2026-11-19": 151.95,
+          "2026-11-20": 137.59,
+          "2026-11-23": 146.53,
+          "2026-11-24": 148.0,
+          "2026-11-25": 147.88,
+          "2026-11-27": 149.77,
+          "2026-11-30": 147.97,
+          "2026-12-01": 155.66,
+          "2026-12-02": 151.82,
+          "2026-12-03": 153.22,
+          "2026-12-04": 149.66,
+          "2026-12-07": 147.14,
+          "2026-12-08": 145.04,
+          "2026-12-09": 146.32,
+          "2026-12-10": 140.74,
+          "2026-12-11": 144.56
+        },
+        "lastPrice": 144.56,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:36+09:00"
+      }
     },
     {
       "ticker": "FTNT",
@@ -26481,10 +26881,109 @@
       "cik": "0001262039",
       "founded": "2000",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:40+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 160.11,
+          "2026-08-07": 159.64,
+          "2026-08-10": 164.21,
+          "2026-08-11": 161.89,
+          "2026-08-12": 160.84,
+          "2026-08-13": 165.44,
+          "2026-08-14": 160.01,
+          "2026-08-17": 155.85,
+          "2026-08-18": 158.01,
+          "2026-08-19": 152.85,
+          "2026-08-20": 150.79,
+          "2026-08-21": 153.51,
+          "2026-08-24": 151.99,
+          "2026-08-25": 153.66,
+          "2026-08-26": 157.54,
+          "2026-08-27": 172.78,
+          "2026-08-28": 166.0,
+          "2026-08-31": 170.93,
+          "2026-09-01": 161.85,
+          "2026-09-02": 154.54,
+          "2026-09-03": 156.36,
+          "2026-09-04": 156.29,
+          "2026-09-08": 157.47,
+          "2026-09-09": 157.22,
+          "2026-09-10": 158.85,
+          "2026-09-11": 156.07,
+          "2026-09-14": 170.18,
+          "2026-09-15": 172.37,
+          "2026-09-16": 171.77,
+          "2026-09-17": 172.58,
+          "2026-09-18": 169.84,
+          "2026-09-21": 175.23,
+          "2026-09-22": 174.26,
+          "2026-09-23": 178.74,
+          "2026-09-24": 178.67,
+          "2026-09-25": 173.46,
+          "2026-09-28": 176.33,
+          "2026-09-29": 175.96,
+          "2026-09-30": 178.76,
+          "2026-10-01": 178.72,
+          "2026-10-02": 180.95,
+          "2026-10-05": 184.13,
+          "2026-10-06": 191.27,
+          "2026-10-07": 189.28,
+          "2026-10-08": 189.1,
+          "2026-10-09": 194.75,
+          "2026-10-12": 192.94,
+          "2026-10-13": 190.76,
+          "2026-10-14": 184.05,
+          "2026-10-15": 181.91,
+          "2026-10-16": 169.13,
+          "2026-10-19": 171.5,
+          "2026-10-20": 170.93,
+          "2026-10-21": 174.05,
+          "2026-10-22": 172.98,
+          "2026-10-23": 179.99,
+          "2026-10-26": 183.33,
+          "2026-10-27": 185.0,
+          "2026-10-28": 174.08,
+          "2026-10-29": 139.1,
+          "2026-10-30": 136.08,
+          "2026-11-02": 126.21,
+          "2026-11-03": 128.11,
+          "2026-11-04": 129.39,
+          "2026-11-05": 122.51,
+          "2026-11-06": 118.84,
+          "2026-11-09": 122.47,
+          "2026-11-10": 123.57,
+          "2026-11-11": 128.1,
+          "2026-11-12": 129.54,
+          "2026-11-13": 127.22,
+          "2026-11-16": 123.27,
+          "2026-11-17": 124.5,
+          "2026-11-18": 131.81,
+          "2026-11-19": 131.46,
+          "2026-11-20": 124.56,
+          "2026-11-23": 131.1,
+          "2026-11-24": 132.5,
+          "2026-11-25": 134.96,
+          "2026-11-27": 139.48,
+          "2026-11-30": 144.42,
+          "2026-12-01": 145.5,
+          "2026-12-02": 147.84,
+          "2026-12-03": 164.58,
+          "2026-12-04": 178.25,
+          "2026-12-07": 168.39,
+          "2026-12-08": 184.56,
+          "2026-12-09": 175.81,
+          "2026-12-10": 171.39,
+          "2026-12-11": 173.11
+        },
+        "lastPrice": 173.11,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:37+09:00"
+      }
     },
     {
       "ticker": "FTV",
@@ -26496,7 +26995,7 @@
       "cik": "0001659166",
       "founded": "2016",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:42+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26535,12 +27034,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 59.54,
-          "2026-07-30": 58.48,
-          "2026-07-31": 59.21,
-          "2026-08-03": 59.46,
-          "2026-08-04": 60.51,
-          "2026-08-05": 61.34,
           "2026-08-06": 60.87,
           "2026-08-07": 61.71,
           "2026-08-10": 61.75,
@@ -26624,12 +27117,18 @@
           "2026-11-30": 66.64,
           "2026-12-01": 67.63,
           "2026-12-02": 67.93,
-          "2026-12-03": 68.0
+          "2026-12-03": 68.0,
+          "2026-12-04": 68.43,
+          "2026-12-07": 67.41,
+          "2026-12-08": 66.23,
+          "2026-12-09": 66.92,
+          "2026-12-10": 63.95,
+          "2026-12-11": 63.91
         },
-        "lastPrice": 68.0,
+        "lastPrice": 63.91,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:42+09:00"
+        "checkedAt": "2026-12-12T11:35:37+09:00"
       },
       "targetHistory": {}
     },
@@ -26790,10 +27289,109 @@
       "cik": "0001609711",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:40+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 90.35,
+          "2026-08-07": 91.07,
+          "2026-08-10": 91.49,
+          "2026-08-11": 90.74,
+          "2026-08-12": 91.82,
+          "2026-08-13": 100.5,
+          "2026-08-14": 94.91,
+          "2026-08-17": 92.37,
+          "2026-08-18": 95.8,
+          "2026-08-19": 96.84,
+          "2026-08-20": 98.19,
+          "2026-08-21": 97.07,
+          "2026-08-24": 100.52,
+          "2026-08-25": 99.79,
+          "2026-08-26": 95.54,
+          "2026-08-27": 96.98,
+          "2026-08-28": 97.7,
+          "2026-08-31": 97.88,
+          "2026-09-01": 100.55,
+          "2026-09-02": 101.87,
+          "2026-09-03": 103.63,
+          "2026-09-04": 101.31,
+          "2026-09-08": 92.88,
+          "2026-09-09": 93.6,
+          "2026-09-10": 96.37,
+          "2026-09-11": 98.07,
+          "2026-09-14": 104.47,
+          "2026-09-15": 102.38,
+          "2026-09-16": 99.09,
+          "2026-09-17": 98.15,
+          "2026-09-18": 97.46,
+          "2026-09-21": 104.77,
+          "2026-09-22": 98.24,
+          "2026-09-23": 96.38,
+          "2026-09-24": 100.81,
+          "2026-09-25": 97.14,
+          "2026-09-28": 93.71,
+          "2026-09-29": 94.06,
+          "2026-09-30": 95.51,
+          "2026-10-01": 96.98,
+          "2026-10-02": 97.21,
+          "2026-10-05": 99.74,
+          "2026-10-06": 98.18,
+          "2026-10-07": 97.21,
+          "2026-10-08": 103.19,
+          "2026-10-09": 104.35,
+          "2026-10-12": 102.32,
+          "2026-10-13": 103.03,
+          "2026-10-14": 103.36,
+          "2026-10-15": 107.29,
+          "2026-10-16": 105.96,
+          "2026-10-19": 106.7,
+          "2026-10-20": 108.8,
+          "2026-10-21": 108.22,
+          "2026-10-22": 114.73,
+          "2026-10-23": 112.79,
+          "2026-10-26": 109.82,
+          "2026-10-27": 106.21,
+          "2026-10-28": 106.54,
+          "2026-10-29": 105.89,
+          "2026-10-30": 117.24,
+          "2026-11-02": 116.61,
+          "2026-11-03": 113.45,
+          "2026-11-04": 118.32,
+          "2026-11-05": 120.12,
+          "2026-11-06": 114.38,
+          "2026-11-09": 111.71,
+          "2026-11-10": 113.13,
+          "2026-11-11": 113.54,
+          "2026-11-12": 112.33,
+          "2026-11-13": 114.12,
+          "2026-11-16": 112.22,
+          "2026-11-17": 106.71,
+          "2026-11-18": 103.08,
+          "2026-11-19": 102.15,
+          "2026-11-20": 99.53,
+          "2026-11-23": 101.78,
+          "2026-11-24": 102.28,
+          "2026-11-25": 105.14,
+          "2026-11-27": 103.07,
+          "2026-11-30": 103.29,
+          "2026-12-01": 101.5,
+          "2026-12-02": 103.3,
+          "2026-12-03": 98.15,
+          "2026-12-04": 100.62,
+          "2026-12-07": 100.47,
+          "2026-12-08": 100.4,
+          "2026-12-09": 102.1,
+          "2026-12-10": 99.5,
+          "2026-12-11": 102.85
+        },
+        "lastPrice": 102.85,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:38+09:00"
+      }
     },
     {
       "ticker": "GE",
@@ -26805,7 +27403,7 @@
       "cik": "0000040545",
       "founded": "1892",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:43+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26844,12 +27442,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 350.63,
-          "2026-07-30": 355.04,
-          "2026-07-31": 360.07,
-          "2026-08-03": 368.93,
-          "2026-08-04": 377.28,
-          "2026-08-05": 381.22,
           "2026-08-06": 374.55,
           "2026-08-07": 370.08,
           "2026-08-10": 366.7,
@@ -26933,12 +27525,18 @@
           "2026-11-30": 331.7,
           "2026-12-01": 337.01,
           "2026-12-02": 338.16,
-          "2026-12-03": 339.54
+          "2026-12-03": 339.54,
+          "2026-12-04": 336.82,
+          "2026-12-07": 332.61,
+          "2026-12-08": 334.71,
+          "2026-12-09": 346.12,
+          "2026-12-10": 335.0,
+          "2026-12-11": 346.19
         },
-        "lastPrice": 339.54,
+        "lastPrice": 346.19,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:43+09:00"
+        "checkedAt": "2026-12-12T11:35:38+09:00"
       },
       "targetHistory": {}
     },
@@ -26952,7 +27550,7 @@
       "cik": "0001932393",
       "founded": "1994",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:43+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26991,12 +27589,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 71.9,
-          "2026-07-30": 69.94,
-          "2026-07-31": 68.02,
-          "2026-08-03": 69.73,
-          "2026-08-04": 70.26,
-          "2026-08-05": 70.24,
           "2026-08-06": 70.31,
           "2026-08-07": 71.77,
           "2026-08-10": 72.94,
@@ -27080,12 +27672,18 @@
           "2026-11-30": 83.2,
           "2026-12-01": 83.76,
           "2026-12-02": 83.32,
-          "2026-12-03": 82.72
+          "2026-12-03": 82.72,
+          "2026-12-04": 84.09,
+          "2026-12-07": 84.25,
+          "2026-12-08": 82.74,
+          "2026-12-09": 80.53,
+          "2026-12-10": 77.84,
+          "2026-12-11": 78.41
         },
-        "lastPrice": 82.72,
+        "lastPrice": 78.41,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:43+09:00"
+        "checkedAt": "2026-12-12T11:35:38+09:00"
       },
       "targetHistory": {}
     },
@@ -27099,7 +27697,7 @@
       "cik": "0000849399",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:43+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -27138,12 +27736,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 27.63,
-          "2026-07-30": 27.29,
-          "2026-07-31": 27.45,
-          "2026-08-03": 28.17,
-          "2026-08-04": 28.27,
-          "2026-08-05": 27.95,
           "2026-08-06": 28.1,
           "2026-08-07": 29.17,
           "2026-08-10": 29.29,
@@ -27227,12 +27819,18 @@
           "2026-11-30": 30.0,
           "2026-12-01": 30.45,
           "2026-12-02": 31.45,
-          "2026-12-03": 31.32
+          "2026-12-03": 31.32,
+          "2026-12-04": 32.27,
+          "2026-12-07": 31.55,
+          "2026-12-08": 32.81,
+          "2026-12-09": 32.66,
+          "2026-12-10": 31.83,
+          "2026-12-11": 31.32
         },
         "lastPrice": 31.32,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:43+09:00"
+        "checkedAt": "2026-12-12T11:35:38+09:00"
       },
       "targetHistory": {}
     },
@@ -27246,7 +27844,7 @@
       "cik": "0001996810",
       "founded": "2024",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:43+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -27285,12 +27883,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 900.28,
-          "2026-07-30": 981.98,
-          "2026-07-31": 990.29,
-          "2026-08-03": 1006.76,
-          "2026-08-04": 1018.53,
-          "2026-08-05": 1017.96,
           "2026-08-06": 1000.3,
           "2026-08-07": 990.32,
           "2026-08-10": 990.85,
@@ -27374,12 +27966,18 @@
           "2026-11-30": 776.26,
           "2026-12-01": 802.72,
           "2026-12-02": 819.28,
-          "2026-12-03": 841.39
+          "2026-12-03": 841.39,
+          "2026-12-04": 785.17,
+          "2026-12-07": 731.42,
+          "2026-12-08": 739.55,
+          "2026-12-09": 741.49,
+          "2026-12-10": 691.76,
+          "2026-12-11": 684.93
         },
-        "lastPrice": 841.39,
+        "lastPrice": 684.93,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:43+09:00"
+        "checkedAt": "2026-12-12T11:35:38+09:00"
       },
       "targetHistory": {}
     },
@@ -27981,15 +28579,11 @@
       "cik": "0001467858",
       "founded": "1908",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:43+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
         "events": [
-          {
-            "date": "2024-12-06",
-            "amount": 0.12
-          },
           {
             "date": "2025-03-07",
             "amount": 0.12
@@ -28017,15 +28611,13 @@
           {
             "date": "2026-09-04",
             "amount": 0.18
+          },
+          {
+            "date": "2026-12-04",
+            "amount": 0.18
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 89.4,
-          "2026-07-30": 88.4,
-          "2026-07-31": 88.86,
-          "2026-08-03": 87.68,
-          "2026-08-04": 88.31,
-          "2026-08-05": 89.16,
           "2026-08-06": 86.94,
           "2026-08-07": 87.58,
           "2026-08-10": 87.96,
@@ -28109,12 +28701,18 @@
           "2026-11-30": 84.43,
           "2026-12-01": 85.62,
           "2026-12-02": 81.86,
-          "2026-12-03": 81.58
+          "2026-12-03": 81.58,
+          "2026-12-04": 84.39,
+          "2026-12-07": 84.35,
+          "2026-12-08": 83.71,
+          "2026-12-09": 83.08,
+          "2026-12-10": 81.73,
+          "2026-12-11": 84.13
         },
-        "lastPrice": 81.58,
+        "lastPrice": 84.13,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:43+09:00"
+        "checkedAt": "2026-12-12T11:35:38+09:00"
       },
       "targetHistory": {}
     },
@@ -28128,10 +28726,109 @@
       "cik": "0001474735",
       "founded": "1959",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:40+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 211.18,
+          "2026-08-07": 212.22,
+          "2026-08-10": 206.09,
+          "2026-08-11": 215.86,
+          "2026-08-12": 221.9,
+          "2026-08-13": 216.66,
+          "2026-08-14": 219.3,
+          "2026-08-17": 221.25,
+          "2026-08-18": 211.56,
+          "2026-08-19": 210.81,
+          "2026-08-20": 206.75,
+          "2026-08-21": 205.98,
+          "2026-08-24": 203.56,
+          "2026-08-25": 201.78,
+          "2026-08-26": 206.62,
+          "2026-08-27": 197.29,
+          "2026-08-28": 183.8,
+          "2026-08-31": 185.38,
+          "2026-09-01": 181.42,
+          "2026-09-02": 180.76,
+          "2026-09-03": 183.02,
+          "2026-09-04": 187.35,
+          "2026-09-08": 190.21,
+          "2026-09-09": 186.48,
+          "2026-09-10": 181.67,
+          "2026-09-11": 186.99,
+          "2026-09-14": 176.98,
+          "2026-09-15": 175.03,
+          "2026-09-16": 175.11,
+          "2026-09-17": 207.23,
+          "2026-09-18": 207.44,
+          "2026-09-21": 204.96,
+          "2026-09-22": 206.17,
+          "2026-09-23": 199.42,
+          "2026-09-24": 198.05,
+          "2026-09-25": 208.14,
+          "2026-09-28": 205.21,
+          "2026-09-29": 212.22,
+          "2026-09-30": 206.95,
+          "2026-10-01": 207.91,
+          "2026-10-02": 216.8,
+          "2026-10-05": 215.2,
+          "2026-10-06": 223.62,
+          "2026-10-07": 221.34,
+          "2026-10-08": 224.4,
+          "2026-10-09": 224.94,
+          "2026-10-12": 218.37,
+          "2026-10-13": 214.29,
+          "2026-10-14": 198.06,
+          "2026-10-15": 198.4,
+          "2026-10-16": 192.68,
+          "2026-10-19": 193.31,
+          "2026-10-20": 194.6,
+          "2026-10-21": 203.14,
+          "2026-10-22": 188.02,
+          "2026-10-23": 186.92,
+          "2026-10-26": 189.23,
+          "2026-10-27": 193.71,
+          "2026-10-28": 201.34,
+          "2026-10-29": 203.36,
+          "2026-10-30": 197.93,
+          "2026-11-02": 202.04,
+          "2026-11-03": 209.28,
+          "2026-11-04": 189.32,
+          "2026-11-05": 172.33,
+          "2026-11-06": 176.78,
+          "2026-11-09": 188.75,
+          "2026-11-10": 181.78,
+          "2026-11-11": 194.0,
+          "2026-11-12": 192.88,
+          "2026-11-13": 190.77,
+          "2026-11-16": 185.62,
+          "2026-11-17": 187.0,
+          "2026-11-18": 205.45,
+          "2026-11-19": 205.09,
+          "2026-11-20": 193.22,
+          "2026-11-23": 204.75,
+          "2026-11-24": 198.36,
+          "2026-11-25": 203.99,
+          "2026-11-27": 219.17,
+          "2026-11-30": 219.48,
+          "2026-12-01": 230.54,
+          "2026-12-02": 229.94,
+          "2026-12-03": 234.77,
+          "2026-12-04": 227.56,
+          "2026-12-07": 214.94,
+          "2026-12-08": 212.68,
+          "2026-12-09": 221.83,
+          "2026-12-10": 203.26,
+          "2026-12-11": 205.56
+        },
+        "lastPrice": 205.56,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:38+09:00"
+      }
     },
     {
       "ticker": "GOOG",
@@ -28731,7 +29428,7 @@
       "cik": "0001121788",
       "founded": "1989",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:43+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -28767,15 +29464,13 @@
           {
             "date": "2026-09-11",
             "amount": 1.05
+          },
+          {
+            "date": "2026-12-11",
+            "amount": 1.05
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 294.83,
-          "2026-07-30": 297.55,
-          "2026-07-31": 293.78,
-          "2026-08-03": 304.76,
-          "2026-08-04": 307.36,
-          "2026-08-05": 302.55,
           "2026-08-06": 301.87,
           "2026-08-07": 310.89,
           "2026-08-10": 313.16,
@@ -28859,12 +29554,18 @@
           "2026-11-30": 287.02,
           "2026-12-01": 292.72,
           "2026-12-02": 286.36,
-          "2026-12-03": 289.22
+          "2026-12-03": 289.22,
+          "2026-12-04": 290.02,
+          "2026-12-07": 286.69,
+          "2026-12-08": 287.05,
+          "2026-12-09": 286.68,
+          "2026-12-10": 277.92,
+          "2026-12-11": 275.48
         },
-        "lastPrice": 289.22,
+        "lastPrice": 275.48,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:43+09:00"
+        "checkedAt": "2026-12-12T11:35:37+09:00"
       },
       "targetHistory": {}
     },
@@ -30617,7 +31318,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -30716,7 +31416,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "HPE",
@@ -31177,10 +31878,109 @@
       "cik": "0001000228",
       "founded": "1932",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:41+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 88.23,
+          "2026-08-07": 88.13,
+          "2026-08-10": 88.08,
+          "2026-08-11": 89.18,
+          "2026-08-12": 90.74,
+          "2026-08-13": 90.12,
+          "2026-08-14": 89.77,
+          "2026-08-17": 89.52,
+          "2026-08-18": 89.23,
+          "2026-08-19": 89.29,
+          "2026-08-20": 88.46,
+          "2026-08-21": 88.5,
+          "2026-08-24": 89.51,
+          "2026-08-25": 89.65,
+          "2026-08-26": 90.38,
+          "2026-08-27": 90.28,
+          "2026-08-28": 89.52,
+          "2026-08-31": 89.8,
+          "2026-09-01": 88.52,
+          "2026-09-02": 90.39,
+          "2026-09-03": 90.86,
+          "2026-09-04": 89.81,
+          "2026-09-08": 88.86,
+          "2026-09-09": 87.97,
+          "2026-09-10": 87.3,
+          "2026-09-11": 88.36,
+          "2026-09-14": 88.93,
+          "2026-09-15": 87.52,
+          "2026-09-16": 86.77,
+          "2026-09-17": 85.04,
+          "2026-09-18": 84.84,
+          "2026-09-21": 85.2,
+          "2026-09-22": 87.43,
+          "2026-09-23": 85.05,
+          "2026-09-24": 85.53,
+          "2026-09-25": 86.37,
+          "2026-09-28": 85.99,
+          "2026-09-29": 84.97,
+          "2026-09-30": 83.97,
+          "2026-10-01": 84.93,
+          "2026-10-02": 84.88,
+          "2026-10-05": 84.23,
+          "2026-10-06": 84.84,
+          "2026-10-07": 83.66,
+          "2026-10-08": 84.63,
+          "2026-10-09": 84.01,
+          "2026-10-12": 84.23,
+          "2026-10-13": 85.03,
+          "2026-10-14": 85.56,
+          "2026-10-15": 86.99,
+          "2026-10-16": 86.38,
+          "2026-10-19": 83.97,
+          "2026-10-20": 84.68,
+          "2026-10-21": 85.01,
+          "2026-10-22": 86.0,
+          "2026-10-23": 84.96,
+          "2026-10-26": 84.51,
+          "2026-10-27": 84.25,
+          "2026-10-28": 84.96,
+          "2026-10-29": 86.44,
+          "2026-10-30": 84.88,
+          "2026-11-02": 86.62,
+          "2026-11-03": 82.5,
+          "2026-11-04": 88.24,
+          "2026-11-05": 85.31,
+          "2026-11-06": 86.05,
+          "2026-11-09": 88.41,
+          "2026-11-10": 88.74,
+          "2026-11-11": 88.42,
+          "2026-11-12": 86.14,
+          "2026-11-13": 86.22,
+          "2026-11-16": 84.96,
+          "2026-11-17": 82.94,
+          "2026-11-18": 85.69,
+          "2026-11-19": 84.8,
+          "2026-11-20": 83.52,
+          "2026-11-23": 85.17,
+          "2026-11-24": 87.51,
+          "2026-11-25": 88.73,
+          "2026-11-27": 89.25,
+          "2026-11-30": 85.88,
+          "2026-12-01": 84.2,
+          "2026-12-02": 83.94,
+          "2026-12-03": 83.95,
+          "2026-12-04": 84.75,
+          "2026-12-07": 85.62,
+          "2026-12-08": 85.98,
+          "2026-12-09": 86.18,
+          "2026-12-10": 84.92,
+          "2026-12-11": 86.68
+        },
+        "lastPrice": 86.68,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:38+09:00"
+      }
     },
     {
       "ticker": "HST",
@@ -32368,10 +33168,109 @@
       "cik": "0000874716",
       "founded": "1983",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:43+09:00",
+        "checkedAt": "2026-12-12T11:35:38+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 590.0,
+          "2026-08-07": 586.67,
+          "2026-08-10": 595.76,
+          "2026-08-11": 586.64,
+          "2026-08-12": 570.58,
+          "2026-08-13": 566.93,
+          "2026-08-14": 550.96,
+          "2026-08-17": 546.09,
+          "2026-08-18": 553.32,
+          "2026-08-19": 562.2,
+          "2026-08-20": 545.86,
+          "2026-08-21": 556.93,
+          "2026-08-24": 559.51,
+          "2026-08-25": 550.01,
+          "2026-08-26": 553.44,
+          "2026-08-27": 545.08,
+          "2026-08-28": 554.99,
+          "2026-08-31": 556.69,
+          "2026-09-01": 545.16,
+          "2026-09-02": 538.99,
+          "2026-09-03": 529.29,
+          "2026-09-04": 535.38,
+          "2026-09-08": 520.21,
+          "2026-09-09": 515.15,
+          "2026-09-10": 506.53,
+          "2026-09-11": 504.7,
+          "2026-09-14": 509.56,
+          "2026-09-15": 510.73,
+          "2026-09-16": 513.62,
+          "2026-09-17": 506.48,
+          "2026-09-18": 511.65,
+          "2026-09-21": 515.3,
+          "2026-09-22": 521.5,
+          "2026-09-23": 522.02,
+          "2026-09-24": 513.39,
+          "2026-09-25": 519.26,
+          "2026-09-28": 529.06,
+          "2026-09-29": 533.44,
+          "2026-09-30": 522.19,
+          "2026-10-01": 517.75,
+          "2026-10-02": 518.39,
+          "2026-10-05": 527.07,
+          "2026-10-06": 515.41,
+          "2026-10-07": 506.67,
+          "2026-10-08": 513.14,
+          "2026-10-09": 518.0,
+          "2026-10-12": 523.94,
+          "2026-10-13": 520.31,
+          "2026-10-14": 529.01,
+          "2026-10-15": 547.18,
+          "2026-10-16": 560.36,
+          "2026-10-19": 555.8,
+          "2026-10-20": 557.93,
+          "2026-10-21": 553.48,
+          "2026-10-22": 566.76,
+          "2026-10-23": 560.38,
+          "2026-10-26": 570.21,
+          "2026-10-27": 561.25,
+          "2026-10-28": 562.91,
+          "2026-10-29": 575.98,
+          "2026-10-30": 551.21,
+          "2026-11-02": 671.64,
+          "2026-11-03": 672.04,
+          "2026-11-04": 698.55,
+          "2026-11-05": 670.71,
+          "2026-11-06": 676.04,
+          "2026-11-09": 706.65,
+          "2026-11-10": 696.64,
+          "2026-11-11": 702.59,
+          "2026-11-12": 698.02,
+          "2026-11-13": 704.23,
+          "2026-11-16": 700.65,
+          "2026-11-17": 690.24,
+          "2026-11-18": 698.47,
+          "2026-11-19": 689.65,
+          "2026-11-20": 676.21,
+          "2026-11-23": 687.02,
+          "2026-11-24": 712.08,
+          "2026-11-25": 709.46,
+          "2026-11-27": 719.23,
+          "2026-11-30": 709.24,
+          "2026-12-01": 709.84,
+          "2026-12-02": 720.92,
+          "2026-12-03": 712.05,
+          "2026-12-04": 721.02,
+          "2026-12-07": 718.38,
+          "2026-12-08": 722.32,
+          "2026-12-09": 719.47,
+          "2026-12-10": 707.59,
+          "2026-12-11": 710.58
+        },
+        "lastPrice": 710.58,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:38+09:00"
+      }
     },
     {
       "ticker": "IEX",
@@ -32677,10 +33576,109 @@
       "cik": "0001110803",
       "founded": "1998",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:43+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 193.72,
+          "2026-08-07": 187.96,
+          "2026-08-10": 191.79,
+          "2026-08-11": 192.84,
+          "2026-08-12": 192.91,
+          "2026-08-13": 192.64,
+          "2026-08-14": 190.89,
+          "2026-08-17": 193.14,
+          "2026-08-18": 188.29,
+          "2026-08-19": 205.0,
+          "2026-08-20": 213.24,
+          "2026-08-21": 219.4,
+          "2026-08-24": 223.22,
+          "2026-08-25": 224.99,
+          "2026-08-26": 224.84,
+          "2026-08-27": 227.69,
+          "2026-08-28": 215.59,
+          "2026-08-31": 213.63,
+          "2026-09-01": 207.13,
+          "2026-09-02": 213.25,
+          "2026-09-03": 221.66,
+          "2026-09-04": 218.22,
+          "2026-09-08": 211.06,
+          "2026-09-09": 205.0,
+          "2026-09-10": 201.27,
+          "2026-09-11": 206.45,
+          "2026-09-14": 208.21,
+          "2026-09-15": 222.29,
+          "2026-09-16": 228.93,
+          "2026-09-17": 245.18,
+          "2026-09-18": 239.62,
+          "2026-09-21": 238.82,
+          "2026-09-22": 247.46,
+          "2026-09-23": 255.38,
+          "2026-09-24": 273.9,
+          "2026-09-25": 270.0,
+          "2026-09-28": 271.9,
+          "2026-09-29": 272.0,
+          "2026-09-30": 273.68,
+          "2026-10-01": 265.72,
+          "2026-10-02": 273.04,
+          "2026-10-05": 293.69,
+          "2026-10-06": 273.54,
+          "2026-10-07": 267.76,
+          "2026-10-08": 264.57,
+          "2026-10-09": 278.17,
+          "2026-10-12": 276.67,
+          "2026-10-13": 271.18,
+          "2026-10-14": 271.76,
+          "2026-10-15": 267.93,
+          "2026-10-16": 262.54,
+          "2026-10-19": 262.66,
+          "2026-10-20": 267.93,
+          "2026-10-21": 282.86,
+          "2026-10-22": 269.4,
+          "2026-10-23": 269.42,
+          "2026-10-26": 271.04,
+          "2026-10-27": 279.47,
+          "2026-10-28": 288.79,
+          "2026-10-29": 290.06,
+          "2026-10-30": 235.99,
+          "2026-11-02": 226.58,
+          "2026-11-03": 238.21,
+          "2026-11-04": 226.54,
+          "2026-11-05": 208.0,
+          "2026-11-06": 213.13,
+          "2026-11-09": 220.78,
+          "2026-11-10": 214.91,
+          "2026-11-11": 212.93,
+          "2026-11-12": 209.55,
+          "2026-11-13": 207.01,
+          "2026-11-16": 198.0,
+          "2026-11-17": 202.61,
+          "2026-11-18": 210.01,
+          "2026-11-19": 200.66,
+          "2026-11-20": 192.82,
+          "2026-11-23": 205.28,
+          "2026-11-24": 204.52,
+          "2026-11-25": 200.39,
+          "2026-11-27": 205.74,
+          "2026-11-30": 212.99,
+          "2026-12-01": 208.35,
+          "2026-12-02": 215.53,
+          "2026-12-03": 217.69,
+          "2026-12-04": 210.75,
+          "2026-12-07": 212.25,
+          "2026-12-08": 215.36,
+          "2026-12-09": 211.94,
+          "2026-12-10": 201.6,
+          "2026-12-11": 198.65
+        },
+        "lastPrice": 198.65,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:39+09:00"
+      }
     },
     {
       "ticker": "INCY",
@@ -32692,10 +33690,109 @@
       "cik": "0000879169",
       "founded": "1991",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:43+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 118.38,
+          "2026-08-07": 120.56,
+          "2026-08-10": 121.55,
+          "2026-08-11": 121.07,
+          "2026-08-12": 120.77,
+          "2026-08-13": 120.52,
+          "2026-08-14": 120.16,
+          "2026-08-17": 123.5,
+          "2026-08-18": 123.47,
+          "2026-08-19": 128.47,
+          "2026-08-20": 127.22,
+          "2026-08-21": 127.81,
+          "2026-08-24": 127.98,
+          "2026-08-25": 129.72,
+          "2026-08-26": 128.12,
+          "2026-08-27": 127.74,
+          "2026-08-28": 124.37,
+          "2026-08-31": 123.22,
+          "2026-09-01": 125.01,
+          "2026-09-02": 128.83,
+          "2026-09-03": 128.0,
+          "2026-09-04": 126.75,
+          "2026-09-08": 124.4,
+          "2026-09-09": 126.01,
+          "2026-09-10": 123.28,
+          "2026-09-11": 121.47,
+          "2026-09-14": 122.19,
+          "2026-09-15": 121.74,
+          "2026-09-16": 124.75,
+          "2026-09-17": 127.62,
+          "2026-09-18": 125.31,
+          "2026-09-21": 124.65,
+          "2026-09-22": 126.93,
+          "2026-09-23": 124.64,
+          "2026-09-24": 124.44,
+          "2026-09-25": 123.89,
+          "2026-09-28": 124.82,
+          "2026-09-29": 123.2,
+          "2026-09-30": 121.35,
+          "2026-10-01": 117.14,
+          "2026-10-02": 115.3,
+          "2026-10-05": 114.13,
+          "2026-10-06": 112.73,
+          "2026-10-07": 113.44,
+          "2026-10-08": 112.75,
+          "2026-10-09": 112.79,
+          "2026-10-12": 111.36,
+          "2026-10-13": 108.62,
+          "2026-10-14": 111.57,
+          "2026-10-15": 113.27,
+          "2026-10-16": 113.07,
+          "2026-10-19": 113.25,
+          "2026-10-20": 116.62,
+          "2026-10-21": 113.44,
+          "2026-10-22": 116.93,
+          "2026-10-23": 115.71,
+          "2026-10-26": 113.31,
+          "2026-10-27": 116.6,
+          "2026-10-28": 116.87,
+          "2026-10-29": 116.8,
+          "2026-10-30": 120.39,
+          "2026-11-02": 120.04,
+          "2026-11-03": 117.59,
+          "2026-11-04": 122.85,
+          "2026-11-05": 118.01,
+          "2026-11-06": 119.65,
+          "2026-11-09": 121.89,
+          "2026-11-10": 120.3,
+          "2026-11-11": 122.27,
+          "2026-11-12": 121.7,
+          "2026-11-13": 120.97,
+          "2026-11-16": 120.27,
+          "2026-11-17": 119.09,
+          "2026-11-18": 117.8,
+          "2026-11-19": 115.87,
+          "2026-11-20": 114.63,
+          "2026-11-23": 117.35,
+          "2026-11-24": 123.61,
+          "2026-11-25": 122.35,
+          "2026-11-27": 122.63,
+          "2026-11-30": 120.67,
+          "2026-12-01": 117.62,
+          "2026-12-02": 116.41,
+          "2026-12-03": 117.36,
+          "2026-12-04": 120.37,
+          "2026-12-07": 120.11,
+          "2026-12-08": 116.84,
+          "2026-12-09": 118.8,
+          "2026-12-10": 116.45,
+          "2026-12-11": 116.58
+        },
+        "lastPrice": 116.58,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:39+09:00"
+      }
     },
     {
       "ticker": "INTC",
@@ -32707,10 +33804,109 @@
       "cik": "0000050863",
       "founded": "1968",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:43+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 99.81,
+          "2026-08-07": 101.65,
+          "2026-08-10": 97.52,
+          "2026-08-11": 97.71,
+          "2026-08-12": 100.95,
+          "2026-08-13": 104.56,
+          "2026-08-14": 102.5,
+          "2026-08-17": 103.49,
+          "2026-08-18": 96.69,
+          "2026-08-19": 92.8,
+          "2026-08-20": 92.13,
+          "2026-08-21": 90.07,
+          "2026-08-24": 87.26,
+          "2026-08-25": 87.48,
+          "2026-08-26": 88.24,
+          "2026-08-27": 92.09,
+          "2026-08-28": 89.47,
+          "2026-08-31": 89.51,
+          "2026-09-01": 88.97,
+          "2026-09-02": 90.05,
+          "2026-09-03": 91.67,
+          "2026-09-04": 95.8,
+          "2026-09-08": 104.47,
+          "2026-09-09": 106.24,
+          "2026-09-10": 100.32,
+          "2026-09-11": 102.94,
+          "2026-09-14": 97.19,
+          "2026-09-15": 97.14,
+          "2026-09-16": 101.05,
+          "2026-09-17": 108.8,
+          "2026-09-18": 108.6,
+          "2026-09-21": 121.78,
+          "2026-09-22": 123.86,
+          "2026-09-23": 122.6,
+          "2026-09-24": 127.39,
+          "2026-09-25": 123.0,
+          "2026-09-28": 116.03,
+          "2026-09-29": 115.93,
+          "2026-09-30": 120.23,
+          "2026-10-01": 120.0,
+          "2026-10-02": 119.33,
+          "2026-10-05": 116.19,
+          "2026-10-06": 112.5,
+          "2026-10-07": 113.12,
+          "2026-10-08": 107.08,
+          "2026-10-09": 104.7,
+          "2026-10-12": 101.35,
+          "2026-10-13": 102.81,
+          "2026-10-14": 98.12,
+          "2026-10-15": 95.37,
+          "2026-10-16": 89.85,
+          "2026-10-19": 92.03,
+          "2026-10-20": 91.69,
+          "2026-10-21": 92.96,
+          "2026-10-22": 85.49,
+          "2026-10-23": 86.96,
+          "2026-10-26": 90.47,
+          "2026-10-27": 93.74,
+          "2026-10-28": 95.53,
+          "2026-10-29": 92.07,
+          "2026-10-30": 65.76,
+          "2026-11-02": 59.97,
+          "2026-11-03": 60.55,
+          "2026-11-04": 58.27,
+          "2026-11-05": 52.25,
+          "2026-11-06": 56.28,
+          "2026-11-09": 59.37,
+          "2026-11-10": 58.13,
+          "2026-11-11": 62.5,
+          "2026-11-12": 61.2,
+          "2026-11-13": 59.66,
+          "2026-11-16": 55.47,
+          "2026-11-17": 55.17,
+          "2026-11-18": 54.67,
+          "2026-11-19": 55.72,
+          "2026-11-20": 51.28,
+          "2026-11-23": 59.66,
+          "2026-11-24": 54.8,
+          "2026-11-25": 54.47,
+          "2026-11-27": 57.4,
+          "2026-11-30": 59.2,
+          "2026-12-01": 62.54,
+          "2026-12-02": 60.5,
+          "2026-12-03": 63.06,
+          "2026-12-04": 58.51,
+          "2026-12-07": 55.64,
+          "2026-12-08": 55.35,
+          "2026-12-09": 57.55,
+          "2026-12-10": 53.28,
+          "2026-12-11": 54.65
+        },
+        "lastPrice": 54.65,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:39+09:00"
+      }
     },
     {
       "ticker": "INTU",
@@ -33163,10 +34359,109 @@
       "cik": "0001478242",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 232.43,
+          "2026-08-07": 238.7,
+          "2026-08-10": 241.99,
+          "2026-08-11": 243.84,
+          "2026-08-12": 241.71,
+          "2026-08-13": 241.52,
+          "2026-08-14": 236.66,
+          "2026-08-17": 241.24,
+          "2026-08-18": 240.03,
+          "2026-08-19": 249.28,
+          "2026-08-20": 256.05,
+          "2026-08-21": 259.82,
+          "2026-08-24": 260.24,
+          "2026-08-25": 259.42,
+          "2026-08-26": 261.51,
+          "2026-08-27": 262.38,
+          "2026-08-28": 261.75,
+          "2026-08-31": 261.19,
+          "2026-09-01": 258.35,
+          "2026-09-02": 263.84,
+          "2026-09-03": 271.62,
+          "2026-09-04": 267.77,
+          "2026-09-08": 259.21,
+          "2026-09-09": 256.98,
+          "2026-09-10": 257.3,
+          "2026-09-11": 261.77,
+          "2026-09-14": 265.67,
+          "2026-09-15": 269.67,
+          "2026-09-16": 268.82,
+          "2026-09-17": 269.44,
+          "2026-09-18": 266.42,
+          "2026-09-21": 269.88,
+          "2026-09-22": 270.09,
+          "2026-09-23": 267.86,
+          "2026-09-24": 275.02,
+          "2026-09-25": 270.37,
+          "2026-09-28": 270.97,
+          "2026-09-29": 268.99,
+          "2026-09-30": 268.85,
+          "2026-10-01": 260.72,
+          "2026-10-02": 258.21,
+          "2026-10-05": 266.09,
+          "2026-10-06": 259.98,
+          "2026-10-07": 258.11,
+          "2026-10-08": 258.88,
+          "2026-10-09": 259.88,
+          "2026-10-12": 262.21,
+          "2026-10-13": 260.68,
+          "2026-10-14": 262.01,
+          "2026-10-15": 271.04,
+          "2026-10-16": 266.9,
+          "2026-10-19": 265.88,
+          "2026-10-20": 267.85,
+          "2026-10-21": 276.63,
+          "2026-10-22": 278.32,
+          "2026-10-23": 279.36,
+          "2026-10-26": 273.6,
+          "2026-10-27": 271.55,
+          "2026-10-28": 279.04,
+          "2026-10-29": 275.06,
+          "2026-10-30": 267.33,
+          "2026-11-02": 258.44,
+          "2026-11-03": 262.59,
+          "2026-11-04": 263.79,
+          "2026-11-05": 264.88,
+          "2026-11-06": 271.83,
+          "2026-11-09": 278.84,
+          "2026-11-10": 275.15,
+          "2026-11-11": 274.53,
+          "2026-11-12": 271.11,
+          "2026-11-13": 265.12,
+          "2026-11-16": 264.73,
+          "2026-11-17": 257.6,
+          "2026-11-18": 257.84,
+          "2026-11-19": 250.55,
+          "2026-11-20": 245.82,
+          "2026-11-23": 251.92,
+          "2026-11-24": 252.01,
+          "2026-11-25": 251.12,
+          "2026-11-27": 249.39,
+          "2026-11-30": 254.69,
+          "2026-12-01": 252.39,
+          "2026-12-02": 261.15,
+          "2026-12-03": 260.73,
+          "2026-12-04": 265.18,
+          "2026-12-07": 263.74,
+          "2026-12-08": 266.06,
+          "2026-12-09": 260.69,
+          "2026-12-10": 254.99,
+          "2026-12-11": 255.74
+        },
+        "lastPrice": 255.74,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:39+09:00"
+      }
     },
     {
       "ticker": "IR",
@@ -33472,10 +34767,109 @@
       "cik": "0001035267",
       "founded": "1995",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 373.71,
+          "2026-08-07": 378.81,
+          "2026-08-10": 393.38,
+          "2026-08-11": 401.23,
+          "2026-08-12": 401.27,
+          "2026-08-13": 401.27,
+          "2026-08-14": 394.51,
+          "2026-08-17": 390.33,
+          "2026-08-18": 391.18,
+          "2026-08-19": 397.72,
+          "2026-08-20": 374.48,
+          "2026-08-21": 378.81,
+          "2026-08-24": 373.57,
+          "2026-08-25": 371.84,
+          "2026-08-26": 370.42,
+          "2026-08-27": 367.07,
+          "2026-08-28": 372.6,
+          "2026-08-31": 376.86,
+          "2026-09-01": 369.25,
+          "2026-09-02": 371.88,
+          "2026-09-03": 369.83,
+          "2026-09-04": 366.7,
+          "2026-09-08": 350.16,
+          "2026-09-09": 353.24,
+          "2026-09-10": 360.46,
+          "2026-09-11": 369.15,
+          "2026-09-14": 377.94,
+          "2026-09-15": 377.16,
+          "2026-09-16": 382.29,
+          "2026-09-17": 383.54,
+          "2026-09-18": 393.33,
+          "2026-09-21": 401.65,
+          "2026-09-22": 402.09,
+          "2026-09-23": 398.3,
+          "2026-09-24": 399.52,
+          "2026-09-25": 405.18,
+          "2026-09-28": 414.79,
+          "2026-09-29": 412.18,
+          "2026-09-30": 406.63,
+          "2026-10-01": 401.24,
+          "2026-10-02": 391.95,
+          "2026-10-05": 406.48,
+          "2026-10-06": 404.76,
+          "2026-10-07": 414.52,
+          "2026-10-08": 415.41,
+          "2026-10-09": 423.96,
+          "2026-10-12": 427.64,
+          "2026-10-13": 422.06,
+          "2026-10-14": 420.24,
+          "2026-10-15": 427.86,
+          "2026-10-16": 426.7,
+          "2026-10-19": 433.18,
+          "2026-10-20": 438.0,
+          "2026-10-21": 428.12,
+          "2026-10-22": 443.85,
+          "2026-10-23": 452.29,
+          "2026-10-26": 451.63,
+          "2026-10-27": 445.88,
+          "2026-10-28": 444.18,
+          "2026-10-29": 448.76,
+          "2026-10-30": 432.01,
+          "2026-11-02": 436.87,
+          "2026-11-03": 440.75,
+          "2026-11-04": 482.1,
+          "2026-11-05": 468.52,
+          "2026-11-06": 452.8,
+          "2026-11-09": 460.56,
+          "2026-11-10": 450.04,
+          "2026-11-11": 449.53,
+          "2026-11-12": 439.89,
+          "2026-11-13": 443.59,
+          "2026-11-16": 437.75,
+          "2026-11-17": 430.53,
+          "2026-11-18": 420.95,
+          "2026-11-19": 407.24,
+          "2026-11-20": 399.05,
+          "2026-11-23": 416.23,
+          "2026-11-24": 434.46,
+          "2026-11-25": 427.18,
+          "2026-11-27": 430.18,
+          "2026-11-30": 428.83,
+          "2026-12-01": 416.49,
+          "2026-12-02": 420.49,
+          "2026-12-03": 419.0,
+          "2026-12-04": 421.63,
+          "2026-12-07": 419.33,
+          "2026-12-08": 423.17,
+          "2026-12-09": 412.63,
+          "2026-12-10": 395.64,
+          "2026-12-11": 402.67
+        },
+        "lastPrice": 402.67,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:39+09:00"
+      }
     },
     {
       "ticker": "IT",
@@ -33487,10 +34881,109 @@
       "cik": "0000749251",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:40+09:00",
+        "checkedAt": "2026-12-12T11:35:37+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 184.82,
+          "2026-08-07": 185.6,
+          "2026-08-10": 193.17,
+          "2026-08-11": 187.27,
+          "2026-08-12": 179.46,
+          "2026-08-13": 183.3,
+          "2026-08-14": 181.09,
+          "2026-08-17": 179.19,
+          "2026-08-18": 182.07,
+          "2026-08-19": 192.82,
+          "2026-08-20": 193.68,
+          "2026-08-21": 195.9,
+          "2026-08-24": 202.78,
+          "2026-08-25": 195.79,
+          "2026-08-26": 192.96,
+          "2026-08-27": 196.6,
+          "2026-08-28": 198.39,
+          "2026-08-31": 198.11,
+          "2026-09-01": 189.93,
+          "2026-09-02": 186.75,
+          "2026-09-03": 195.46,
+          "2026-09-04": 186.42,
+          "2026-09-08": 172.59,
+          "2026-09-09": 169.69,
+          "2026-09-10": 170.62,
+          "2026-09-11": 179.59,
+          "2026-09-14": 197.07,
+          "2026-09-15": 195.62,
+          "2026-09-16": 191.57,
+          "2026-09-17": 187.8,
+          "2026-09-18": 185.78,
+          "2026-09-21": 183.32,
+          "2026-09-22": 178.75,
+          "2026-09-23": 178.52,
+          "2026-09-24": 179.32,
+          "2026-09-25": 187.9,
+          "2026-09-28": 185.73,
+          "2026-09-29": 185.85,
+          "2026-09-30": 186.54,
+          "2026-10-01": 192.8,
+          "2026-10-02": 184.8,
+          "2026-10-05": 187.76,
+          "2026-10-06": 184.92,
+          "2026-10-07": 185.77,
+          "2026-10-08": 195.41,
+          "2026-10-09": 191.15,
+          "2026-10-12": 194.1,
+          "2026-10-13": 196.96,
+          "2026-10-14": 195.77,
+          "2026-10-15": 207.31,
+          "2026-10-16": 205.35,
+          "2026-10-19": 207.72,
+          "2026-10-20": 219.64,
+          "2026-10-21": 219.57,
+          "2026-10-22": 234.44,
+          "2026-10-23": 230.28,
+          "2026-10-26": 231.03,
+          "2026-10-27": 220.93,
+          "2026-10-28": 219.16,
+          "2026-10-29": 225.06,
+          "2026-10-30": 228.79,
+          "2026-11-02": 235.26,
+          "2026-11-03": 204.22,
+          "2026-11-04": 207.19,
+          "2026-11-05": 198.07,
+          "2026-11-06": 190.1,
+          "2026-11-09": 191.02,
+          "2026-11-10": 188.92,
+          "2026-11-11": 193.0,
+          "2026-11-12": 190.84,
+          "2026-11-13": 192.15,
+          "2026-11-16": 187.53,
+          "2026-11-17": 183.47,
+          "2026-11-18": 178.84,
+          "2026-11-19": 172.3,
+          "2026-11-20": 174.49,
+          "2026-11-23": 175.81,
+          "2026-11-24": 180.08,
+          "2026-11-25": 184.8,
+          "2026-11-27": 186.56,
+          "2026-11-30": 183.96,
+          "2026-12-01": 179.21,
+          "2026-12-02": 183.4,
+          "2026-12-03": 185.0,
+          "2026-12-04": 189.74,
+          "2026-12-07": 187.01,
+          "2026-12-08": 191.17,
+          "2026-12-09": 185.69,
+          "2026-12-10": 181.69,
+          "2026-12-11": 178.99
+        },
+        "lastPrice": 178.99,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:37+09:00"
+      }
     },
     {
       "ticker": "ITW",
@@ -35111,10 +36604,109 @@
       "cik": "0001601046",
       "founded": "2014 (1939)",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 336.96,
+          "2026-08-07": 340.97,
+          "2026-08-10": 335.41,
+          "2026-08-11": 343.7,
+          "2026-08-12": 354.5,
+          "2026-08-13": 353.85,
+          "2026-08-14": 357.82,
+          "2026-08-17": 361.15,
+          "2026-08-18": 341.0,
+          "2026-08-19": 319.45,
+          "2026-08-20": 316.51,
+          "2026-08-21": 316.13,
+          "2026-08-24": 310.66,
+          "2026-08-25": 320.12,
+          "2026-08-26": 321.87,
+          "2026-08-27": 325.82,
+          "2026-08-28": 319.97,
+          "2026-08-31": 322.7,
+          "2026-09-01": 319.27,
+          "2026-09-02": 321.58,
+          "2026-09-03": 322.62,
+          "2026-09-04": 327.21,
+          "2026-09-08": 333.42,
+          "2026-09-09": 331.01,
+          "2026-09-10": 325.65,
+          "2026-09-11": 338.64,
+          "2026-09-14": 314.96,
+          "2026-09-15": 313.36,
+          "2026-09-16": 322.04,
+          "2026-09-17": 331.44,
+          "2026-09-18": 335.0,
+          "2026-09-21": 342.03,
+          "2026-09-22": 347.32,
+          "2026-09-23": 353.36,
+          "2026-09-24": 357.54,
+          "2026-09-25": 362.15,
+          "2026-09-28": 359.74,
+          "2026-09-29": 360.65,
+          "2026-09-30": 364.04,
+          "2026-10-01": 373.88,
+          "2026-10-02": 384.64,
+          "2026-10-05": 384.17,
+          "2026-10-06": 388.03,
+          "2026-10-07": 381.42,
+          "2026-10-08": 374.67,
+          "2026-10-09": 382.75,
+          "2026-10-12": 377.7,
+          "2026-10-13": 370.22,
+          "2026-10-14": 357.62,
+          "2026-10-15": 342.08,
+          "2026-10-16": 331.21,
+          "2026-10-19": 335.86,
+          "2026-10-20": 334.16,
+          "2026-10-21": 341.35,
+          "2026-10-22": 311.52,
+          "2026-10-23": 314.77,
+          "2026-10-26": 326.04,
+          "2026-10-27": 336.1,
+          "2026-10-28": 335.5,
+          "2026-10-29": 329.84,
+          "2026-10-30": 307.2,
+          "2026-11-02": 298.94,
+          "2026-11-03": 305.11,
+          "2026-11-04": 285.86,
+          "2026-11-05": 260.61,
+          "2026-11-06": 272.13,
+          "2026-11-09": 288.97,
+          "2026-11-10": 291.46,
+          "2026-11-11": 305.64,
+          "2026-11-12": 304.23,
+          "2026-11-13": 297.68,
+          "2026-11-16": 285.63,
+          "2026-11-17": 284.45,
+          "2026-11-18": 286.3,
+          "2026-11-19": 281.42,
+          "2026-11-20": 261.51,
+          "2026-11-23": 289.63,
+          "2026-11-24": 272.22,
+          "2026-11-25": 267.69,
+          "2026-11-27": 278.74,
+          "2026-11-30": 287.3,
+          "2026-12-01": 300.29,
+          "2026-12-02": 298.87,
+          "2026-12-03": 303.03,
+          "2026-12-04": 291.74,
+          "2026-12-07": 290.51,
+          "2026-12-08": 295.17,
+          "2026-12-09": 300.67,
+          "2026-12-10": 287.78,
+          "2026-12-11": 295.84
+        },
+        "lastPrice": 295.84,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:39+09:00"
+      }
     },
     {
       "ticker": "KHC",
@@ -35269,15 +36861,11 @@
       "cik": "0000879101",
       "founded": "1958",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:44+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
         "events": [
-          {
-            "date": "2024-12-05",
-            "amount": 0.25
-          },
           {
             "date": "2025-03-07",
             "amount": 0.25
@@ -35305,15 +36893,13 @@
           {
             "date": "2026-09-04",
             "amount": 0.28
+          },
+          {
+            "date": "2026-12-04",
+            "amount": 0.28
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 26.01,
-          "2026-07-30": 25.51,
-          "2026-07-31": 25.48,
-          "2026-08-03": 25.41,
-          "2026-08-04": 25.01,
-          "2026-08-05": 24.87,
           "2026-08-06": 24.43,
           "2026-08-07": 24.46,
           "2026-08-10": 24.11,
@@ -35397,12 +36983,18 @@
           "2026-11-30": 25.56,
           "2026-12-01": 25.18,
           "2026-12-02": 25.38,
-          "2026-12-03": 25.4
+          "2026-12-03": 25.4,
+          "2026-12-04": 25.38,
+          "2026-12-07": 25.21,
+          "2026-12-08": 25.29,
+          "2026-12-09": 25.15,
+          "2026-12-10": 25.0,
+          "2026-12-11": 24.91
         },
-        "lastPrice": 25.4,
+        "lastPrice": 24.91,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:44+09:00"
+        "checkedAt": "2026-12-12T11:35:39+09:00"
       },
       "targetHistory": {}
     },
@@ -35416,7 +37008,7 @@
       "cik": "0001404912",
       "founded": "1976",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:44+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -35455,12 +37047,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 99.28,
-          "2026-07-30": 100.98,
-          "2026-07-31": 101.43,
-          "2026-08-03": 106.56,
-          "2026-08-04": 108.21,
-          "2026-08-05": 105.65,
           "2026-08-06": 103.35,
           "2026-08-07": 102.81,
           "2026-08-10": 103.83,
@@ -35544,12 +37130,18 @@
           "2026-11-30": 96.43,
           "2026-12-01": 96.32,
           "2026-12-02": 96.16,
-          "2026-12-03": 96.76
+          "2026-12-03": 96.76,
+          "2026-12-04": 94.77,
+          "2026-12-07": 92.84,
+          "2026-12-08": 93.14,
+          "2026-12-09": 92.89,
+          "2026-12-10": 87.98,
+          "2026-12-11": 90.1
         },
-        "lastPrice": 96.76,
+        "lastPrice": 90.1,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:44+09:00"
+        "checkedAt": "2026-12-12T11:35:40+09:00"
       },
       "targetHistory": {}
     },
@@ -35563,7 +37155,7 @@
       "cik": "0000319201",
       "founded": "1975/1977 (1997)",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:44+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -35602,12 +37194,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 170.19,
-          "2026-07-30": 180.33,
-          "2026-07-31": 182.82,
-          "2026-08-03": 182.75,
-          "2026-08-04": 195.45,
-          "2026-08-05": 192.8,
           "2026-08-06": 193.22,
           "2026-08-07": 198.11,
           "2026-08-10": 192.74,
@@ -35691,12 +37277,18 @@
           "2026-11-30": 145.97,
           "2026-12-01": 152.66,
           "2026-12-02": 146.96,
-          "2026-12-03": 154.29
+          "2026-12-03": 154.29,
+          "2026-12-04": 145.65,
+          "2026-12-07": 140.18,
+          "2026-12-08": 139.71,
+          "2026-12-09": 143.6,
+          "2026-12-10": 136.25,
+          "2026-12-11": 142.1
         },
-        "lastPrice": 154.29,
+        "lastPrice": 142.1,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:44+09:00"
+        "checkedAt": "2026-12-12T11:35:40+09:00"
       },
       "targetHistory": {}
     },
@@ -35710,15 +37302,11 @@
       "cik": "0000055785",
       "founded": "1872",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:44+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
         "events": [
-          {
-            "date": "2024-12-06",
-            "amount": 1.22
-          },
           {
             "date": "2025-03-07",
             "amount": 1.26
@@ -35746,15 +37334,13 @@
           {
             "date": "2026-09-04",
             "amount": 1.28
+          },
+          {
+            "date": "2026-12-04",
+            "amount": 1.28
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 113.21,
-          "2026-07-30": 110.19,
-          "2026-07-31": 109.31,
-          "2026-08-03": 107.56,
-          "2026-08-04": 111.57,
-          "2026-08-05": 112.37,
           "2026-08-06": 108.66,
           "2026-08-07": 109.68,
           "2026-08-10": 108.02,
@@ -35838,12 +37424,18 @@
           "2026-11-30": 107.8,
           "2026-12-01": 107.44,
           "2026-12-02": 109.27,
-          "2026-12-03": 109.56
+          "2026-12-03": 109.56,
+          "2026-12-04": 109.77,
+          "2026-12-07": 109.4,
+          "2026-12-08": 108.21,
+          "2026-12-09": 106.94,
+          "2026-12-10": 103.77,
+          "2026-12-11": 104.65
         },
-        "lastPrice": 109.56,
+        "lastPrice": 104.65,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:44+09:00"
+        "checkedAt": "2026-12-12T11:35:39+09:00"
       },
       "targetHistory": {}
     },
@@ -35857,7 +37449,7 @@
       "cik": "0001506307",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-04T11:55:44+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -35896,12 +37488,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-07-29": 31.85,
-          "2026-07-30": 31.66,
-          "2026-07-31": 32.18,
-          "2026-08-03": 31.4,
-          "2026-08-04": 31.38,
-          "2026-08-05": 31.12,
           "2026-08-06": 31.28,
           "2026-08-07": 30.85,
           "2026-08-10": 31.39,
@@ -35985,12 +37571,18 @@
           "2026-11-30": 31.98,
           "2026-12-01": 32.82,
           "2026-12-02": 33.5,
-          "2026-12-03": 33.11
+          "2026-12-03": 33.11,
+          "2026-12-04": 33.23,
+          "2026-12-07": 33.03,
+          "2026-12-08": 33.27,
+          "2026-12-09": 32.91,
+          "2026-12-10": 32.03,
+          "2026-12-11": 31.03
         },
-        "lastPrice": 33.11,
+        "lastPrice": 31.03,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-04T11:55:44+09:00"
+        "checkedAt": "2026-12-12T11:35:39+09:00"
       },
       "targetHistory": {}
     },
@@ -37323,10 +38915,109 @@
       "cik": "0001633978",
       "founded": "2015",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 838.06,
+          "2026-08-07": 890.17,
+          "2026-08-10": 813.51,
+          "2026-08-11": 820.59,
+          "2026-08-12": 932.47,
+          "2026-08-13": 880.41,
+          "2026-08-14": 926.14,
+          "2026-08-17": 968.9,
+          "2026-08-18": 873.31,
+          "2026-08-19": 827.6,
+          "2026-08-20": 879.28,
+          "2026-08-21": 866.71,
+          "2026-08-24": 830.17,
+          "2026-08-25": 885.565,
+          "2026-08-26": 939.03,
+          "2026-08-27": 956.14,
+          "2026-08-28": 895.0,
+          "2026-08-31": 914.76,
+          "2026-09-01": 868.95,
+          "2026-09-02": 870.58,
+          "2026-09-03": 847.37,
+          "2026-09-04": 881.255,
+          "2026-09-08": 978.535,
+          "2026-09-09": 988.98,
+          "2026-09-10": 935.7,
+          "2026-09-11": 927.03,
+          "2026-09-14": 835.03,
+          "2026-09-15": 838.96,
+          "2026-09-16": 919.4,
+          "2026-09-17": 893.61,
+          "2026-09-18": 930.91,
+          "2026-09-21": 954.49,
+          "2026-09-22": 945.67,
+          "2026-09-23": 937.0,
+          "2026-09-24": 929.04,
+          "2026-09-25": 941.65,
+          "2026-09-28": 921.32,
+          "2026-09-29": 973.49,
+          "2026-09-30": 971.26,
+          "2026-10-01": 1045.78,
+          "2026-10-02": 1085.42,
+          "2026-10-05": 1091.67,
+          "2026-10-06": 1133.4,
+          "2026-10-07": 1111.0699,
+          "2026-10-08": 1048.6,
+          "2026-10-09": 1103.355,
+          "2026-10-12": 995.41,
+          "2026-10-13": 987.99,
+          "2026-10-14": 896.33,
+          "2026-10-15": 869.54,
+          "2026-10-16": 824.13,
+          "2026-10-19": 834.51,
+          "2026-10-20": 822.51,
+          "2026-10-21": 850.7,
+          "2026-10-22": 752.54,
+          "2026-10-23": 756.17,
+          "2026-10-26": 818.1,
+          "2026-10-27": 866.18,
+          "2026-10-28": 913.95,
+          "2026-10-29": 919.53,
+          "2026-10-30": 840.7,
+          "2026-11-02": 684.4,
+          "2026-11-03": 680.16,
+          "2026-11-04": 626.75,
+          "2026-11-05": 509.7,
+          "2026-11-06": 538.59,
+          "2026-11-09": 596.16,
+          "2026-11-10": 585.57,
+          "2026-11-11": 648.06,
+          "2026-11-12": 624.65,
+          "2026-11-13": 596.62,
+          "2026-11-16": 546.0,
+          "2026-11-17": 559.97,
+          "2026-11-18": 551.07,
+          "2026-11-19": 535.15,
+          "2026-11-20": 460.54,
+          "2026-11-23": 544.38,
+          "2026-11-24": 487.12,
+          "2026-11-25": 476.58,
+          "2026-11-27": 514.63,
+          "2026-11-30": 550.74,
+          "2026-12-01": 580.35,
+          "2026-12-02": 587.32,
+          "2026-12-03": 612.64,
+          "2026-12-04": 577.87,
+          "2026-12-07": 552.29,
+          "2026-12-08": 557.22,
+          "2026-12-09": 582.62,
+          "2026-12-10": 552.6,
+          "2026-12-11": 574.78
+        },
+        "lastPrice": 574.78,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "LLY",
@@ -38077,10 +39768,109 @@
       "cik": "0001397187",
       "founded": "1998",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 124.73,
+          "2026-08-07": 128.58,
+          "2026-08-10": 127.8,
+          "2026-08-11": 125.61,
+          "2026-08-12": 120.87,
+          "2026-08-13": 119.56,
+          "2026-08-14": 119.55,
+          "2026-08-17": 115.74,
+          "2026-08-18": 119.01,
+          "2026-08-19": 119.45,
+          "2026-08-20": 115.69,
+          "2026-08-21": 121.07,
+          "2026-08-24": 122.78,
+          "2026-08-25": 118.33,
+          "2026-08-26": 116.35,
+          "2026-08-27": 115.0,
+          "2026-08-28": 120.81,
+          "2026-08-31": 120.26,
+          "2026-09-01": 118.0,
+          "2026-09-02": 120.07,
+          "2026-09-03": 121.77,
+          "2026-09-04": 100.61,
+          "2026-09-08": 103.19,
+          "2026-09-09": 99.72,
+          "2026-09-10": 96.88,
+          "2026-09-11": 98.97,
+          "2026-09-14": 100.3,
+          "2026-09-15": 98.37,
+          "2026-09-16": 95.98,
+          "2026-09-17": 99.39,
+          "2026-09-18": 98.06,
+          "2026-09-21": 101.3,
+          "2026-09-22": 103.73,
+          "2026-09-23": 102.28,
+          "2026-09-24": 101.64,
+          "2026-09-25": 101.3,
+          "2026-09-28": 100.58,
+          "2026-09-29": 96.87,
+          "2026-09-30": 96.19,
+          "2026-10-01": 95.86,
+          "2026-10-02": 94.46,
+          "2026-10-05": 93.14,
+          "2026-10-06": 93.61,
+          "2026-10-07": 91.88,
+          "2026-10-08": 92.68,
+          "2026-10-09": 94.5,
+          "2026-10-12": 94.66,
+          "2026-10-13": 94.34,
+          "2026-10-14": 94.09,
+          "2026-10-15": 99.09,
+          "2026-10-16": 97.1,
+          "2026-10-19": 97.76,
+          "2026-10-20": 99.94,
+          "2026-10-21": 96.53,
+          "2026-10-22": 104.06,
+          "2026-10-23": 99.01,
+          "2026-10-26": 102.91,
+          "2026-10-27": 104.59,
+          "2026-10-28": 105.22,
+          "2026-10-29": 109.82,
+          "2026-10-30": 107.24,
+          "2026-11-02": 107.83,
+          "2026-11-03": 106.95,
+          "2026-11-04": 112.06,
+          "2026-11-05": 111.77,
+          "2026-11-06": 110.79,
+          "2026-11-09": 112.53,
+          "2026-11-10": 110.37,
+          "2026-11-11": 107.45,
+          "2026-11-12": 104.46,
+          "2026-11-13": 105.65,
+          "2026-11-16": 105.46,
+          "2026-11-17": 104.14,
+          "2026-11-18": 110.78,
+          "2026-11-19": 105.53,
+          "2026-11-20": 102.62,
+          "2026-11-23": 104.63,
+          "2026-11-24": 106.05,
+          "2026-11-25": 107.44,
+          "2026-11-27": 108.01,
+          "2026-11-30": 101.06,
+          "2026-12-01": 103.89,
+          "2026-12-02": 103.91,
+          "2026-12-03": 103.14,
+          "2026-12-04": 102.56,
+          "2026-12-07": 96.89,
+          "2026-12-08": 96.12,
+          "2026-12-09": 99.64,
+          "2026-12-10": 94.18,
+          "2026-12-11": 95.68
+        },
+        "lastPrice": 95.68,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "LUV",
@@ -38533,10 +40323,109 @@
       "cik": "0001335258",
       "founded": "2010",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 181.77,
+          "2026-08-07": 180.66,
+          "2026-08-10": 184.64,
+          "2026-08-11": 183.33,
+          "2026-08-12": 185.33,
+          "2026-08-13": 186.06,
+          "2026-08-14": 188.46,
+          "2026-08-17": 184.44,
+          "2026-08-18": 179.84,
+          "2026-08-19": 184.19,
+          "2026-08-20": 182.02,
+          "2026-08-21": 181.82,
+          "2026-08-24": 184.59,
+          "2026-08-25": 186.77,
+          "2026-08-26": 182.64,
+          "2026-08-27": 180.64,
+          "2026-08-28": 181.65,
+          "2026-08-31": 179.89,
+          "2026-09-01": 177.2,
+          "2026-09-02": 179.59,
+          "2026-09-03": 177.49,
+          "2026-09-04": 173.5,
+          "2026-09-08": 170.45,
+          "2026-09-09": 169.99,
+          "2026-09-10": 170.08,
+          "2026-09-11": 170.15,
+          "2026-09-14": 171.49,
+          "2026-09-15": 170.24,
+          "2026-09-16": 171.13,
+          "2026-09-17": 168.34,
+          "2026-09-18": 167.12,
+          "2026-09-21": 169.18,
+          "2026-09-22": 169.84,
+          "2026-09-23": 169.03,
+          "2026-09-24": 171.06,
+          "2026-09-25": 170.87,
+          "2026-09-28": 171.89,
+          "2026-09-29": 171.09,
+          "2026-09-30": 169.3,
+          "2026-10-01": 166.85,
+          "2026-10-02": 168.77,
+          "2026-10-05": 170.67,
+          "2026-10-06": 171.8,
+          "2026-10-07": 170.84,
+          "2026-10-08": 171.34,
+          "2026-10-09": 170.33,
+          "2026-10-12": 169.64,
+          "2026-10-13": 171.32,
+          "2026-10-14": 168.84,
+          "2026-10-15": 172.51,
+          "2026-10-16": 170.51,
+          "2026-10-19": 170.8,
+          "2026-10-20": 174.79,
+          "2026-10-21": 174.34,
+          "2026-10-22": 174.5,
+          "2026-10-23": 173.44,
+          "2026-10-26": 172.58,
+          "2026-10-27": 171.97,
+          "2026-10-28": 172.5,
+          "2026-10-29": 177.83,
+          "2026-10-30": 177.89,
+          "2026-11-02": 177.15,
+          "2026-11-03": 178.87,
+          "2026-11-04": 183.18,
+          "2026-11-05": 181.25,
+          "2026-11-06": 175.25,
+          "2026-11-09": 176.64,
+          "2026-11-10": 178.25,
+          "2026-11-11": 180.16,
+          "2026-11-12": 180.14,
+          "2026-11-13": 178.45,
+          "2026-11-16": 177.68,
+          "2026-11-17": 176.3,
+          "2026-11-18": 181.56,
+          "2026-11-19": 179.16,
+          "2026-11-20": 174.96,
+          "2026-11-23": 180.88,
+          "2026-11-24": 183.63,
+          "2026-11-25": 181.73,
+          "2026-11-27": 182.39,
+          "2026-11-30": 183.79,
+          "2026-12-01": 189.09,
+          "2026-12-02": 190.51,
+          "2026-12-03": 189.4,
+          "2026-12-04": 191.65,
+          "2026-12-07": 191.37,
+          "2026-12-08": 192.35,
+          "2026-12-09": 193.55,
+          "2026-12-10": 193.38,
+          "2026-12-11": 195.93
+        },
+        "lastPrice": 195.93,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "MA",
@@ -40312,10 +42201,109 @@
       "cik": "0000789570",
       "founded": "1986",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 44.7,
+          "2026-08-07": 44.47,
+          "2026-08-10": 43.36,
+          "2026-08-11": 44.13,
+          "2026-08-12": 43.98,
+          "2026-08-13": 44.07,
+          "2026-08-14": 44.1,
+          "2026-08-17": 43.78,
+          "2026-08-18": 43.32,
+          "2026-08-19": 43.22,
+          "2026-08-20": 43.17,
+          "2026-08-21": 43.74,
+          "2026-08-24": 43.69,
+          "2026-08-25": 43.34,
+          "2026-08-26": 43.46,
+          "2026-08-27": 42.97,
+          "2026-08-28": 42.28,
+          "2026-08-31": 41.36,
+          "2026-09-01": 40.77,
+          "2026-09-02": 41.44,
+          "2026-09-03": 41.13,
+          "2026-09-04": 41.22,
+          "2026-09-08": 40.74,
+          "2026-09-09": 40.66,
+          "2026-09-10": 40.73,
+          "2026-09-11": 39.89,
+          "2026-09-14": 39.83,
+          "2026-09-15": 39.22,
+          "2026-09-16": 38.39,
+          "2026-09-17": 38.31,
+          "2026-09-18": 37.81,
+          "2026-09-21": 38.73,
+          "2026-09-22": 38.9,
+          "2026-09-23": 37.85,
+          "2026-09-24": 33.69,
+          "2026-09-25": 32.58,
+          "2026-09-28": 31.86,
+          "2026-09-29": 31.52,
+          "2026-09-30": 31.05,
+          "2026-10-01": 30.47,
+          "2026-10-02": 30.48,
+          "2026-10-05": 30.17,
+          "2026-10-06": 30.54,
+          "2026-10-07": 30.0,
+          "2026-10-08": 30.01,
+          "2026-10-09": 29.27,
+          "2026-10-12": 29.32,
+          "2026-10-13": 29.4,
+          "2026-10-14": 28.96,
+          "2026-10-15": 29.48,
+          "2026-10-16": 28.6,
+          "2026-10-19": 28.47,
+          "2026-10-20": 28.9,
+          "2026-10-21": 28.87,
+          "2026-10-22": 29.5,
+          "2026-10-23": 28.06,
+          "2026-10-26": 28.54,
+          "2026-10-27": 27.99,
+          "2026-10-28": 27.27,
+          "2026-10-29": 28.83,
+          "2026-10-30": 29.96,
+          "2026-11-02": 30.56,
+          "2026-11-03": 31.02,
+          "2026-11-04": 32.82,
+          "2026-11-05": 32.54,
+          "2026-11-06": 32.34,
+          "2026-11-09": 32.91,
+          "2026-11-10": 33.06,
+          "2026-11-11": 33.47,
+          "2026-11-12": 33.24,
+          "2026-11-13": 33.49,
+          "2026-11-16": 33.23,
+          "2026-11-17": 33.35,
+          "2026-11-18": 33.74,
+          "2026-11-19": 33.41,
+          "2026-11-20": 32.36,
+          "2026-11-23": 33.69,
+          "2026-11-24": 34.32,
+          "2026-11-25": 34.65,
+          "2026-11-27": 35.29,
+          "2026-11-30": 34.74,
+          "2026-12-01": 34.34,
+          "2026-12-02": 33.42,
+          "2026-12-03": 33.46,
+          "2026-12-04": 32.77,
+          "2026-12-07": 32.85,
+          "2026-12-08": 33.71,
+          "2026-12-09": 33.3,
+          "2026-12-10": 32.96,
+          "2026-12-11": 33.26
+        },
+        "lastPrice": 33.26,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "MKC",
@@ -40768,10 +42756,109 @@
       "cik": "0000865752",
       "founded": "2012 (1935)",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 47.08,
+          "2026-08-07": 45.18,
+          "2026-08-10": 45.715,
+          "2026-08-11": 45.53,
+          "2026-08-12": 45.98,
+          "2026-08-13": 46.68,
+          "2026-08-14": 46.82,
+          "2026-08-17": 45.52,
+          "2026-08-18": 47.38,
+          "2026-08-19": 47.43,
+          "2026-08-20": 47.49,
+          "2026-08-21": 47.79,
+          "2026-08-24": 48.92,
+          "2026-08-25": 48.73,
+          "2026-08-26": 47.81,
+          "2026-08-27": 46.7,
+          "2026-08-28": 46.86,
+          "2026-08-31": 45.92,
+          "2026-09-01": 44.99,
+          "2026-09-02": 44.42,
+          "2026-09-03": 44.08,
+          "2026-09-04": 43.82,
+          "2026-09-08": 43.15,
+          "2026-09-09": 42.84,
+          "2026-09-10": 43.09,
+          "2026-09-11": 43.4,
+          "2026-09-14": 44.2,
+          "2026-09-15": 44.63,
+          "2026-09-16": 44.57,
+          "2026-09-17": 44.51,
+          "2026-09-18": 44.71,
+          "2026-09-21": 44.0,
+          "2026-09-22": 44.27,
+          "2026-09-23": 43.91,
+          "2026-09-24": 42.67,
+          "2026-09-25": 43.11,
+          "2026-09-28": 41.86,
+          "2026-09-29": 41.74,
+          "2026-09-30": 41.62,
+          "2026-10-01": 42.14,
+          "2026-10-02": 42.94,
+          "2026-10-05": 43.51,
+          "2026-10-06": 43.25,
+          "2026-10-07": 42.88,
+          "2026-10-08": 43.65,
+          "2026-10-09": 43.64,
+          "2026-10-12": 43.76,
+          "2026-10-13": 43.31,
+          "2026-10-14": 44.22,
+          "2026-10-15": 45.34,
+          "2026-10-16": 45.73,
+          "2026-10-19": 46.8,
+          "2026-10-20": 47.04,
+          "2026-10-21": 46.63,
+          "2026-10-22": 47.3,
+          "2026-10-23": 46.19,
+          "2026-10-26": 46.44,
+          "2026-10-27": 45.44,
+          "2026-10-28": 45.66,
+          "2026-10-29": 46.35,
+          "2026-10-30": 47.34,
+          "2026-11-02": 48.02,
+          "2026-11-03": 47.18,
+          "2026-11-04": 48.75,
+          "2026-11-05": 47.83,
+          "2026-11-06": 45.72,
+          "2026-11-09": 45.64,
+          "2026-11-10": 45.34,
+          "2026-11-11": 45.4,
+          "2026-11-12": 45.57,
+          "2026-11-13": 46.46,
+          "2026-11-16": 45.8,
+          "2026-11-17": 44.44,
+          "2026-11-18": 44.91,
+          "2026-11-19": 43.94,
+          "2026-11-20": 43.69,
+          "2026-11-23": 42.43,
+          "2026-11-24": 42.17,
+          "2026-11-25": 42.6,
+          "2026-11-27": 42.59,
+          "2026-11-30": 42.37,
+          "2026-12-01": 42.46,
+          "2026-12-02": 43.67,
+          "2026-12-03": 43.76,
+          "2026-12-04": 45.15,
+          "2026-12-07": 45.19,
+          "2026-12-08": 43.91,
+          "2026-12-09": 44.1,
+          "2026-12-10": 42.82,
+          "2026-12-11": 42.74
+        },
+        "lastPrice": 42.74,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "MO",
@@ -41518,10 +43605,109 @@
       "cik": "0001682852",
       "founded": "2010",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 53.86,
+          "2026-08-07": 59.17,
+          "2026-08-10": 59.81,
+          "2026-08-11": 60.57,
+          "2026-08-12": 63.67,
+          "2026-08-13": 63.65,
+          "2026-08-14": 63.32,
+          "2026-08-17": 64.46,
+          "2026-08-18": 62.96,
+          "2026-08-19": 174.38,
+          "2026-08-20": 133.32,
+          "2026-08-21": 145.13,
+          "2026-08-24": 138.89,
+          "2026-08-25": 158.83,
+          "2026-08-26": 149.66,
+          "2026-08-27": 142.77,
+          "2026-08-28": 137.99,
+          "2026-08-31": 140.34,
+          "2026-09-01": 154.27,
+          "2026-09-02": 150.81,
+          "2026-09-03": 148.87,
+          "2026-09-04": 145.55,
+          "2026-09-08": 140.33,
+          "2026-09-09": 135.61,
+          "2026-09-10": 136.62,
+          "2026-09-11": 143.97,
+          "2026-09-14": 146.69,
+          "2026-09-15": 143.77,
+          "2026-09-16": 145.62,
+          "2026-09-17": 158.07,
+          "2026-09-18": 154.04,
+          "2026-09-21": 172.94,
+          "2026-09-22": 182.56,
+          "2026-09-23": 182.11,
+          "2026-09-24": 194.82,
+          "2026-09-25": 198.88,
+          "2026-09-28": 197.28,
+          "2026-09-29": 203.46,
+          "2026-09-30": 192.57,
+          "2026-10-01": 188.94,
+          "2026-10-02": 190.01,
+          "2026-10-05": 203.21,
+          "2026-10-06": 187.46,
+          "2026-10-07": 196.48,
+          "2026-10-08": 197.0,
+          "2026-10-09": 225.0,
+          "2026-10-12": 213.74,
+          "2026-10-13": 216.25,
+          "2026-10-14": 226.3,
+          "2026-10-15": 236.5,
+          "2026-10-16": 218.01,
+          "2026-10-19": 226.89,
+          "2026-10-20": 242.08,
+          "2026-10-21": 245.81,
+          "2026-10-22": 202.63,
+          "2026-10-23": 200.1,
+          "2026-10-26": 198.85,
+          "2026-10-27": 207.97,
+          "2026-10-28": 214.165,
+          "2026-10-29": 222.76,
+          "2026-10-30": 221.72,
+          "2026-11-02": 220.83,
+          "2026-11-03": 228.44,
+          "2026-11-04": 258.38,
+          "2026-11-05": 241.46,
+          "2026-11-06": 254.19,
+          "2026-11-09": 269.0,
+          "2026-11-10": 250.83,
+          "2026-11-11": 248.69,
+          "2026-11-12": 231.35,
+          "2026-11-13": 223.37,
+          "2026-11-16": 215.27,
+          "2026-11-17": 206.8,
+          "2026-11-18": 196.79,
+          "2026-11-19": 199.33,
+          "2026-11-20": 195.0,
+          "2026-11-23": 212.08,
+          "2026-11-24": 227.38,
+          "2026-11-25": 220.84,
+          "2026-11-27": 228.64,
+          "2026-11-30": 243.8,
+          "2026-12-01": 238.53,
+          "2026-12-02": 252.67,
+          "2026-12-03": 245.96,
+          "2026-12-04": 253.34,
+          "2026-12-07": 258.39,
+          "2026-12-08": 256.68,
+          "2026-12-09": 250.36,
+          "2026-12-10": 238.7,
+          "2026-12-11": 235.11
+        },
+        "lastPrice": 235.11,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "MRSH",
@@ -42562,10 +44748,109 @@
       "cik": "0001037646",
       "founded": "1945",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:44+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 1421.24,
+          "2026-08-07": 1429.46,
+          "2026-08-10": 1427.53,
+          "2026-08-11": 1437.1801,
+          "2026-08-12": 1438.53,
+          "2026-08-13": 1430.76,
+          "2026-08-14": 1419.02,
+          "2026-08-17": 1417.42,
+          "2026-08-18": 1399.67,
+          "2026-08-19": 1425.09,
+          "2026-08-20": 1393.23,
+          "2026-08-21": 1395.25,
+          "2026-08-24": 1398.89,
+          "2026-08-25": 1402.25,
+          "2026-08-26": 1398.46,
+          "2026-08-27": 1407.4301,
+          "2026-08-28": 1398.58,
+          "2026-08-31": 1405.14,
+          "2026-09-01": 1375.96,
+          "2026-09-02": 1367.74,
+          "2026-09-03": 1356.23,
+          "2026-09-04": 1345.26,
+          "2026-09-08": 1325.52,
+          "2026-09-09": 1290.36,
+          "2026-09-10": 1280.58,
+          "2026-09-11": 1293.52,
+          "2026-09-14": 1285.75,
+          "2026-09-15": 1330.4,
+          "2026-09-16": 1378.6899,
+          "2026-09-17": 1410.4399,
+          "2026-09-18": 1392.3199,
+          "2026-09-21": 1430.4399,
+          "2026-09-22": 1490.76,
+          "2026-09-23": 1492.34,
+          "2026-09-24": 1519.15,
+          "2026-09-25": 1511.64,
+          "2026-09-28": 1545.26,
+          "2026-09-29": 1537.33,
+          "2026-09-30": 1510.95,
+          "2026-10-01": 1481.17,
+          "2026-10-02": 1486.1899,
+          "2026-10-05": 1541.63,
+          "2026-10-06": 1533.0699,
+          "2026-10-07": 1533.48,
+          "2026-10-08": 1529.46,
+          "2026-10-09": 1549.99,
+          "2026-10-12": 1563.01,
+          "2026-10-13": 1598.03,
+          "2026-10-14": 1609.27,
+          "2026-10-15": 1639.04,
+          "2026-10-16": 1622.29,
+          "2026-10-19": 1625.73,
+          "2026-10-20": 1634.01,
+          "2026-10-21": 1677.9399,
+          "2026-10-22": 1684.64,
+          "2026-10-23": 1670.29,
+          "2026-10-26": 1669.62,
+          "2026-10-27": 1685.3199,
+          "2026-10-28": 1698.47,
+          "2026-10-29": 1718.61,
+          "2026-10-30": 1674.8101,
+          "2026-11-02": 1678.1899,
+          "2026-11-03": 1698.04,
+          "2026-11-04": 1723.24,
+          "2026-11-05": 1679.08,
+          "2026-11-06": 1722.15,
+          "2026-11-09": 1762.28,
+          "2026-11-10": 1751.38,
+          "2026-11-11": 1749.01,
+          "2026-11-12": 1730.9301,
+          "2026-11-13": 1738.91,
+          "2026-11-16": 1727.26,
+          "2026-11-17": 1712.95,
+          "2026-11-18": 1737.26,
+          "2026-11-19": 1705.66,
+          "2026-11-20": 1666.88,
+          "2026-11-23": 1725.52,
+          "2026-11-24": 1704.0,
+          "2026-11-25": 1664.55,
+          "2026-11-27": 1680.49,
+          "2026-11-30": 1703.42,
+          "2026-12-01": 1686.39,
+          "2026-12-02": 1692.98,
+          "2026-12-03": 1697.7,
+          "2026-12-04": 1711.17,
+          "2026-12-07": 1703.96,
+          "2026-12-08": 1718.87,
+          "2026-12-09": 1712.7,
+          "2026-12-10": 1665.34,
+          "2026-12-11": 1669.49
+        },
+        "lastPrice": 1669.49,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "MU",
@@ -42724,10 +45009,109 @@
       "cik": "0001513761",
       "founded": "2011 (1966)",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 19.37,
+          "2026-08-07": 19.25,
+          "2026-08-10": 18.55,
+          "2026-08-11": 18.7,
+          "2026-08-12": 18.92,
+          "2026-08-13": 19.55,
+          "2026-08-14": 19.01,
+          "2026-08-17": 18.18,
+          "2026-08-18": 17.61,
+          "2026-08-19": 17.34,
+          "2026-08-20": 16.75,
+          "2026-08-21": 17.24,
+          "2026-08-24": 17.22,
+          "2026-08-25": 17.26,
+          "2026-08-26": 17.09,
+          "2026-08-27": 16.65,
+          "2026-08-28": 16.65,
+          "2026-08-31": 16.14,
+          "2026-09-01": 15.43,
+          "2026-09-02": 15.57,
+          "2026-09-03": 15.59,
+          "2026-09-04": 15.57,
+          "2026-09-08": 15.39,
+          "2026-09-09": 14.85,
+          "2026-09-10": 14.57,
+          "2026-09-11": 14.82,
+          "2026-09-14": 14.72,
+          "2026-09-15": 14.28,
+          "2026-09-16": 14.53,
+          "2026-09-17": 14.39,
+          "2026-09-18": 14.12,
+          "2026-09-21": 14.24,
+          "2026-09-22": 14.22,
+          "2026-09-23": 14.18,
+          "2026-09-24": 14.19,
+          "2026-09-25": 14.61,
+          "2026-09-28": 14.31,
+          "2026-09-29": 14.8,
+          "2026-09-30": 14.66,
+          "2026-10-01": 14.64,
+          "2026-10-02": 15.14,
+          "2026-10-05": 14.87,
+          "2026-10-06": 15.51,
+          "2026-10-07": 15.05,
+          "2026-10-08": 15.49,
+          "2026-10-09": 15.57,
+          "2026-10-12": 15.35,
+          "2026-10-13": 15.32,
+          "2026-10-14": 14.87,
+          "2026-10-15": 15.39,
+          "2026-10-16": 15.05,
+          "2026-10-19": 15.24,
+          "2026-10-20": 15.65,
+          "2026-10-21": 15.59,
+          "2026-10-22": 15.54,
+          "2026-10-23": 15.1,
+          "2026-10-26": 15.25,
+          "2026-10-27": 15.75,
+          "2026-10-28": 16.06,
+          "2026-10-29": 18.22,
+          "2026-10-30": 17.57,
+          "2026-11-02": 17.94,
+          "2026-11-03": 17.42,
+          "2026-11-04": 18.6,
+          "2026-11-05": 17.76,
+          "2026-11-06": 17.92,
+          "2026-11-09": 18.43,
+          "2026-11-10": 18.51,
+          "2026-11-11": 18.82,
+          "2026-11-12": 18.06,
+          "2026-11-13": 17.96,
+          "2026-11-16": 17.9,
+          "2026-11-17": 17.61,
+          "2026-11-18": 17.99,
+          "2026-11-19": 17.07,
+          "2026-11-20": 15.99,
+          "2026-11-23": 16.99,
+          "2026-11-24": 17.1,
+          "2026-11-25": 17.0,
+          "2026-11-27": 16.97,
+          "2026-11-30": 17.52,
+          "2026-12-01": 19.05,
+          "2026-12-02": 19.15,
+          "2026-12-03": 19.14,
+          "2026-12-04": 18.64,
+          "2026-12-07": 18.24,
+          "2026-12-08": 18.15,
+          "2026-12-09": 19.07,
+          "2026-12-10": 18.74,
+          "2026-12-11": 19.09
+        },
+        "lastPrice": 19.09,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:41+09:00"
+      }
     },
     {
       "ticker": "NDAQ",
@@ -43327,10 +45711,109 @@
       "cik": "0001065280",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 73.69,
+          "2026-08-07": 74.14,
+          "2026-08-10": 76.29,
+          "2026-08-11": 74.79,
+          "2026-08-12": 74.21,
+          "2026-08-13": 78.24,
+          "2026-08-14": 78.16,
+          "2026-08-17": 76.02,
+          "2026-08-18": 77.77,
+          "2026-08-19": 80.22,
+          "2026-08-20": 80.14,
+          "2026-08-21": 79.59,
+          "2026-08-24": 80.01,
+          "2026-08-25": 82.23,
+          "2026-08-26": 81.46,
+          "2026-08-27": 79.84,
+          "2026-08-28": 81.72,
+          "2026-08-31": 81.05,
+          "2026-09-01": 80.81,
+          "2026-09-02": 82.73,
+          "2026-09-03": 82.67,
+          "2026-09-04": 78.25,
+          "2026-09-08": 76.77,
+          "2026-09-09": 76.03,
+          "2026-09-10": 76.01,
+          "2026-09-11": 77.4,
+          "2026-09-14": 80.32,
+          "2026-09-15": 77.9,
+          "2026-09-16": 76.41,
+          "2026-09-17": 75.31,
+          "2026-09-18": 71.79,
+          "2026-09-21": 73.36,
+          "2026-09-22": 72.16,
+          "2026-09-23": 71.36,
+          "2026-09-24": 71.72,
+          "2026-09-25": 71.15,
+          "2026-09-28": 69.23,
+          "2026-09-29": 70.3,
+          "2026-09-30": 69.58,
+          "2026-10-01": 67.85,
+          "2026-10-02": 67.06,
+          "2026-10-05": 67.5,
+          "2026-10-06": 68.69,
+          "2026-10-07": 69.7,
+          "2026-10-08": 71.57,
+          "2026-10-09": 70.3,
+          "2026-10-12": 70.61,
+          "2026-10-13": 70.46,
+          "2026-10-14": 70.57,
+          "2026-10-15": 72.61,
+          "2026-10-16": 70.53,
+          "2026-10-19": 69.85,
+          "2026-10-20": 68.69,
+          "2026-10-21": 65.04,
+          "2026-10-22": 67.05,
+          "2026-10-23": 65.85,
+          "2026-10-26": 63.9,
+          "2026-10-27": 62.52,
+          "2026-10-28": 61.99,
+          "2026-10-29": 62.05,
+          "2026-10-30": 62.08,
+          "2026-11-02": 62.34,
+          "2026-11-03": 63.42,
+          "2026-11-04": 66.39,
+          "2026-11-05": 65.56,
+          "2026-11-06": 63.41,
+          "2026-11-09": 63.95,
+          "2026-11-10": 63.26,
+          "2026-11-11": 64.54,
+          "2026-11-12": 62.69,
+          "2026-11-13": 62.15,
+          "2026-11-16": 60.75,
+          "2026-11-17": 59.68,
+          "2026-11-18": 59.82,
+          "2026-11-19": 58.46,
+          "2026-11-20": 56.73,
+          "2026-11-23": 58.1,
+          "2026-11-24": 58.87,
+          "2026-11-25": 59.41,
+          "2026-11-27": 60.93,
+          "2026-11-30": 61.58,
+          "2026-12-01": 61.02,
+          "2026-12-02": 60.2,
+          "2026-12-03": 59.78,
+          "2026-12-04": 57.98,
+          "2026-12-07": 58.98,
+          "2026-12-08": 59.46,
+          "2026-12-09": 59.94,
+          "2026-12-10": 59.99,
+          "2026-12-11": 61.89
+        },
+        "lastPrice": 61.89,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:40+09:00"
+      }
     },
     {
       "ticker": "NI",
@@ -43786,7 +46269,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -43885,7 +46367,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "NRG",
@@ -44783,10 +47266,109 @@
       "cik": "0000906163",
       "founded": "1980",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 6304.8101,
+          "2026-08-07": 6390.1401,
+          "2026-08-10": 6292.2798,
+          "2026-08-11": 6429.96,
+          "2026-08-12": 6293.9502,
+          "2026-08-13": 6375.0,
+          "2026-08-14": 6307.9302,
+          "2026-08-17": 6298.8301,
+          "2026-08-18": 6248.3701,
+          "2026-08-19": 6418.8599,
+          "2026-08-20": 6300.0,
+          "2026-08-21": 6358.5098,
+          "2026-08-24": 6397.5898,
+          "2026-08-25": 6433.7402,
+          "2026-08-26": 6368.1201,
+          "2026-08-27": 6365.4502,
+          "2026-08-28": 6396.27,
+          "2026-08-31": 6315.23,
+          "2026-09-01": 6275.8198,
+          "2026-09-02": 6326.9502,
+          "2026-09-03": 6373.9502,
+          "2026-09-04": 6298.8501,
+          "2026-09-08": 6116.8599,
+          "2026-09-09": 6187.2998,
+          "2026-09-10": 6088.2798,
+          "2026-09-11": 6160.7598,
+          "2026-09-14": 6299.5601,
+          "2026-09-15": 6257.4502,
+          "2026-09-16": 6186.4302,
+          "2026-09-17": 6242.23,
+          "2026-09-18": 6150.4702,
+          "2026-09-21": 6188.9502,
+          "2026-09-22": 6338.9199,
+          "2026-09-23": 6241.6099,
+          "2026-09-24": 6235.4902,
+          "2026-09-25": 6297.6001,
+          "2026-09-28": 6267.8901,
+          "2026-09-29": 6234.6299,
+          "2026-09-30": 6154.3901,
+          "2026-10-01": 6126.3799,
+          "2026-10-02": 5993.8501,
+          "2026-10-05": 5970.21,
+          "2026-10-06": 6046.6001,
+          "2026-10-07": 5931.6201,
+          "2026-10-08": 6002.5498,
+          "2026-10-09": 5899.1602,
+          "2026-10-12": 5749.96,
+          "2026-10-13": 5797.6099,
+          "2026-10-14": 5733.1201,
+          "2026-10-15": 5940.8301,
+          "2026-10-16": 5919.8198,
+          "2026-10-19": 5828.0,
+          "2026-10-20": 5977.6699,
+          "2026-10-21": 5900.0,
+          "2026-10-22": 6110.6299,
+          "2026-10-23": 5983.6802,
+          "2026-10-26": 5727.77,
+          "2026-10-27": 5806.02,
+          "2026-10-28": 5792.6299,
+          "2026-10-29": 6018.9502,
+          "2026-10-30": 5958.5601,
+          "2026-11-02": 6265.1001,
+          "2026-11-03": 6024.7202,
+          "2026-11-04": 6376.8198,
+          "2026-11-05": 6414.1802,
+          "2026-11-06": 6298.29,
+          "2026-11-09": 6338.3799,
+          "2026-11-10": 6036.4199,
+          "2026-11-11": 5895.3999,
+          "2026-11-12": 5814.3398,
+          "2026-11-13": 5853.9199,
+          "2026-11-16": 5793.3599,
+          "2026-11-17": 5634.4902,
+          "2026-11-18": 5628.48,
+          "2026-11-19": 5494.21,
+          "2026-11-20": 5468.04,
+          "2026-11-23": 5562.8901,
+          "2026-11-24": 5868.7998,
+          "2026-11-25": 6016.9702,
+          "2026-11-27": 6034.4102,
+          "2026-11-30": 5858.5298,
+          "2026-12-01": 5740.3398,
+          "2026-12-02": 5714.29,
+          "2026-12-03": 5646.6699,
+          "2026-12-04": 5667.3398,
+          "2026-12-07": 5569.0801,
+          "2026-12-08": 5452.5,
+          "2026-12-09": 5565.1499,
+          "2026-12-10": 5353.8901,
+          "2026-12-11": 5318.7798
+        },
+        "lastPrice": 5318.78,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:41+09:00"
+      }
     },
     {
       "ticker": "NWS",
@@ -45668,10 +48250,109 @@
       "cik": "0001660134",
       "founded": "2009",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 143.51,
+          "2026-08-07": 148.32,
+          "2026-08-10": 150.77,
+          "2026-08-11": 150.33,
+          "2026-08-12": 147.3,
+          "2026-08-13": 154.95,
+          "2026-08-14": 147.43,
+          "2026-08-17": 143.24,
+          "2026-08-18": 143.92,
+          "2026-08-19": 141.21,
+          "2026-08-20": 134.16,
+          "2026-08-21": 135.14,
+          "2026-08-24": 130.97,
+          "2026-08-25": 130.61,
+          "2026-08-26": 134.42,
+          "2026-08-27": 172.91,
+          "2026-08-28": 166.23,
+          "2026-08-31": 173.04,
+          "2026-09-01": 166.43,
+          "2026-09-02": 163.15,
+          "2026-09-03": 170.42,
+          "2026-09-04": 170.6,
+          "2026-09-08": 167.595,
+          "2026-09-09": 172.74,
+          "2026-09-10": 171.11,
+          "2026-09-11": 166.5,
+          "2026-09-14": 186.45,
+          "2026-09-15": 190.45,
+          "2026-09-16": 188.12,
+          "2026-09-17": 190.02,
+          "2026-09-18": 182.37,
+          "2026-09-21": 191.33,
+          "2026-09-22": 196.62,
+          "2026-09-23": 205.36,
+          "2026-09-24": 206.64,
+          "2026-09-25": 195.19,
+          "2026-09-28": 202.18,
+          "2026-09-29": 204.88,
+          "2026-09-30": 209.11,
+          "2026-10-01": 212.63,
+          "2026-10-02": 211.49,
+          "2026-10-05": 218.29,
+          "2026-10-06": 218.67,
+          "2026-10-07": 218.0,
+          "2026-10-08": 220.21,
+          "2026-10-09": 232.13,
+          "2026-10-12": 227.08,
+          "2026-10-13": 226.53,
+          "2026-10-14": 211.915,
+          "2026-10-15": 208.52,
+          "2026-10-16": 187.26,
+          "2026-10-19": 189.93,
+          "2026-10-20": 194.02,
+          "2026-10-21": 208.64,
+          "2026-10-22": 201.33,
+          "2026-10-23": 213.05,
+          "2026-10-26": 220.01,
+          "2026-10-27": 226.07,
+          "2026-10-28": 222.66,
+          "2026-10-29": 221.86,
+          "2026-10-30": 208.24,
+          "2026-11-02": 184.87,
+          "2026-11-03": 189.68,
+          "2026-11-04": 191.05,
+          "2026-11-05": 171.16,
+          "2026-11-06": 168.69,
+          "2026-11-09": 177.57,
+          "2026-11-10": 178.36,
+          "2026-11-11": 182.25,
+          "2026-11-12": 182.54,
+          "2026-11-13": 182.87,
+          "2026-11-16": 178.22,
+          "2026-11-17": 174.54,
+          "2026-11-18": 195.61,
+          "2026-11-19": 206.85,
+          "2026-11-20": 191.46,
+          "2026-11-23": 206.28,
+          "2026-11-24": 198.12,
+          "2026-11-25": 201.77,
+          "2026-11-27": 207.46,
+          "2026-11-30": 216.2,
+          "2026-12-01": 206.28,
+          "2026-12-02": 210.34,
+          "2026-12-03": 232.17,
+          "2026-12-04": 228.41,
+          "2026-12-07": 208.74,
+          "2026-12-08": 223.47,
+          "2026-12-09": 208.56,
+          "2026-12-10": 196.28,
+          "2026-12-11": 195.5
+        },
+        "lastPrice": 195.5,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:41+09:00"
+      }
     },
     {
       "ticker": "OMC",
@@ -45830,10 +48511,109 @@
       "cik": "0001097864",
       "founded": "1999",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 78.33,
+          "2026-08-07": 81.17,
+          "2026-08-10": 79.78,
+          "2026-08-11": 81.11,
+          "2026-08-12": 83.32,
+          "2026-08-13": 81.56,
+          "2026-08-14": 82.66,
+          "2026-08-17": 83.38,
+          "2026-08-18": 79.42,
+          "2026-08-19": 76.58,
+          "2026-08-20": 74.71,
+          "2026-08-21": 74.21,
+          "2026-08-24": 71.93,
+          "2026-08-25": 72.51,
+          "2026-08-26": 73.22,
+          "2026-08-27": 74.8,
+          "2026-08-28": 72.61,
+          "2026-08-31": 74.09,
+          "2026-09-01": 72.65,
+          "2026-09-02": 72.34,
+          "2026-09-03": 73.65,
+          "2026-09-04": 74.38,
+          "2026-09-08": 71.08,
+          "2026-09-09": 70.98,
+          "2026-09-10": 70.17,
+          "2026-09-11": 76.14,
+          "2026-09-14": 71.65,
+          "2026-09-15": 73.2,
+          "2026-09-16": 66.6,
+          "2026-09-17": 68.3,
+          "2026-09-18": 69.98,
+          "2026-09-21": 71.72,
+          "2026-09-22": 73.6,
+          "2026-09-23": 74.1,
+          "2026-09-24": 73.15,
+          "2026-09-25": 77.2,
+          "2026-09-28": 75.65,
+          "2026-09-29": 75.95,
+          "2026-09-30": 76.87,
+          "2026-10-01": 80.08,
+          "2026-10-02": 84.89,
+          "2026-10-05": 85.93,
+          "2026-10-06": 86.31,
+          "2026-10-07": 82.51,
+          "2026-10-08": 79.41,
+          "2026-10-09": 77.53,
+          "2026-10-12": 76.0,
+          "2026-10-13": 76.69,
+          "2026-10-14": 73.36,
+          "2026-10-15": 73.7,
+          "2026-10-16": 72.02,
+          "2026-10-19": 73.12,
+          "2026-10-20": 75.62,
+          "2026-10-21": 76.94,
+          "2026-10-22": 73.23,
+          "2026-10-23": 72.25,
+          "2026-10-26": 74.06,
+          "2026-10-27": 78.67,
+          "2026-10-28": 75.63,
+          "2026-10-29": 75.24,
+          "2026-10-30": 71.67,
+          "2026-11-02": 70.11,
+          "2026-11-03": 72.6,
+          "2026-11-04": 71.24,
+          "2026-11-05": 63.01,
+          "2026-11-06": 63.31,
+          "2026-11-09": 69.11,
+          "2026-11-10": 69.61,
+          "2026-11-11": 73.62,
+          "2026-11-12": 73.73,
+          "2026-11-13": 71.06,
+          "2026-11-16": 67.69,
+          "2026-11-17": 67.93,
+          "2026-11-18": 67.23,
+          "2026-11-19": 65.72,
+          "2026-11-20": 60.84,
+          "2026-11-23": 66.77,
+          "2026-11-24": 61.49,
+          "2026-11-25": 62.48,
+          "2026-11-27": 66.24,
+          "2026-11-30": 68.29,
+          "2026-12-01": 72.42,
+          "2026-12-02": 69.76,
+          "2026-12-03": 71.55,
+          "2026-12-04": 66.39,
+          "2026-12-07": 63.94,
+          "2026-12-08": 62.22,
+          "2026-12-09": 64.49,
+          "2026-12-10": 61.67,
+          "2026-12-11": 63.77
+        },
+        "lastPrice": 63.77,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:41+09:00"
+      }
     },
     {
       "ticker": "ORCL",
@@ -45992,10 +48772,109 @@
       "cik": "0000898173",
       "founded": "1957",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:45+09:00",
+        "checkedAt": "2026-12-12T11:35:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 93.37,
+          "2026-08-07": 93.53,
+          "2026-08-10": 92.23,
+          "2026-08-11": 92.57,
+          "2026-08-12": 92.05,
+          "2026-08-13": 92.58,
+          "2026-08-14": 91.05,
+          "2026-08-17": 90.23,
+          "2026-08-18": 90.76,
+          "2026-08-19": 91.2,
+          "2026-08-20": 89.08,
+          "2026-08-21": 89.11,
+          "2026-08-24": 90.68,
+          "2026-08-25": 90.32,
+          "2026-08-26": 89.55,
+          "2026-08-27": 87.83,
+          "2026-08-28": 88.5,
+          "2026-08-31": 88.8,
+          "2026-09-01": 87.95,
+          "2026-09-02": 86.97,
+          "2026-09-03": 87.38,
+          "2026-09-04": 87.89,
+          "2026-09-08": 85.89,
+          "2026-09-09": 86.08,
+          "2026-09-10": 85.51,
+          "2026-09-11": 85.82,
+          "2026-09-14": 87.22,
+          "2026-09-15": 85.16,
+          "2026-09-16": 83.68,
+          "2026-09-17": 84.89,
+          "2026-09-18": 84.71,
+          "2026-09-21": 82.88,
+          "2026-09-22": 85.82,
+          "2026-09-23": 85.9,
+          "2026-09-24": 86.24,
+          "2026-09-25": 86.12,
+          "2026-09-28": 86.51,
+          "2026-09-29": 86.07,
+          "2026-09-30": 85.41,
+          "2026-10-01": 85.03,
+          "2026-10-02": 84.9,
+          "2026-10-05": 83.9,
+          "2026-10-06": 85.14,
+          "2026-10-07": 84.61,
+          "2026-10-08": 86.01,
+          "2026-10-09": 86.45,
+          "2026-10-12": 86.65,
+          "2026-10-13": 86.03,
+          "2026-10-14": 86.69,
+          "2026-10-15": 88.5,
+          "2026-10-16": 89.27,
+          "2026-10-19": 89.07,
+          "2026-10-20": 90.02,
+          "2026-10-21": 89.2,
+          "2026-10-22": 92.0,
+          "2026-10-23": 89.92,
+          "2026-10-26": 91.05,
+          "2026-10-27": 89.82,
+          "2026-10-28": 90.44,
+          "2026-10-29": 88.07,
+          "2026-10-30": 88.12,
+          "2026-11-02": 90.7,
+          "2026-11-03": 89.99,
+          "2026-11-04": 92.34,
+          "2026-11-05": 91.49,
+          "2026-11-06": 89.89,
+          "2026-11-09": 89.79,
+          "2026-11-10": 89.39,
+          "2026-11-11": 90.54,
+          "2026-11-12": 91.56,
+          "2026-11-13": 92.19,
+          "2026-11-16": 92.7,
+          "2026-11-17": 92.69,
+          "2026-11-18": 93.37,
+          "2026-11-19": 92.61,
+          "2026-11-20": 92.65,
+          "2026-11-23": 93.62,
+          "2026-11-24": 95.43,
+          "2026-11-25": 96.69,
+          "2026-11-27": 96.28,
+          "2026-11-30": 94.6,
+          "2026-12-01": 92.65,
+          "2026-12-02": 93.08,
+          "2026-12-03": 90.85,
+          "2026-12-04": 91.07,
+          "2026-12-07": 92.32,
+          "2026-12-08": 90.07,
+          "2026-12-09": 91.14,
+          "2026-12-10": 90.95,
+          "2026-12-11": 90.59
+        },
+        "lastPrice": 90.59,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:41+09:00"
+      }
     },
     {
       "ticker": "OTIS",
@@ -46304,7 +49183,6 @@
         "checkedAt": "2026-12-12T07:22:41+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -46403,7 +49281,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:41+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "PANW",
@@ -46418,7 +49297,6 @@
         "checkedAt": "2026-12-12T07:22:43+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -46517,7 +49395,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:43+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "PAYX",
@@ -48455,7 +51334,6 @@
         "checkedAt": "2026-12-12T07:22:43+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -48554,7 +51432,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:43+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "PM",
@@ -49154,10 +52033,109 @@
       "cik": "0001145197",
       "founded": "2000",
       "dividendCheck": {
-        "checkedAt": "2026-12-11T11:30:43+09:00",
+        "checkedAt": "2026-12-12T11:35:39+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {}
+      "targetHistory": {},
+      "marketDividend": {
+        "events": [],
+        "dailyCloses": {
+          "2026-08-06": 139.3,
+          "2026-08-07": 141.17,
+          "2026-08-10": 142.85,
+          "2026-08-11": 144.7,
+          "2026-08-12": 145.06,
+          "2026-08-13": 146.44,
+          "2026-08-14": 143.34,
+          "2026-08-17": 139.7,
+          "2026-08-18": 148.03,
+          "2026-08-19": 151.51,
+          "2026-08-20": 146.87,
+          "2026-08-21": 148.16,
+          "2026-08-24": 145.42,
+          "2026-08-25": 143.05,
+          "2026-08-26": 143.38,
+          "2026-08-27": 143.41,
+          "2026-08-28": 145.13,
+          "2026-08-31": 148.66,
+          "2026-09-01": 148.38,
+          "2026-09-02": 148.14,
+          "2026-09-03": 150.58,
+          "2026-09-04": 147.48,
+          "2026-09-08": 142.28,
+          "2026-09-09": 137.92,
+          "2026-09-10": 134.68,
+          "2026-09-11": 131.96,
+          "2026-09-14": 137.8,
+          "2026-09-15": 139.24,
+          "2026-09-16": 140.6,
+          "2026-09-17": 141.55,
+          "2026-09-18": 140.6,
+          "2026-09-21": 140.53,
+          "2026-09-22": 139.38,
+          "2026-09-23": 136.49,
+          "2026-09-24": 135.78,
+          "2026-09-25": 136.13,
+          "2026-09-28": 133.11,
+          "2026-09-29": 132.84,
+          "2026-09-30": 130.47,
+          "2026-10-01": 130.79,
+          "2026-10-02": 131.69,
+          "2026-10-05": 135.62,
+          "2026-10-06": 134.73,
+          "2026-10-07": 134.36,
+          "2026-10-08": 134.47,
+          "2026-10-09": 135.28,
+          "2026-10-12": 139.81,
+          "2026-10-13": 138.13,
+          "2026-10-14": 133.93,
+          "2026-10-15": 138.77,
+          "2026-10-16": 141.1,
+          "2026-10-19": 141.96,
+          "2026-10-20": 142.64,
+          "2026-10-21": 141.9,
+          "2026-10-22": 148.12,
+          "2026-10-23": 149.01,
+          "2026-10-26": 149.26,
+          "2026-10-27": 149.83,
+          "2026-10-28": 148.93,
+          "2026-10-29": 152.5,
+          "2026-10-30": 149.68,
+          "2026-11-02": 153.61,
+          "2026-11-03": 154.86,
+          "2026-11-04": 165.02,
+          "2026-11-05": 156.12,
+          "2026-11-06": 146.51,
+          "2026-11-09": 149.81,
+          "2026-11-10": 148.06,
+          "2026-11-11": 150.03,
+          "2026-11-12": 149.29,
+          "2026-11-13": 152.48,
+          "2026-11-16": 145.29,
+          "2026-11-17": 145.34,
+          "2026-11-18": 139.98,
+          "2026-11-19": 137.23,
+          "2026-11-20": 133.17,
+          "2026-11-23": 133.79,
+          "2026-11-24": 140.63,
+          "2026-11-25": 142.68,
+          "2026-11-27": 138.9,
+          "2026-11-30": 137.79,
+          "2026-12-01": 137.17,
+          "2026-12-02": 134.78,
+          "2026-12-03": 132.13,
+          "2026-12-04": 133.11,
+          "2026-12-07": 134.38,
+          "2026-12-08": 137.6,
+          "2026-12-09": 137.24,
+          "2026-12-10": 133.89,
+          "2026-12-11": 134.8
+        },
+        "lastPrice": 134.8,
+        "currency": "USD",
+        "source": "Yahoo Finance public chart (unofficial)",
+        "checkedAt": "2026-12-12T11:35:39+09:00"
+      }
     },
     {
       "ticker": "PPG",
@@ -49907,7 +52885,6 @@
         "checkedAt": "2026-12-12T07:22:43+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -50006,7 +52983,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:43+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "PWR",
@@ -50728,7 +53706,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -50827,7 +53804,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "REG",
@@ -53905,7 +56883,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -54004,7 +56981,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "SN",
@@ -54019,7 +56997,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -54118,7 +57095,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "SNA",
@@ -54280,7 +57258,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -54379,7 +57356,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "SNPS",
@@ -54394,7 +57372,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -54493,7 +57470,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "SO",
@@ -54655,7 +57633,6 @@
         "checkedAt": "2026-12-12T07:22:44+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -54754,7 +57731,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:44+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "SPG",
@@ -57077,7 +60055,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -57176,7 +60153,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "TEL",
@@ -58800,7 +61778,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -58899,7 +61876,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "TROW",
@@ -59355,7 +62333,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -59454,7 +62431,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "TSN",
@@ -59759,7 +62737,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -59858,7 +62835,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "TWLO",
@@ -59873,7 +62851,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -59972,7 +62949,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "TXN",
@@ -60281,7 +63259,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -60380,7 +63357,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "UAL",
@@ -60395,7 +63373,6 @@
         "checkedAt": "2026-12-12T07:22:46+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -60494,7 +63471,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:46+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "UBER",
@@ -60509,7 +63487,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -60608,7 +63585,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "UDR",
@@ -60929,7 +63907,6 @@
         "checkedAt": "2026-12-12T07:22:45+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -61028,7 +64005,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:45+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "UNH",
@@ -61929,7 +64907,6 @@
         "checkedAt": "2026-12-12T07:22:46+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -62028,7 +65005,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:46+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "VICI",
@@ -63215,7 +66193,6 @@
         "checkedAt": "2026-12-12T07:22:46+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -63314,7 +66291,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:46+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "VST",
@@ -64144,7 +67122,6 @@
         "checkedAt": "2026-12-12T07:22:47+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -64243,7 +67220,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:47+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "WDAY",
@@ -64258,7 +67236,6 @@
         "checkedAt": "2026-12-12T07:22:48+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -64357,7 +67334,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:48+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "WDC",
@@ -66717,10 +69695,9 @@
       "cik": "0001512673",
       "founded": "2009",
       "dividendCheck": {
-        "checkedAt": "2026-12-12T07:22:37+09:00",
+        "checkedAt": "2026-12-12T11:35:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -66818,8 +69795,9 @@
         "lastPrice": 74.63,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-12T07:22:37+09:00"
-      }
+        "checkedAt": "2026-12-12T11:35:32+09:00"
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "YUM",
@@ -67128,7 +70106,6 @@
         "checkedAt": "2026-12-12T07:22:49+09:00",
         "result": "noEventsInTwoYearWindow"
       },
-      "targetHistory": {},
       "marketDividend": {
         "events": [],
         "dailyCloses": {
@@ -67227,7 +70204,8 @@
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
         "checkedAt": "2026-12-12T07:22:49+09:00"
-      }
+      },
+      "targetHistory": {}
     },
     {
       "ticker": "ZTS",
