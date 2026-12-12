@@ -65,5 +65,53 @@
     "lastBuyDate": "2026-12-11",
     "exSource": "https://fisglobal.gcs-web.com/stock-information/dividend-history",
     "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"
+  },
+  {
+    "ticker": "CSCO",
+    "amount": 0.42,
+    "recordDate": "2027-01-04",
+    "paymentDate": "2027-01-20",
+    "publishedOn": "2026-11-12",
+    "source": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD",
+    "exDate": "2027-01-04",
+    "lastBuyDate": "2026-12-31",
+    "exSource": "https://stockanalysis.com/stocks/csco/dividend/",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+    "calendarSource": "https://www.nyse.com/trade/hours-calendars"
+  },
+  {
+    "ticker": "JPM",
+    "amount": 1.65,
+    "recordDate": "2027-01-06",
+    "paymentDate": "2027-01-31",
+    "publishedOn": "2026-12-08",
+    "source": "https://www.jpmorganchase.com/ir/news/2026/jpmc-declares-common-stock-dividend-12-08",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD",
+    "exDate": "2027-01-06",
+    "lastBuyDate": "2027-01-05",
+    "exSource": "https://stockanalysis.com/stocks/jpm/dividend/",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+    "calendarSource": "https://www.nyse.com/trade/hours-calendars"
+  },
+  {
+    "ticker": "MA",
+    "amount": 1,
+    "recordDate": "2027-01-08",
+    "paymentDate": "2027-02-09",
+    "publishedOn": "2026-12-01",
+    "source": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-Board-of-Directors-Announces-Quarterly-Dividend-and-16-Billion-Share-Repurchase-Program/default.aspx",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD",
+    "exDate": "2027-01-08",
+    "lastBuyDate": "2027-01-07",
+    "exSource": "https://stockanalysis.com/stocks/ma/dividend/",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+    "calendarSource": "https://www.nyse.com/trade/hours-calendars"
   }
 ]
