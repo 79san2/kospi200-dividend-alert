@@ -1,0 +1,69 @@
+[
+  {
+    "ticker": "DIS",
+    "amount": 1,
+    "recordDate": "2026-12-16",
+    "paymentDate": "2027-01-22",
+    "publishedOn": "2026-11-17",
+    "source": "https://investors.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-Declares-Cash-Dividend-of-2-00-Per-Share/default.aspx",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD",
+    "exDate": "2026-12-16",
+    "lastBuyDate": "2026-12-15",
+    "exSource": "https://stockanalysis.com/stocks/dis/dividend/",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"
+  },
+  {
+    "ticker": "O",
+    "amount": 0.2745,
+    "recordDate": "2026-12-31",
+    "paymentDate": "2027-01-15",
+    "publishedOn": "2026-12-08",
+    "source": "https://www.prnewswire.com/news-releases/138th-common-stock-monthly-dividend-increase-declared-by-realty-income-302961057.html",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD",
+    "exDate": "2026-12-31",
+    "lastBuyDate": "2026-12-30",
+    "exSource": "https://stockanalysis.com/stocks/o/dividend/",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"
+  },
+  {
+    "ticker": "PCG",
+    "amount": 0.075,
+    "recordDate": "2026-12-31",
+    "paymentDate": "2027-01-15",
+    "publishedOn": "2026-12-11",
+    "source": "https://investor.pgecorp.com/news-events/press-releases/press-release-details/2026/PGE-Sets-Dates-for-Quarterly-Stock-Dividends-08d124613/default.aspx",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD"
+  },
+  {
+    "ticker": "MDLZ",
+    "amount": 0.52,
+    "recordDate": "2026-12-31",
+    "paymentDate": "2027-01-14",
+    "publishedOn": "2026-12-11",
+    "source": "https://www.globenewswire.com/news-release/2026/12/11/3420195/35903/en/mondel%C4%93z-international-declares-regular-quarterly-dividend-of-0-52-per-share.html",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD"
+  },
+  {
+    "ticker": "FIS",
+    "amount": 0.44,
+    "recordDate": "2026-12-14",
+    "paymentDate": "2026-12-28",
+    "publishedOn": "2026-10-29",
+    "source": "https://fisglobal.gcs-web.com/stock-information/dividend-history",
+    "checkedOn": "2026-12-12",
+    "confirmed": true,
+    "currency": "USD",
+    "exDate": "2026-12-14",
+    "lastBuyDate": "2026-12-11",
+    "exSource": "https://fisglobal.gcs-web.com/stock-information/dividend-history",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"
+  }
+]
