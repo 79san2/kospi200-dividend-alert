@@ -160,6 +160,36 @@ def target_history(old, target):
     return dict(sorted(history.items())[-120:])
 
 
+def verified_dividend_registry():
+    """Curated issuer announcements; no inferred ex-date if not independently checked."""
+    path = OUTPUT.with_name("us-confirmed-dividends.json")
+    rows = json.loads(path.read_text(encoding="utf-8"))
+    result = {}
+    for item in rows:
+        if item.get("confirmed") is not True or item.get("currency") != "USD":
+            raise ValueError("Invalid curated dividend")
+        record = date.fromisoformat(item["recordDate"])
+        payment = date.fromisoformat(item["paymentDate"])
+        if payment < record or not item["source"].startswith("https://") or not math.isfinite(item["amount"]) or item["amount"] <= 0:
+            raise ValueError("Invalid curated dividend fields")
+        if item.get("exDate"):
+            ex = date.fromisoformat(item["exDate"])
+            if date.fromisoformat(item["lastBuyDate"]) >= ex or not item.get("exSource"):
+                raise ValueError("Unverified trading date")
+        result.setdefault(item["ticker"], []).append(item)
+    return result
+
+
+def merge_dividend_registry(old, entries, today):
+    """Keep other verified events, replace only matching record dates with curated evidence."""
+    merged = {e.get("recordDate") or e.get("exDate") or e.get("paymentDate"): e
+              for e in old if e.get("confirmed") is True}
+    for e in entries:
+        merged[e["recordDate"]] = {k: v for k, v in e.items() if k != "ticker"}
+    return sorted((e for e in merged.values() if max(e.get("paymentDate") or "", e.get("recordDate") or "", e.get("exDate") or "") >= today),
+                  key=lambda e: e.get("recordDate") or e.get("exDate") or e.get("paymentDate") or "")
+
+
 def main():
     request = Request(URL, headers={"User-Agent": "DividendAlert/1.0 (public constituent index; GitHub Pages)"})
     with urlopen(request, timeout=40) as response:
@@ -198,6 +228,8 @@ def main():
             pass
     evidence, fetched = dividend_evidence()
     operating = operating_income_frames()
+    registry = verified_dividend_registry()
+    ny_today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
 
     prior_by_ticker = {x.get("ticker"): x for x in prior.get("stocks", [])}
     # Prioritize never-checked constituents; avoid repeated retries for no-history stocks.
@@ -227,6 +259,7 @@ def main():
         for field in ("upcomingDividends", "annualOperatingProfit"):
             if old.get(field):
                 stock[field] = old[field]
+        stock["upcomingDividends"] = merge_dividend_registry(old.get("upcomingDividends", []), registry.get(ticker, []), ny_today)
         actuals = dict(old.get("operatingIncomeActuals") or {})
         actuals.update(operating.get(stock["cik"], {}))
         if actuals:
@@ -247,6 +280,7 @@ def main():
                     stock["consensus"] = target
                     stock["targetHistory"] = target_history(old, target)
                     target_count += 1
+    print(f"검증된 배당 일정 보존 {sum(len(x.get('upcomingDividends', [])) for x in rows)}건")
     print(f"미국 주가·과거 배당 이력 수집 성공 {verified_count}개 / 목표주가 수집 {target_count}개")
 
     if fetched == 0:
