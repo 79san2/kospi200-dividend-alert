@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/update_us.py'
+      - 'data/us-confirmed-dividends.json'
       - '.github/workflows/us-update.yml'
   schedule:
     - cron: "45 0 * * *"
