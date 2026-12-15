@@ -1,0 +1,25 @@
+name: KIS read-only probe offline test
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/kis_rights_probe.py'
+      - '.github/workflows/kis-probe-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Compile and run offline fixture checks only
+        run: |
+          python -m py_compile scripts/kis_rights_probe.py
+          python scripts/kis_rights_probe.py --self-test
