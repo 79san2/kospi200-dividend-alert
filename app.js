@@ -90,10 +90,12 @@ function quarterSection(q) {
 }
 
 function estimatedDividend(stock) {
-  if (stock.dividendPolicy?.verified !== true || !stock.dividendPolicy?.source || !stock.dividendPolicy?.checkedOn) return null;
+  if (stock.dividendPolicy?.verified !== true || !/^https:\/\//.test(stock.dividendPolicy?.source || "") || !stock.dividendPolicy?.checkedOn) return null;
   const today = koreaDate.format(new Date());
   const confirmed = visibleEvent(stock);
+  if (!recentDay(stock.dividendPolicy.checkedOn, today, 365)) return null;
   const records = Object.values(stock.recordHistory || {})
+    .filter(event => !event.unavailable && /^https:\/\//.test(event.source || "") && (event.recordOnly !== true || event.amount > 0))
     .map(event => event.recordDate)
     .filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day || "") && day < today);
   const byYear = new Map();
@@ -116,8 +118,9 @@ function estimatedDividend(stock) {
     for (const targetYear of [Number(today.slice(0,4)), Number(today.slice(0,4)) + 1]) {
       const target = targetYear + "-" + monthDay;
       const horizon = new Date(today + "T00:00:00Z").getTime() + 93 * dayMs;
-      if (target > today && Date.parse(target + "T00:00:00Z") <= horizon && !Number.isNaN(Date.parse(target))) {
-        candidates.push({target, evidence: [...new Set([year, ...matches])].sort()});
+      const evidence = [targetYear - 3, targetYear - 2, targetYear - 1];
+      if (target > today && Date.parse(target + "T00:00:00Z") <= horizon && !Number.isNaN(Date.parse(target)) && new Date(target + "T00:00:00Z").toISOString().slice(0,10) === target && evidence.every(y => [year, ...matches].includes(y))) {
+        candidates.push({target, evidence});
       }
     }
   }
@@ -131,11 +134,12 @@ function estimatedDividendSection(stock) {
   const confirmed = visibleEvent(stock);
   if (!estimate || (confirmed?.recordDate && confirmed.recordDate === estimate.target)) return "";
   return `<section><h3>예상 배당기준일 · 참고용</h3>
-    <p class="caption">서로 다른 2개 연도 이상의 비슷한 시기 공시를 근거로 계산한 참고일입니다.</p>
+    <p class="caption">직전 3개 연도의 실제 배당기준일과 최근 1년 이내 확인한 공식 배당정책을 근거로 계산한 참고일입니다.</p>
     <dl>${line("과거 날짜를 대입한 참고일", estimate.target)}
     ${line("근거 연도", estimate.evidence.join(", ") + "년")}
+    ${line("배당정책 확인일", stock.dividendPolicy.checkedOn)}
     ${line("매수 마감일", "확정 공시 전 계산하지 않음")}</dl>
-    <p class="caption">확정 일정이 아니며 실제 배당기준일과 달라질 수 있습니다.</p>
+    <p class="caption">확정 일정이 아니며 실제 배당기준일과 달라질 수 있습니다. ${sourceLink(stock.dividendPolicy.source, "공식 배당정책")}</p>
   </section>`;
 }
 
