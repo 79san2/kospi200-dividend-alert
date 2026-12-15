@@ -73,7 +73,7 @@ function quarterSection(q) {
   }
   return `<section><h3>${escapeHTML(q.period)}${q.period?.endsWith("배당") ? "" : " 배당"}</h3>
     <p class="amount">${q.amount == null ? "금액 확인 대기" : won.format(q.amount) + "원 <small>/ 1주</small>"}</p>
-    ${q.dividendType === "현물배당" ? `<p class="caption">현물 평가액 · 현금 지급액 아님. ${escapeHTML(q.inKindDetails || "")}</p>` : ""}
+    ${q.dividendType === "현물배당" ? `<p class="caption">현물 평가액 · 현금 지급액 아님. ${escapeHTML(q.inKindDetails || "")}</p>` : q.receipt && q.amount != null && q.dividendType !== "현금배당" ? `<p class="caption">배당 종류 확인 필요 · 현금배당 수익률 계산에서 제외</p>` : ""}
     ${status ? `<p class="status">${status}</p>` : ""}
     <dl>
       ${line("마지막 매수·보유일", q.lastBuyDate || "확인 대기")}
@@ -191,7 +191,7 @@ function recentDay(day, today, maxAge) {
 
 function dividendEvidence(stock, today) {
   const event = visibleEvent(stock);
-  if (!event?.unavailable && event?.dividendType !== "현물배당" && event?.amount > 0 && event.source &&
+  if (!event?.unavailable && (event?.dividendType === "현금배당" || (!event?.receipt && event === stock.quarter)) && event?.amount > 0 && event.source &&
       (recentDay(event.publishedOn, today, 365) || recentDay(event.recordDate, today, 365))) {
     return {label: event.period, amount: event.amount, source: event.source};
   }
