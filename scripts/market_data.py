@@ -181,6 +181,14 @@ def decision_data(row, today, calendar):
         label = re.sub(r"^(?:\d+\.|-)\s*", "", cells[0]).replace(" ", "")
         if label == "배당구분":
             event["period"] = cells[-1]
+        elif label == "배당종류":
+            kind = re.sub(r"\s+", "", cells[-1])
+            if kind in ("현금배당", "현물배당"):
+                event["dividendType"] = kind
+            elif kind:
+                event["dividendType"] = "배당종류 확인 필요"
+        elif label == "현물자산의상세내역" and cells[-1] not in ("", "-"):
+            event["inKindDetails"] = cells[-1]
         elif label == "1주당배당금(원)" and len(cells) >= 3 and "보통주" in cells[1]:
             event["amount"] = number(cells[2])
         elif label == "배당기준일" or (is_record_notice and label in ("기준일", "주주명부폐쇄기준일")):
@@ -189,6 +197,8 @@ def decision_data(row, today, calendar):
             event["paymentDate"] = iso_date(cells[-1])
         elif label == "차등배당여부" and cells[-1].replace(" ", "") == "해당":
             event["differential"] = True
+    if not is_record_notice and "dividendType" not in event:
+        event["dividendType"] = "배당종류 확인 필요"
     if not event.get("period") or "recordDate" not in event or (is_record_notice and not event.get("recordDate")):
         raise ValueError("배당결정 공시 양식 확인 필요")
     if event["recordDate"] and calendar is not None:
