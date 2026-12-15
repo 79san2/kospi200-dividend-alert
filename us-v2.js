@@ -109,6 +109,14 @@ function outlookUS(s,ny=today()){
  const dividend=events(s).some(e=>Number(e.amount)>0&&freshDate(e.date,ny,365));
  return {comparable,market,highlighted:Boolean(dividend&&comparable&&p.forecast>0&&p.forecast>p.actual&&market&&u>0)};
 }
+function secFactsSection(s){
+ const labels={operatingIncome:"영업이익",netIncome:"순이익",revenue:"고객계약 수익",buybacks:"보통주 매입 지급액",cashDividends:"보통주 현금배당 지급액"};
+ const rows=Object.entries(s.secAnnualFacts||{}).filter(([k])=>labels[k]).flatMap(([k,items])=>{
+  const values=Object.values(items||{}).filter(v=>v.currency==="USD"&&v.quarters===4&&Number.isFinite(v.amount)&&validDate(v.end)&&validDate(v.filed)&&/^https:\/\/www\.sec\.gov\/files\/dera\/data\/financial-statement-data-sets\//.test(v.source||"")).sort((a,b)=>b.end.localeCompare(a.end)).slice(0,3);
+  return values.length?['<h4>'+labels[k]+'</h4><dl class="uc-kv">'+values.map(v=>'<div><dt>'+esc(v.end)+' (공시 '+esc(v.filed)+')</dt><dd>'+fmt(v.amount)+'</dd></div>').join("")+'</dl><p class="uc-sources">'+values.map(v=>link(v.source,v.end+" SEC 자료")).join(" · ")+'</p>']:[];
+ });
+ return '<section class="uc-detail-section"><h3>SEC 공식 연간 재무자료</h3>'+(rows.length?rows.join(""):'<p class="uc-muted">공식 일괄 재무자료 수집 대기</p>')+'<p class="uc-muted">4개 분기 합계 · USD · 공시 실적이며 전망이 아닙니다. 고객계약 수익은 총매출과 다를 수 있으며, 자사주 매입 지급액은 소각 완료를 뜻하지 않습니다.</p></section>';
+}
 function earningsSection(s){
  const comp=actualComparison(s),o=outlookUS(s),p=s.annualOperatingProfit;
  const actual=comp?'<dl class="uc-kv"><div><dt>'+esc(comp.a.end)+' 결산 실적</dt><dd>'+fmt(comp.a.amount)+'</dd></div><div><dt>'+esc(comp.b.end)+' 결산 실적</dt><dd>'+fmt(comp.b.amount)+'</dd></div><div><dt>과거 영업이익 증감액</dt><dd>'+fmt(comp.b.amount-comp.a.amount)+'</dd></div></dl><p class="uc-muted">SEC XBRL · 연간 실제 영업이익(USD), 미래 전망 아님 · '+link(comp.a.source,"이전 자료")+' · '+link(comp.b.source,"최근 자료")+'</p>':'<p class="uc-muted">비교 가능한 SEC 연간 영업이익 자료 수집 대기</p>';
@@ -123,7 +131,7 @@ function detail(s){
  '<dl class="price-pair"><div><dt>최근 확인 시세</dt><dd>'+fmt(price(s))+'</dd></div><div><dt>평균 목표주가</dt><dd>'+fmt(s.consensus?.targetPrice)+'</dd></div></dl><p class="uc-muted">시세 수집일: '+(quoteStamp(s)||"미확보")+' · 실시간 체결가가 아닐 수 있습니다.</p>'+
  '<div class="uc-detail-badges"><span>상승여력 <b class="'+(u>0?"uc-red":"")+'">'+(u==null?"자료 미확보":(u>0?"+":"")+u.toFixed(1)+"%")+'</b></span><span>과거 12개월 배당수익률 <b>'+(y==null?"자료 미확보":y.toFixed(2)+"%")+'</b></span></div>'+
  '<section class="uc-detail-section"><h3>배당 일정</h3><dl class="uc-kv"><div><dt>향후 확정 배당락일</dt><dd>'+(f?.exDate||"공시 확인 대기")+'</dd></div><div><dt>마지막 매수일</dt><dd>'+(f&&deadline(f)?esc(deadline(f))+(deadline(f)<today()?" (지남)":""):"공시 확인 대기")+'</dd></div><div><dt>배당기준일</dt><dd>'+esc(f?.recordDate||"공시 확인 대기")+'</dd></div><div><dt>향후 지급일</dt><dd>'+(f?.paymentDate||"공시 확인 대기")+'</dd></div><div><dt>확정 주당 배당금</dt><dd>'+fmt(f?.amount)+'</dd></div><div><dt>최근 과거 배당락일</dt><dd>'+(lastDividend?.date||"기록 없음")+'</dd></div></dl><p class="uc-muted">향후 일정은 공식 확인된 날짜만 표시합니다. 과거 배당락일은 매수 기한이 아닙니다. 기준일만 발표된 경우 매수일은 표시하지 않습니다.</p><p class="uc-sources">'+link(f?.source,"배당 발표 원문")+ (f?.exSource?" · "+link(f.exSource,"배당락일 확인"):"")+(f?.tradingSource?" · "+link(f.tradingSource,"매수일 계산 기준"):"")+ (f?.checkedOn?" · 확인 "+esc(f.checkedOn):"")+'</p></section>'+
- '<section class="uc-detail-section"><h3>주가 추이 (최근 최대 90거래일)</h3>'+priceChart(s)+'</section>'+ '<section class="uc-detail-section"><h3>평균 목표주가 변화</h3>'+targetChart(s)+'</section>'+earningsSection(s)+
+ '<section class="uc-detail-section"><h3>주가 추이 (최근 최대 90거래일)</h3>'+priceChart(s)+'</section>'+ '<section class="uc-detail-section"><h3>평균 목표주가 변화</h3>'+targetChart(s)+'</section>'+earningsSection(s)+secFactsSection(s)+
  '<section class="uc-detail-section"><h3>과거 주당 배당금</h3>'+(history.length?'<div class="uc-history">'+history.map(e=>'<div><span>'+esc(e.date)+'</span><strong>'+fmt(e.amount)+'</strong></div>').join("")+'</div>'+bars:'<p class="uc-muted">과거 배당 이력 확인 대기</p>')+'</section>'+
  '<section class="uc-detail-section"><h3>증권사·공시 자료</h3><dl class="uc-kv"><div><dt>목표주가 확인일</dt><dd>'+esc(s.consensus?.asOf||s.consensus?.checkedAt||"확인 대기")+'</dd></div><div><dt>실적 개선·자사주 매입·소각</dt><dd>공식 자료 검증 대기</dd></div><div><dt>예상 배당수익률</dt><dd>근거 검증 대기</dd></div></dl><p class="uc-muted">목표주가 평균 및 상승여력은 검증된 자료가 있을 때만 계산합니다.</p><p><a class="toss-link" href="https://www.tossinvest.com/" target="_blank" rel="noopener noreferrer">토스증권 종목 검색 ↗</a> <button type="button" class="uc-copy-ticker" data-copy-ticker="'+esc(s.ticker)+'">티커 복사: '+esc(s.ticker)+'</button></p><p class="uc-sources">'+link(quoteLink(s),"나스닥 주가·차트")+' · '+link(quoteLink(s)+"/dividend-history","배당 이력")+' · '+link("https://www.sec.gov/edgar/browse/?CIK="+encodeURIComponent(s.cik),"SEC 기업 공시")+'</p></section>';
  $("uc-detail").hidden=false;$("uc-main").hidden=true;$("uc-back").onclick=()=>{selected="";render()};
@@ -201,7 +209,7 @@ async function loadUS(){
   const days=Number.isFinite(checkedAt)?Math.max(0,Math.floor((Date.now()-checkedAt)/86400000)):null;
   const stale=days===null?" · 갱신일 미확인":days>3?" · ⚠ "+days+"일 전 자료 · 자동수집 확인 필요":"";
   const evidenceNote=d.dividendDataStatus==="sourceUnavailable"?" · SEC 공시 직접 확인 제한, 과거 배당 이력은 Yahoo 공개 시세 참고":"";
-  $("uc-health").textContent="수록 "+stocks.length+"개 · 배당 이력 "+confirmed+"개 · 주가 "+withPrices+"개 · 목표주가 "+withTargets+"개 · 갱신 "+(d.updated||"확인 대기")+stale+evidenceNote+" · 향후 배당일은 공식 확정 시에만 표시";
+  $("uc-health").textContent="수록 "+stocks.length+"개 · 배당 이력 "+confirmed+"개 · 주가 "+withPrices+"개 · 목표주가 "+withTargets+"개 · SEC 연간 자료 "+stocks.filter(s=>Object.values(s.secAnnualFacts||{}).some(v=>Object.keys(v).length)).length+"개 · 갱신 "+(d.updated||"확인 대기")+stale+evidenceNote+" · 향후 배당일은 공식 확정 시에만 표시";
   render();
  }));
  if(!successful)$("uc-health").textContent="미국 종목 자료를 불러오지 못했습니다. 연결을 확인한 뒤 새로고침해 주세요.";
