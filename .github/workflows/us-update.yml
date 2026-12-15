@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/update_us.py'
+      - 'scripts/sec_bulk.py'
       - 'data/us-confirmed-dividends.json'
       - '.github/workflows/us-update.yml'
   schedule:
@@ -31,6 +32,10 @@ jobs:
           python-version: "3.12"
       - name: Install parser
         run: python -m pip install "lxml>=5,<7"
+      - name: Test SEC archive parser
+        run: |
+          python -m py_compile scripts/sec_bulk.py scripts/update_us.py
+          python scripts/sec_bulk.py
       - name: Refresh S&P 500 dividend data
         run: python scripts/update_us.py
       - name: Save verified dividend data
