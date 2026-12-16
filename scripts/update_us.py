@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from lxml import html
-from sec_bulk import collect as collect_sec_bulk, merge_facts
+from sec_bulk import collect as collect_sec_bulk, collect_companyfacts, merge_facts
 
 URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 SEC_FRAMES = "https://data.sec.gov/api/xbrl/frames/us-gaap/{tag}/USD-per-shares/{period}.json"
@@ -229,7 +229,9 @@ def main():
             pass
     evidence, fetched = dividend_evidence()
     operating = operating_income_frames()
-    bulk, bulk_status = collect_sec_bulk({x['cik'] for x in rows}, prior.get('secBulkStatus'))
+    ciks = {x['cik'] for x in rows}
+    bulk, bulk_status = collect_sec_bulk(ciks, prior.get('secBulkStatus'))
+    company_facts, company_status = collect_companyfacts(ciks, prior.get('secCompanyFactsStatus'))
     registry = verified_dividend_registry()
     ny_today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
 
@@ -267,6 +269,7 @@ def main():
         if actuals:
             stock["operatingIncomeActuals"] = dict(sorted(actuals.items())[-3:])
         facts = merge_facts(old.get("secAnnualFacts"), bulk.get(stock["cik"], {}))
+        facts = merge_facts(facts, company_facts.get(stock["cik"], {}))
         if facts:
             stock["secAnnualFacts"] = facts
         stock["targetHistory"] = target_history(old, None)
@@ -307,6 +310,7 @@ def main():
         "sourceType": "public reference; not official S&P index license",
         "count": len(rows),
         "secBulkStatus": bulk_status,
+        "secCompanyFactsStatus": company_status,
         "secAnnualFactsCount": sum(bool(x.get("secAnnualFacts")) for x in rows),
         "stocks": sorted(rows, key=lambda x: x["ticker"]),
         "marketDataStatus": "historicalPartial" if any(x.get("marketDividend", {}).get("events") for x in rows) else "notConnected",
