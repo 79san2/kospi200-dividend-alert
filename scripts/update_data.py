@@ -98,6 +98,11 @@ def safe_error(err):
     return f"OpenDART 상태 {match.group(1)}" if match else type(err).__name__
 
 
+def dart_requests_blocked(err):
+    """Do not retry a request batch when DART rejects credentials or quota."""
+    return safe_error(err) in {f"OpenDART 상태 {code}" for code in ("010", "011", "012", "020", "100", "901")}
+
+
 def refresh_dividends(key, today, stocks, data):
     try:
         mapping = corp_codes(key)
@@ -117,8 +122,8 @@ def refresh_dividends(key, today, stocks, data):
         notices_ok = True
     except Exception as err:
         print(f"::warning::배당결정 목록 수집 지연 ({safe_error(err)})")
-        if safe_error(err) == "OpenDART 상태 901":
-            print("::warning::OpenDART 인증 상태 확인 필요 · 반복 API 요청 중단 · 기존 배당자료 유지")
+        if dart_requests_blocked(err):
+            print("::warning::OpenDART 인증·요청·한도 상태 확인 필요 · 반복 API 요청 중단 · 기존 배당자료 유지")
             return False
         notices = {}
     calendar = exchange_calendars.get_calendar("XKRX")
@@ -173,12 +178,14 @@ def refresh_dividends(key, today, stocks, data):
         data["noticesThrough"] = today.isoformat()
         data["expandedNoticesThrough"] = today.isoformat()
         data["historyNoticesThrough"] = today.isoformat()
-    data["updated"] = today.isoformat()
+    if notices_ok:
+        data["updated"] = today.isoformat()
     annual_count = sum(bool(s.get("annual", {}).get("history")) for s in stocks.values())
     dates = sum(bool(s.get("decision", {}).get("recordDate") or s.get("quarter")) for s in stocks.values())
     print(f"구성종목 {len(stocks)}개 · 연간 자료 조회 {checked_count}개 · 연간 금액 {annual_count}개 · 배당 일정 {dates}개")
 
-    return True
+    # Annual report success alone must not imply that new dividend notices were checked.
+    return notices_ok
 
 
 def backfill_dividend_history(key, today, stocks, data):
@@ -271,16 +278,18 @@ def main():
     ir_ok = refresh_public_ir(today, stocks)
     # Reserve a small, bounded DART query for shareholder filings before
     # the much larger annual dividend report refresh.
+    dart_blocked = False
     if key:
         try:
             refresh_shareholder_notices(key, today, stocks, data)
             data["shareholderNoticesStatus"] = "updated"
         except Exception as err:
+            dart_blocked = dart_requests_blocked(err)
             data["shareholderNoticesStatus"] = ("quotaExceeded" if safe_error(err) == "OpenDART 상태 020" else
                                                    "invalidRequest" if safe_error(err) == "OpenDART 상태 100" else "failed")
             print(f"::warning::주주환원 공시 목록 수집 지연 · 기존 자료 유지 ({safe_error(err)})")
     dividends_ok = False
-    if key and data.get("shareholderNoticesStatus") != "quotaExceeded":
+    if key and not dart_blocked:
         try:
             dividends_ok = refresh_dividends(key, today, stocks, data)
         except Exception as err:
@@ -288,7 +297,7 @@ def main():
     elif not key:
         print("::warning::OpenDART 인증키 미설정 · 배당자료 이전 확인일 유지")
     else:
-        print("::warning::OpenDART 요청 한도 초과 · 추가 배당 API 요청 생략")
+        print("::warning::OpenDART 인증·요청·한도 오류 · 추가 배당 API 요청 생략")
     if not key:
         data["shareholderNoticesStatus"] = "notConfigured"
     if key and data.get("shareholderNoticesStatus") == "updated" and not data.get("shareholderBackfillComplete"):
