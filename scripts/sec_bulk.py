@@ -6,10 +6,12 @@ import csv
 import io
 import json
 import math
+import re
+import time
 import os
 import tempfile
 import zipfile
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -161,5 +163,121 @@ def self_test():
     assert quarter_candidates(date(2026,12,16)) == ["2026q3","2026q2","2026q1","2025q4"]
     print("SEC bulk offline self-test passed")
 
+
+COMPANYFACTS = "https://data.sec.gov/api/xbrl/companyfacts/CIK"
+COMPANYFACTS_LIMIT = 5
+COMPANYFACTS_MAX_BYTES = 32 * 1024 * 1024
+
+
+def parse_companyfacts(payload, cik, today):
+    """Only annual, entity-wide, USD facts from filed annual reports."""
+    if str(int(payload["cik"])).zfill(10) != cik:
+        raise ValueError("CIK mismatch")
+    source = COMPANYFACTS + cik + ".json"
+    output = {}
+    for tag, metric in TAGS.items():
+        candidates = {}
+        rows = payload.get("facts", {}).get("us-gaap", {}).get(tag, {}).get("units", {}).get("USD", [])
+        for row in rows:
+            try:
+                if row["form"] not in ("10-K", "10-K/A", "20-F", "20-F/A") or row.get("segment"):
+                    continue
+                start, end, filed = (date.fromisoformat(row[k]) for k in ("start", "end", "filed"))
+                if not 350 <= (end-start).days <= 380 or not end <= filed <= today:
+                    continue
+                if (today-end).days > 2200:
+                    continue
+                accession = row["accn"]
+                if not isinstance(accession, str) or not re.fullmatch(r"\d{10}-\d{2}-\d{6}", accession):
+                    continue
+                amount = row["val"]
+                if isinstance(amount, bool) or not isinstance(amount, (int, float)) or not math.isfinite(amount):
+                    continue
+                key = end.isoformat()
+                rank = (filed.isoformat(), accession)
+                candidates.setdefault(key, {}).setdefault(rank, set()).add(amount)
+            except (KeyError, ValueError, TypeError, OverflowError):
+                continue
+        for key, versions in candidates.items():
+            rank = max(versions)
+            values = versions[rank]
+            # Conflicting values in the most recent filing are not a verified fact.
+            if len(values) != 1:
+                continue
+            output.setdefault(metric, {})[key] = {
+                "amount": next(iter(values)), "end": key, "filed": rank[0],
+                "accession": rank[1], "source": source, "currency": "USD",
+                "tag": tag, "quarters": 4}
+    return {metric: dict(sorted(values.items())[-5:]) for metric, values in output.items()}
+
+
+def collect_companyfacts(ciks, previous_status, today=None):
+    today = today or datetime.now(ZoneInfo("America/New_York")).date()
+    status = dict(previous_status or {})
+    attempts = {k:v for k,v in (status.get("attempts") or {}).items() if k in ciks}
+    if status.get("blockedUntil", "") > today.isoformat():
+        return {}, status
+    def age(cik):
+        try:
+            return (today - date.fromisoformat(attempts[cik]["date"])).days
+        except (KeyError, ValueError, TypeError):
+            return 9999
+    eligible = sorted((c for c in ciks if re.fullmatch(r"\d{10}", c)
+                       and age(c) >= (30 if attempts.get(c, {}).get("ok") else 7)),
+                      key=lambda c: (-age(c), c))
+    facts = {}
+    for cik in eligible[:COMPANYFACTS_LIMIT]:
+        url = COMPANYFACTS + cik + ".json"
+        try:
+            req = Request(url, headers={"User-Agent": os.environ.get("SEC_USER_AGENT") or
+                          "DividendAlert (https://github.com/79san2/kospi200-dividend-alert)",
+                          "Accept": "application/json"})
+            with urlopen(req, timeout=25) as response:
+                raw = response.read(COMPANYFACTS_MAX_BYTES + 1)
+            if len(raw) > COMPANYFACTS_MAX_BYTES:
+                raise ValueError("companyfacts exceeds size limit")
+            result = parse_companyfacts(json.loads(raw), cik, today)
+            if result:
+                facts[cik] = result
+                status["lastSuccess"] = today.isoformat()
+            attempts[cik] = {"date": today.isoformat(), "ok": bool(result), "source": url}
+        except (OSError, ValueError, KeyError, TypeError, OverflowError) as exc:
+            http = getattr(exc, "code", None)
+            attempts[cik] = {"date": today.isoformat(), "ok": False,
+                             "error": type(exc).__name__, "source": url}
+            if isinstance(http, int):
+                attempts[cik]["httpStatus"] = http
+            if http in (403, 429):
+                status["blockedUntil"] = (today + timedelta(days=7)).isoformat()
+                print(f"::warning::SEC companyfacts HTTP {http}; stop requests for seven days")
+                break
+        time.sleep(1)
+    status["attempts"] = attempts
+    print(f"SEC companyfacts: {len(facts)} companies with annual facts")
+    return facts, status
+
+
+def companyfacts_self_test():
+    row = {"form":"10-K", "start":"2025-01-01", "end":"2025-12-31",
+           "filed":"2026-02-01", "accn":"0000000001-26-000001", "val":100}
+    payload = {"cik":1, "facts":{"us-gaap":{"OperatingIncomeLoss":{"units":{"USD":[
+        row, dict(row, start="2025-10-01", val=900),
+        dict(row, form="10-Q", val=800), dict(row, filed="2027-02-01", val=700),
+        dict(row, segment={"a":"b"}, val=600)]}}}}}
+    today = date(2026,12,16)
+    facts = parse_companyfacts(payload, "0000000001", today)
+    assert facts["operatingIncome"]["2025-12-31"]["amount"] == 100
+    assert facts["operatingIncome"]["2025-12-31"]["source"].endswith("CIK0000000001.json")
+    payload["facts"]["us-gaap"]["OperatingIncomeLoss"]["units"]["USD"].append(dict(row, val=200))
+    assert not parse_companyfacts(payload, "0000000001", today)
+    try:
+        parse_companyfacts(payload, "0000000002", today)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("CIK mismatch accepted")
+    print("SEC companyfacts offline self-test passed")
+
 if __name__ == "__main__":
     self_test()
+    companyfacts_self_test()
