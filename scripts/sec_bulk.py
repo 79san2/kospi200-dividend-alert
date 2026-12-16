@@ -129,6 +129,11 @@ def collect(ciks, previous_status, today=None):
         print(f"SEC bulk {q}: {count} companies with annual facts")
     except (OSError, ValueError, KeyError, zipfile.BadZipFile, csv.Error) as exc:
         attempts[q] = {"date": today.isoformat(), "ok": False, "error": type(exc).__name__}
+        http_status = getattr(exc, "code", None)
+        if isinstance(http_status, int):
+            attempts[q]["httpStatus"] = http_status
+        # Report the actual failed official endpoint without exposing request headers.
+        attempts[q]["source"] = url
         print(f"::warning::SEC bulk {q}: {type(exc).__name__} HTTP {getattr(exc, 'code', '-')}; preserve previous facts")
         facts = {}
     status["attempts"] = {k:v for k,v in attempts.items() if k in candidates}
