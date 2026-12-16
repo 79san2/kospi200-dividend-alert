@@ -686,6 +686,27 @@ async function loadStocks() {
       const elapsedDays = /^\d{4}-\d{2}-\d{2}$/.test(checkedDay) ? Math.floor((Date.parse(todayKst + "T00:00:00Z") - Date.parse(checkedDay + "T00:00:00Z")) / dayMs) : null;
       const freshness = elapsedDays === null ? " · 수집 시점 미확인" : elapsedDays > 2 ? " · ⚠ " + elapsedDays + "일 전 자료 (최신 갱신 확인 필요)" : "";
       health.textContent = "수집 점검 " + (status.checkedAt || "").slice(0,16).replace("T"," ") + " · 시세 " + status.quotes + "/" + stocks.length + " · 목표주가 " + status.targets + "/" + stocks.length + " · 배당 공시 " + (status.dart === "updated" ? "조회 성공" : status.dart === "notConfigured" ? "인증키 미등록" : "갱신 실패") + " · 공시 확인 범위 " + (status.noticesThrough || "미확인") + " · 주주환원 " + (data.shareholderNoticesStatus === "updated" ? "조회 성공" : data.shareholderNoticesStatus === "invalidRequest" ? "요청값 오류" : data.shareholderNoticesStatus === "quotaExceeded" ? "요청 한도 초과" : data.shareholderNoticesStatus === "failed" ? "조회 실패" : "확인 대기") + " (" + stocks.reduce((count, stock) => count + (stock.shareholderNotices || []).length, 0) + "건)" + (data.shareholderBackfillComplete ? " · 과거 공시 수집 완료" : data.shareholderBackfillCursor ? " · 과거 공시 수집 중" : "") + freshness + " · 구성종목 " + (status.membershipSourceDate || data.membershipDate || "기준일 미확인") + (status.membershipVerifiedByKRX === true ? " (KRX 대조 완료)" : " (증권사 종목마스터 기준 · KRX 공식 명단 대조 대기)");
+      if (Number.isInteger(status.pendingDividendReceipts)) {
+        health.textContent += " · 본문 확인 대기 " + status.pendingDividendReceipts + "건";
+      }
+      if (data.historyBackfillCursor && !data.historyBackfillComplete) {
+        health.textContent += " · 배당기준일 과거 공시 수집 중";
+      }
+      if (data.membershipDate >= "2026-12-11" && data.membershipDate < "2027-01-01") {
+        // Historical December 2026 rebalance check only; not the full official constituent list.
+        const addedNames = ["두산퓨얼셀","삼아알미늄","한국쉘석유","PI첨단소재","가온전선","일진전기","대덕전자","효성","서울보증보험","현대지에프홀딩스","SK네트웍스"];
+        const removedNames = ["지역난방공사","OCI","대한유화","TKG휴켐스","코스모화학","아세아","율촌화학","SK아이이테크놀로지","한화머시너리앤서비스홀딩스","영풍","한샘","대상"];
+        const names = new Set(stocks.map(stock => stock.name));
+        const addedMatch = addedNames.filter(name => names.has(name)).length;
+        const removedMatch = removedNames.filter(name => !names.has(name)).length;
+        health.append(" · 12월 정기변경 편입 " + addedMatch + "/11 · 편출 " + removedMatch + "/12 (전체 공식 명단 검증 아님) ");
+        const source = document.createElement("a");
+        source.href = "https://m.etnews.com/20261118000445";
+        source.textContent = "정기변경 발표 보도";
+        source.target = "_blank";
+        source.rel = "noopener noreferrer";
+        health.append(source);
+      }
     }
     render();
   }));
