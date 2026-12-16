@@ -146,10 +146,14 @@ def refresh_dividends(key, today, stocks, data):
         if prior.get("receipt") and prior.get("recordDate"):
             history[prior["receipt"]] = prior
         candidates = {row["rcept_no"]: row for row in notices.get(code, [])}
-        # Keep pending notices until the source document is parsed successfully.
+        # Retain every unresolved receipt, even after the rolling search window expires.
         pending = stock.get("pendingNotice")
-        if pending:
+        for row in stock.get("pendingNotices", []):
+            if row.get("rcept_no"):
+                candidates.setdefault(row["rcept_no"], row)
+        if pending and pending.get("rcept_no"):
             candidates.setdefault(pending["rcept_no"], pending)
+        unresolved = []
         for receipt in sorted(candidates, reverse=True):
             if receipt in history:
                 continue
@@ -158,15 +162,20 @@ def refresh_dividends(key, today, stocks, data):
                 event = decision_data(row, today, calendar)
             except Exception as err:
                 print(f"::warning::{code} 결정 공시 본문 확인 대기 ({safe_error(err)})")
-                stock["pendingNotice"] = {k: row.get(k, "") for k in ("rcept_no", "rcept_dt", "report_nm", "rm")}
-                break
+                unresolved.append({k: row.get(k, "") for k in ("rcept_no", "rcept_dt", "report_nm", "rm")})
+                continue
             if event is not None:
                 if event.get("recordDate"):
                     history[receipt] = event
                 if receipt > stock.get("decision", {}).get("receipt", ""):
                     stock["decision"] = event
-                if pending and receipt == pending["rcept_no"]:
-                    stock.pop("pendingNotice", None)
+        if unresolved:
+            stock["pendingNotices"] = unresolved
+            # Preserve the previous public field for existing application consumers.
+            stock["pendingNotice"] = unresolved[0]
+        else:
+            stock.pop("pendingNotices", None)
+            stock.pop("pendingNotice", None)
         return checked
 
     with ThreadPoolExecutor(max_workers=4) as executor:
@@ -319,6 +328,8 @@ def main():
         "quotes": sum(bool(s.get("quote", {}).get("amount")) and not s.get("quoteDelayed") for s in stocks.values()),
         "targets": sum(bool(s.get("consensus", {}).get("amount")) and not s.get("consensusDelayed") for s in stocks.values()),
         "noticesThrough": data.get("noticesThrough"),
+        "pendingDividendCompanies": sum(bool(s.get("pendingNotice")) for s in stocks.values()),
+        "pendingDividendReceipts": sum(len(s.get("pendingNotices") or ([s["pendingNotice"]] if s.get("pendingNotice") else [])) for s in stocks.values()),
         "membershipSource": roster.get("source"),
         "membershipSourceDate": roster.get("updated"),
         "membershipVerifiedByKRX": False,
