@@ -113,5 +113,59 @@
     "exSource": "https://stockanalysis.com/stocks/ma/dividend/",
     "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
     "calendarSource": "https://www.nyse.com/trade/hours-calendars"
+  },
+  {
+    "ticker": "MSFT",
+    "amount": 0.98,
+    "recordDate": "2027-02-18",
+    "paymentDate": "2027-03-11",
+    "publishedOn": "2026-12-02",
+    "source": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30",
+    "exDate": "2027-02-18",
+    "lastBuyDate": "2027-02-17",
+    "exSource": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+    "calendarSource": "https://www.nyse.com/trade/hours-calendars",
+    "checkedOn": "2026-12-17",
+    "confirmed": true,
+    "currency": "USD"
+  },
+  {
+    "ticker": "PM",
+    "amount": 1.6,
+    "recordDate": "2026-12-24",
+    "paymentDate": "2027-01-20",
+    "publishedOn": "2026-12-10",
+    "source": "https://www.pmi.com/investor-relations/press-releases-and-events/press-releases-overview/press-release-details?newsId=30541",
+    "exDate": "2026-12-24",
+    "lastBuyDate": "2026-12-23",
+    "exSource": "https://www.pmi.com/investor-relations/press-releases-and-events/press-releases-overview/press-release-details?newsId=30541",
+    "tradingSource": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+    "calendarSource": "https://www.nyse.com/trade/hours-calendars",
+    "checkedOn": "2026-12-17",
+    "confirmed": true,
+    "currency": "USD"
+  },
+  {
+    "ticker": "DHR",
+    "amount": 0.4,
+    "recordDate": "2026-12-23",
+    "paymentDate": "2027-01-29",
+    "publishedOn": "2026-12-08",
+    "source": "https://investors.danaher.com/2026-12-08-Danaher-Announces-Quarterly-Dividend",
+    "checkedOn": "2026-12-17",
+    "confirmed": true,
+    "currency": "USD"
+  },
+  {
+    "ticker": "NVDA",
+    "amount": 0.25,
+    "recordDate": "2026-12-02",
+    "paymentDate": "2026-12-23",
+    "publishedOn": "2026-11-17",
+    "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+    "checkedOn": "2026-12-17",
+    "confirmed": true,
+    "currency": "USD"
   }
 ]
