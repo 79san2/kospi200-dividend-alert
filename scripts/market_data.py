@@ -109,7 +109,7 @@ def shareholder_return_notices(key, tickers, start, end):
                 continue
             kind = ("자사주 취득 관련 공시" if ("자기주식" in title and any(x in title for x in ("취득", "매입"))) else
                     "자사주 소각 관련 공시" if ("주식소각" in title or ("자기주식" in title and "소각" in title)) else
-                    "배당정책 관련 공시" if ("배당" in title and any(x in title for x in ("정책", "계획", "확대"))) else None)
+                    "배당정책 관련 공시" if ("배당" in title and any(x in title for x in ("정책", "계획", "확대", "기준일안내", "기준일변경안내", "기준일변경재안내"))) else None)
             if kind:
                 results.setdefault(code, []).append({
                     "receipt": row["rcept_no"], "date": row["rcept_dt"],
@@ -131,7 +131,7 @@ def cash_notices(key, tickers, start, end):
         for row in res.get("list", []):
             title = re.sub(r"[\s·ㆍ・]", "", row["report_nm"])
             code = row.get("stock_code")
-            if (code in tickers and ("현금현물배당결정" in title or ("배당" in title and "기준일" in title and "설정" in title))
+            if (code in tickers and ("현금현물배당결정" in title or ("배당" in title and "기준일" in title and ("설정" in title or ("주주명부폐쇄" in title and "결정" in title))))
                     and not any(term in title for term in ("자회사", "종속회사", "주요경영사항", "타법인"))):
                 results.setdefault(code, []).append(row)
         if page >= int(res.get("total_page", 0)):
