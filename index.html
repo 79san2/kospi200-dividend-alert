@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#173b32">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" href="icons/dividend-192.png">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -25,7 +25,7 @@
         <button type="button" data-view="all"><svg class="icon"><use href="#i-grid"/></svg>전체 종목</button>
         <button type="button" data-view="saved"><svg class="icon"><use href="#i-bookmark"/></svg>관심 종목</button>
       </nav>
-      <a href="./us.html" style="display:inline-flex;align-items:center;padding:8px 12px;border:1px solid #a7c8b7;border-radius:12px;color:inherit;text-decoration:none;font-weight:700">🇺🇸 미국 S&amp;P 500</a>
+      <a href="./us.html" class="us-switch" aria-label="미국 S&amp;P 500" style="display:inline-flex;align-items:center;padding:8px 12px;border:1px solid #a7c8b7;border-radius:12px;color:inherit;text-decoration:none;font-weight:700">🇺🇸<span>미국 S&amp;P 500</span><span>미국</span></a>
       <div class="mast-actions">
         <button type="button" id="refresh-data" class="icon-button" aria-label="배당·주가 최신 자료 다시 확인" title="자료 새로고침">↻</button>
         <button type="button" id="install-app" aria-expanded="false" aria-controls="install-help" hidden>앱 설치</button>
@@ -35,7 +35,7 @@
     <p id="install-help" hidden>갤럭시에서는 Chrome 오른쪽 위 ⋮ 메뉴에서 ‘설치 및 바로가기 만들기’ 또는 ‘홈 화면에 추가’를 누른 뒤 ‘설치’를 선택하세요. 채팅 안에서 열렸다면 메뉴에서 ‘Chrome으로 열기’ 또는 ‘브라우저로 열기’를 먼저 선택하세요.</p>
   </header>
   <main id="main" class="layout">
-    <aside id="overview" aria-label="가장 가까운 매수 마감" hidden></aside>
+    <aside id="overview" aria-label="주요 배당 일정" hidden></aside>
     <section class="panel" aria-labelledby="view-title">
       <button id="back-to-list" type="button" hidden>‹ 목록으로</button>
       <div class="panel-heading"><h2 id="view-title" tabindex="-1">배당 일정</h2><span class="count" id="count"></span></div>
@@ -61,7 +61,7 @@
     </section>
     <p id="feedback" role="status" class="sr-only"></p>
   </main>
-  <script src="app.js?v=15"></script>
+  <script src="app.js?v=16"></script>
   <script src="install.js"></script>
 </body>
 </html>

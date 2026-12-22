@@ -13,12 +13,15 @@ import exchange_calendars
 
 from stock_prices import refresh_prices
 
-from market_data import (MASTER, RECEIPT, annual_data, cash_notices, corp_codes, decision_data,
+from market_data import (MASTER, RECEIPT, add_trading_dates, annual_data, cash_notices, corp_codes, decision_data,
                          read_members, read_url, shareholder_return_notices)
 
 DATA = Path(__file__).resolve().parents[1] / "data/stocks.json"
 ROSTER = DATA.with_name("kospi200.json")
 IR_URL = "https://www.samsung.com/sec/ir/stock-information/shareholder-return/"
+IR_NOTICES = "https://www.samsung.com/sec/ir/reports-disclosures/notices/"
+# The prior search cursor predates support for record-date decisions and guidance.
+NOTICE_VERSION = 2
 
 class VisibleText(HTMLParser):
     def __init__(self):
@@ -78,19 +81,55 @@ def refresh_members():
         return saved
 
 
+def year_end_notice(raw, today):
+    parser = VisibleText()
+    parser.feed(raw.decode("utf-8"))
+    body = re.sub(r"\s+", "", "".join(parser.parts))
+    # Require the dated notice AND an explicit dividend entitlement statement.
+    # A meeting date, last year's notice, or a generic IR footer is insufficient.
+    year = today.year
+    match = re.search(
+        rf"{year}년기말배당대상권리주주확정기준일안내{year}년(\d{{1,2}})월(\d{{1,2}})일"
+        rf".{{0,300}}?{year}년(\d{{1,2}})월(\d{{1,2}})일을기준으로"
+        rf"(?:제\d+기정기주주총회참석및)?{year}년기말배당대상권리주주가확정됨", body)
+    if not match:
+        return None
+    month, day, rm, rd = map(int, match.groups())
+    published = date(year, month, day)
+    record = date(year, rm, rd)
+    if not published <= today <= record:
+        return None
+    return add_trading_dates({
+        "period": "결산배당", "recordOnly": True, "recordDate": record.isoformat(),
+        "publishedOn": published.isoformat(), "checkedOn": today.isoformat(),
+        "source": IR_NOTICES, "sourceLabel": "삼성전자 전자공고",
+    }, exchange_calendars.get_calendar("XKRX"))
+
+
 def refresh_public_ir(today, stocks):
+    stock = stocks.get("005930")
+    if stock is None:
+        return False
+    refreshed = False
+    if today.month in (11, 12):
+        try:
+            notice = year_end_notice(read_url(IR_NOTICES), today)
+            if notice and notice["publishedOn"] >= stock.get("recordNotice", {}).get("publishedOn", ""):
+                stock["recordNotice"] = notice
+                refreshed = True
+        except Exception as err:
+            print(f"::warning::삼성전자 결산배당 전자공고 확인 지연 ({safe_error(err)})")
     try:
-        stock = stocks.get("005930")
-        if stock is not None:
-            event = get_quarter(today)
-            prev = stock.get("quarter", {})
-            if event["recordDate"] >= prev.get("recordDate", ""):
-                stock["quarter"] = {**(prev if event["recordDate"] == prev.get("recordDate") else {}), **event}
-                return True
+        event = get_quarter(today)
+        prev = stock.get("quarter", {})
+        if event["recordDate"] >= prev.get("recordDate", ""):
+            if not prev.get("lastBuyDate") or event["recordDate"] != prev.get("recordDate"):
+                add_trading_dates(event, exchange_calendars.get_calendar("XKRX"))
+            stock["quarter"] = {**(prev if event["recordDate"] == prev.get("recordDate") else {}), **event}
+            refreshed = True
     except Exception as err:
         print(f"::warning::삼성전자 IR 갱신 지연 ({safe_error(err)})")
-
-    return False
+    return refreshed
 
 
 def safe_error(err):
@@ -114,7 +153,7 @@ def refresh_dividends(key, today, stocks, data):
             stock["corpCode"] = mapping[code]
 
     first = today - timedelta(days=85)
-    checkpoint = data.get("historyNoticesThrough")
+    checkpoint = data.get("historyNoticesThrough") if data.get("dividendNoticeVersion") == NOTICE_VERSION else None
     start = max(first, date.fromisoformat(checkpoint) - timedelta(days=5)) if checkpoint else first
     notices_ok = False
     try:
@@ -180,17 +219,16 @@ def refresh_dividends(key, today, stocks, data):
 
     with ThreadPoolExecutor(max_workers=4) as executor:
         checked_count = sum(executor.map(update, stocks.values()))
-    if not checked_count and not notices_ok:
+    if not notices_ok:
         print("::warning::배당자료 수집 실패 · 기존 확인일 유지")
         return False
-    if notices_ok:
-        data["noticesThrough"] = today.isoformat()
-        data["expandedNoticesThrough"] = today.isoformat()
-        data["historyNoticesThrough"] = today.isoformat()
-    if notices_ok:
-        data["updated"] = today.isoformat()
+    data["dividendNoticeVersion"] = NOTICE_VERSION
+    data["noticesThrough"] = today.isoformat()
+    data["expandedNoticesThrough"] = today.isoformat()
+    data["historyNoticesThrough"] = today.isoformat()
+    data["updated"] = today.isoformat()
     annual_count = sum(bool(s.get("annual", {}).get("history")) for s in stocks.values())
-    dates = sum(bool(s.get("decision", {}).get("recordDate") or s.get("quarter")) for s in stocks.values())
+    dates = sum(bool(s.get("decision", {}).get("recordDate") or s.get("quarter") or s.get("recordNotice")) for s in stocks.values())
     print(f"구성종목 {len(stocks)}개 · 연간 자료 조회 {checked_count}개 · 연간 금액 {annual_count}개 · 배당 일정 {dates}개")
 
     # Annual report success alone must not imply that new dividend notices were checked.
@@ -231,8 +269,9 @@ def backfill_dividend_history(key, today, stocks, data):
 
 
 def refresh_shareholder_notices(key, today, stocks, data):
-    checkpoint = data.get("shareholderNoticesThrough")
-    start = max(today - timedelta(days=30), date.fromisoformat(checkpoint) - timedelta(days=5)) if checkpoint else today - timedelta(days=7)
+    checkpoint = data.get("shareholderNoticesThrough") if data.get("shareholderNoticeVersion") == NOTICE_VERSION else None
+    first = today - timedelta(days=30)
+    start = max(first, date.fromisoformat(checkpoint) - timedelta(days=5)) if checkpoint else first
     notices = shareholder_return_notices(key, stocks, start, today)
     for code, stock in stocks.items():
         history = {item["receipt"]: item for item in stock.get("shareholderNotices", []) if item.get("receipt")}
@@ -240,6 +279,7 @@ def refresh_shareholder_notices(key, today, stocks, data):
             history[item["receipt"]] = item
         stock["shareholderNotices"] = sorted(history.values(), key=lambda item: item["receipt"], reverse=True)[:100]
     data["shareholderNoticesThrough"] = today.isoformat()
+    data["shareholderNoticeVersion"] = NOTICE_VERSION
     print(f"주주환원 공시 {start}~{today} 조회 완료 · {sum(len(items) for items in notices.values())}건")
 
 

@@ -164,6 +164,64 @@ button {-webkit-tap-highlight-color:transparent}
 .daily-table th,.daily-table td {padding:7px 4px;text-align:left;border-bottom:1px solid var(--line)}
 .daily-table th:last-child,.daily-table td:last-child {text-align:right}
 
-.calendar{margin:14px 0 20px;padding:14px 10px;border:1px solid var(--line);border-radius:16px;background:#fff}.calendar[hidden]{display:none}.cal-head,.cal-footer{display:flex;align-items:center;justify-content:space-between;gap:8px}.cal-head h3{font-size:17px;margin:0}.cal-head button,.cal-footer button{border:1px solid var(--line);border-radius:9px;background:#eef4ee;color:var(--green);min-height:38px;padding:5px 12px;font-weight:650}.cal-head button{font-size:23px}.cal-head button:disabled{opacity:.35}.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin:12px 0}.cal-weekday{text-align:center;font-size:12px;color:var(--sub);padding:4px 0}.cal-grid button{border:1px solid transparent;border-radius:8px;background:transparent;color:inherit;min-height:48px;padding:4px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.cal-grid button small{font-size:10px;color:var(--green)}.cal-grid button.has-event{background:#e4f2e5}.cal-grid button.today{border-color:#287153}.cal-grid button[aria-pressed=true]{background:#196547;color:white}.cal-grid button[aria-pressed=true] small{color:white}.cal-grid button:disabled{opacity:.35}.cal-footer{font-size:12px;color:var(--green)}.calendar .caption{margin:10px 0 0;font-size:12px}
+.calendar{margin:14px 0 20px;padding:14px 10px;border:1px solid var(--line);border-radius:16px;background:#fff}.calendar[hidden]{display:none}.cal-head,.cal-footer{display:flex;align-items:center;justify-content:space-between;gap:8px}.cal-head h3{font-size:17px;margin:0}.cal-head button,.cal-footer button{border:1px solid var(--line);border-radius:9px;background:#eef4ee;color:var(--green);min-height:38px;padding:5px 12px;font-weight:650}.cal-head button{font-size:23px}.cal-head button:disabled{opacity:.35}.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin:12px 0}.cal-weekday{text-align:center;font-size:12px;color:var(--sub);padding:4px 0}.cal-grid button{border:1px solid transparent;border-radius:8px;background:transparent;color:inherit;min-height:48px;padding:4px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.cal-grid button small{font-size:10px;color:var(--green)}.cal-grid button.today{border-color:#287153}.cal-grid button[aria-pressed=true]{background:#196547;color:white}.cal-grid button[aria-pressed=true] small{color:white}.cal-grid button:disabled{opacity:.35}.cal-footer{font-size:12px;color:var(--green)}.calendar .caption{margin:10px 0 0;font-size:12px}
 
-.cal-grid button.has-payment{box-shadow:inset 0 -3px #3976bd}.pay-count,.cal-grid button .pay-count,.payment-heading,.payment-row>strong{color:#2864a8}.cal-grid button[aria-pressed=true] .pay-count{color:white}.payment-heading{margin:22px 0 10px}.payment-row>strong{display:block;font-size:12px;margin:10px 0 4px}.cal-grid button{min-height:60px}
+.us-switch {gap:4px;white-space:nowrap}
+.us-switch span:last-child {display:none}
+@media (min-width:761px) and (max-width:999px) {
+  .mast-inner {gap:10px;padding-inline:16px}
+  .nav {margin-left:0}
+  .nav button {padding-inline:6px}
+}
+@media (max-width:400px), (min-width:761px) and (max-width:940px) {
+  .us-switch span:first-child {display:none}
+  .us-switch span:last-child {display:inline}
+}
+
+/* Dates with multiple events retain a separate label for each milestone. */
+.year-end h2 {font-size:clamp(24px,3vw,32px);margin:12px 0 6px}
+.year-end em {font-style:normal;color:#d5f5a7}
+.year-end a {color:#e0ede2;text-underline-offset:3px;font-size:12px}
+.year-end .hero-info {font-size:13px;line-height:1.5}
+.year-days {display:flex;gap:7px;margin:15px 0 12px}
+.year-days button {display:grid;flex:1;justify-items:center;gap:3px;background:#ffffff0c;border:1px solid #ffffff40;border-radius:12px;padding:9px 1px;color:#fff}
+.year-days button[aria-pressed=true] {background:#d5f5a7;color:#153c2c}
+.year-days span {font-size:12px}
+.year-days strong {font-size:21px;letter-spacing:-.03em}
+.year-days small {font-size:11px;opacity:.9}
+.year-days button:disabled {opacity:.6;cursor:default}
+.year-end .hero-info:last-child {color:#c6dfcc;font-size:12px}
+.date-preview {display:flex;grid-column:1/-1;gap:4px 10px;flex-wrap:wrap;font-size:12px;color:#365447;line-height:1.6}
+.date-preview b {font-weight:700}
+.detail-stock .date-summary {padding:0 14px 13px;background:#eff6f0;margin:3px 0 14px}
+.dividend-dates .amount {font-size:21px}
+.tag-buy,.cal-grid button .tag-buy {color:var(--green)}
+.tag-ex,.cal-grid button .tag-ex {color:#a04e11}
+.tag-record,.cal-grid button .tag-record {color:#6547a4}
+.tag-pay,.cal-grid button .tag-pay {color:#235ca5}
+.tag-estimate,.cal-grid button .tag-estimate {color:var(--sub)}
+.cal-grid button {min-height:44px;justify-content:flex-start;padding:5px 0}
+.cal-grid button.marked:not([aria-pressed=true]) {background:#f0f5ee}
+.cal-grid button[aria-pressed=true] small {color:white}
+.cal-grid button small {font-weight:700;letter-spacing:-.04em}
+.cal-footer button {flex:none;padding:4px 8px}
+.legend {display:flex;gap:5px 11px;flex-wrap:wrap;font-weight:600}
+.legend span::before {content:"";display:inline-block;border-radius:50%;width:6px;height:6px;background:currentColor;margin-right:4px;vertical-align:2px}
+#stocks {scroll-margin-top:14px}
+@media (max-width:480px) {
+  .mast-inner {flex-wrap:wrap;gap:6px;padding-inline:12px}
+  .brand {gap:6px}
+  .brand img {width:31px;height:31px}
+  .brand h1 {font-size:17px}
+  .mast-inner>a {font-size:12px;margin-left:auto;padding:7px 8px!important}
+  .mast-actions {gap:3px}
+  .mast-actions .icon-button {min-height:38px;min-width:38px}
+  .mast-actions #install-app {min-height:38px;padding:0 3px;font-size:12px}
+  .panel-heading h2 {font-size:19px}
+  .calendar {padding:11px 7px;margin:12px 0}
+  .cal-grid {gap:2px;margin:8px 0}
+  .legend {font-size:11px;gap:5px 9px}
+  .cal-grid button {min-height:38px}
+  .date-preview {gap:3px 8px}
+  .count {font-size:12px;white-space:nowrap}
+}

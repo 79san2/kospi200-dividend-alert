@@ -5608,7 +5608,19 @@
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260424000778"
         }
-      ]
+      ],
+      "recordNotice": {
+        "period": "결산배당",
+        "recordOnly": true,
+        "recordDate": "2026-12-31",
+        "publishedOn": "2026-12-07",
+        "checkedOn": "2026-12-23",
+        "source": "https://www.samsung.com/sec/ir/reports-disclosures/notices/",
+        "sourceLabel": "삼성전자 전자공고",
+        "exDate": "2026-12-29",
+        "lastBuyDate": "2026-12-28",
+        "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
+      }
     },
     {
       "code": "005940",
@@ -7839,7 +7851,20 @@
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000268"
         }
-      ]
+      ],
+      "recordNotice": {
+        "period": "결산배당",
+        "recordOnly": true,
+        "recordDate": "2026-12-31",
+        "publishedOn": "2026-12-10",
+        "checkedOn": "2026-12-23",
+        "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800942",
+        "sourceLabel": "기준일 설정 공시",
+        "verificationSource": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496909",
+        "exDate": "2026-12-29",
+        "lastBuyDate": "2026-12-28",
+        "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
+      }
     },
     {
       "code": "010120",
@@ -8970,7 +8995,20 @@
           "category": "자사주 소각 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260915800586"
         }
-      ]
+      ],
+      "recordNotice": {
+        "period": "결산배당",
+        "recordOnly": true,
+        "recordDate": "2026-12-31",
+        "publishedOn": "2026-12-08",
+        "checkedOn": "2026-12-23",
+        "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800618",
+        "sourceLabel": "기준일 설정 공시",
+        "verificationSource": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495703",
+        "exDate": "2026-12-29",
+        "lastBuyDate": "2026-12-28",
+        "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
+      }
     },
     {
       "code": "011790",
@@ -14047,7 +14085,7 @@
           "paymentDate": null,
           "exDate": "2026-12-29",
           "lastBuyDate": "2026-12-28",
-          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+          "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
         }
       },
       "shareholderNotices": [
@@ -14092,7 +14130,7 @@
         "paymentDate": null,
         "exDate": "2026-12-29",
         "lastBuyDate": "2026-12-28",
-        "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
       }
     },
     {
@@ -15573,7 +15611,7 @@
           "recordDate": "2026-12-31",
           "exDate": "2026-12-29",
           "lastBuyDate": "2026-12-28",
-          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+          "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
         }
       },
       "shareholderNotices": [],
@@ -15587,7 +15625,7 @@
         "recordDate": "2026-12-31",
         "exDate": "2026-12-29",
         "lastBuyDate": "2026-12-28",
-        "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
       }
     },
     {
@@ -16304,7 +16342,14 @@
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260422000159"
         }
-      ]
+      ],
+      "recordGuidance": {
+        "publishedOn": "2026-12-14",
+        "checkedOn": "2026-12-23",
+        "source": "https://celltrion.com/ko-kr/company/notice/5022",
+        "text": "2026년 12월 31일은 결산배당 기준일에서 제외됩니다. 회사는 2027년 1분기 이사회에서 정기주주총회 이후의 기준일을 정할 예정입니다.",
+        "through": "2027-03-31"
+      }
     },
     {
       "code": "069620",
@@ -22518,7 +22563,7 @@
           "recordDate": "2026-12-31",
           "exDate": "2026-12-29",
           "lastBuyDate": "2026-12-28",
-          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+          "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
         }
       },
       "shareholderNotices": [
@@ -22561,7 +22606,7 @@
         "recordDate": "2026-12-31",
         "exDate": "2026-12-29",
         "lastBuyDate": "2026-12-28",
-        "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        "tradingSource": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
       }
     },
     {

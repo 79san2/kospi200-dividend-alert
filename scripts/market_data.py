@@ -12,6 +12,9 @@ MASTER = "https://new.real.download.dws.co.kr/common/master/kospi_code.mst.zip"
 DART = "https://opendart.fss.or.kr/api/"
 RECEIPT = "https://dart.fss.or.kr/dsaf001/main.do?rcpNo="
 TRADING_RULE = "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+YEAR_END_RULES = {
+    "2026-12-31": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm",
+}
 
 
 def read_url(url):
@@ -121,6 +124,18 @@ def shareholder_return_notices(key, tickers, start, end):
         page += 1
 
 
+def dividend_filing(title):
+    compact = re.sub(r"[\s·ㆍ・]", "", title)
+    if any(word in compact for word in ("자회사", "종속회사", "주요경영사항", "타법인")):
+        return False
+    if "현금현물배당결정" in compact:
+        return True
+    # A meeting date or a policy change alone does not establish dividend entitlement.
+    return ("배당" in compact and "기준일" in compact and "안내" not in compact
+            and ("설정" in compact or "배당기준일결정" in compact
+                 or ("주주명부폐쇄" in compact and "결정" in compact)))
+
+
 def cash_notices(key, tickers, start, end):
     params = dict(corp_cls="Y", last_reprt_at="Y", page_count=100,
                   bgn_de=start.strftime("%Y%m%d"), end_de=end.strftime("%Y%m%d"))
@@ -129,10 +144,8 @@ def cash_notices(key, tickers, start, end):
     while True:
         res = dart_json("list.json", key, page_no=page, **params)
         for row in res.get("list", []):
-            title = re.sub(r"[\s·ㆍ・]", "", row["report_nm"])
             code = row.get("stock_code")
-            if (code in tickers and ("현금현물배당결정" in title or ("배당" in title and "기준일" in title and ("설정" in title or ("주주명부폐쇄" in title and "결정" in title))))
-                    and not any(term in title for term in ("자회사", "종속회사", "주요경영사항", "타법인"))):
+            if code in tickers and dividend_filing(row["report_nm"]):
                 results.setdefault(code, []).append(row)
         if page >= int(res.get("total_page", 0)):
             return results
@@ -144,6 +157,18 @@ def iso_date(value):
         return date.fromisoformat(value.strip()).isoformat()
     except (ValueError, AttributeError):
         return None
+
+
+def add_trading_dates(event, calendar):
+    if not event.get("recordDate") or calendar is None:
+        return event
+    day = date.fromisoformat(event["recordDate"])
+    if calendar.first_session.date() <= day <= calendar.last_session.date():
+        settlement = calendar.date_to_session(day.isoformat(), direction="previous")
+        ex = calendar.previous_session(settlement)
+        event.update(exDate=ex.date().isoformat(), lastBuyDate=calendar.previous_session(ex).date().isoformat(),
+                     tradingSource=YEAR_END_RULES.get(day.isoformat(), TRADING_RULE))
+    return event
 
 
 def decision_data(row, today, calendar):
@@ -172,7 +197,7 @@ def decision_data(row, today, calendar):
         return None
     is_record_notice = "배당결정" not in re.sub(r"\s+", "", row["report_nm"])
     if is_record_notice:
-        event["period"] = "배당기준일 확정 · 금액 미확정"
+        event["period"] = "배당"
         event["recordOnly"] = True
     for tr in tree.xpath("//tr"):
         cells = [" ".join(" ".join(cell.itertext()).split()) for cell in tr.xpath("./th|./td")]
@@ -201,11 +226,4 @@ def decision_data(row, today, calendar):
         event["dividendType"] = "배당종류 확인 필요"
     if not event.get("period") or "recordDate" not in event or (is_record_notice and not event.get("recordDate")):
         raise ValueError("배당결정 공시 양식 확인 필요")
-    if event["recordDate"] and calendar is not None:
-        day = date.fromisoformat(event["recordDate"])
-        if calendar.first_session.date() <= day <= calendar.last_session.date():
-            settlement = calendar.date_to_session(day.isoformat(), direction="previous")
-            ex = calendar.previous_session(settlement)
-            event.update(exDate=ex.date().isoformat(), lastBuyDate=calendar.previous_session(ex).date().isoformat(),
-                         tradingSource=TRADING_RULE)
-    return event
+    return add_trading_dates(event, calendar)
