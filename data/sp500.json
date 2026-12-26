@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:03:20+09:00",
+  "updated": "2026-12-26T15:45:40+09:00",
   "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "sourceType": "public reference; not official S&P index license",
   "count": 503,
@@ -526,7 +526,7 @@
       "cik": "0001559720",
       "founded": "2008",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:14+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -626,7 +626,7 @@
         "lastPrice": 184.62,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:14+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -789,7 +789,7 @@
       "cik": "0000947484",
       "founded": "1995",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:15+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -889,7 +889,7 @@
         "lastPrice": 103.32,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:15+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -1044,7 +1044,7 @@
       "cik": "0000796343",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:09+09:00",
+        "checkedAt": "2026-12-26T15:45:13+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -1144,7 +1144,7 @@
         "lastPrice": 209.3,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:09+09:00"
+        "checkedAt": "2026-12-26T15:45:13+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -1603,7 +1603,7 @@
       "cik": "0000769397",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:16+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -1703,7 +1703,7 @@
         "lastPrice": 218.67,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:16+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -2606,7 +2606,7 @@
       "cik": "0001086222",
       "founded": "1998",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:14+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -2706,7 +2706,7 @@
         "lastPrice": 118.59,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:14+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -2865,7 +2865,7 @@
       "cik": "0001097149",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:14+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -2965,7 +2965,7 @@
         "lastPrice": 147.23,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:14+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -3568,7 +3568,7 @@
       "cik": "0000002488",
       "founded": "1969",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:14+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -3668,7 +3668,7 @@
         "lastPrice": 481.1,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:14+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -4291,7 +4291,7 @@
       "cik": "0001018724",
       "founded": "1994",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:15+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -4391,7 +4391,7 @@
         "lastPrice": 274.21,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:15+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -4406,7 +4406,7 @@
       "cik": "0001596532",
       "founded": "2004",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:16+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -4506,7 +4506,7 @@
         "lastPrice": 234.54,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:16+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -5413,7 +5413,7 @@
       "cik": "0001751008",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:15+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -5513,7 +5513,7 @@
         "lastPrice": 505.65,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:15+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -5528,7 +5528,7 @@
       "cik": "0001521332",
       "founded": "1994",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:10+09:00",
+        "checkedAt": "2026-12-26T15:45:15+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -5628,7 +5628,7 @@
         "lastPrice": 37.58,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:10+09:00"
+        "checkedAt": "2026-12-26T15:45:15+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -6399,7 +6399,7 @@
       "cik": "0001069183",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:16+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -6499,7 +6499,7 @@
         "lastPrice": 440.53,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:16+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -6678,7 +6678,7 @@
       "cik": "0000866787",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:16+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -6778,7 +6778,7 @@
         "lastPrice": 3055.06,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:16+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -6793,7 +6793,7 @@
       "cik": "0000012927",
       "founded": "1916",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:18+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -6893,7 +6893,7 @@
         "lastPrice": 162.22,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:18+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -7648,7 +7648,7 @@
       "cik": "0001664703",
       "founded": "2001",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:17+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -7748,7 +7748,7 @@
         "lastPrice": 212.42,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:17+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -7763,7 +7763,7 @@
       "cik": "0000038777",
       "founded": "1947",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:07+09:00",
+        "checkedAt": "2026-12-26T15:45:26+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -7802,12 +7802,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 33.36,
-          "2026-08-12": 33.59,
-          "2026-08-13": 33.86,
-          "2026-08-14": 33.86,
-          "2026-08-17": 34.19,
-          "2026-08-18": 33.99,
           "2026-08-19": 33.98,
           "2026-08-20": 33.97,
           "2026-08-21": 34.31,
@@ -7891,12 +7885,18 @@
           "2026-12-11": 31.72,
           "2026-12-14": 30.45,
           "2026-12-15": 29.91,
-          "2026-12-16": 30.73
+          "2026-12-16": 30.73,
+          "2026-12-17": 31.26,
+          "2026-12-18": 31.12,
+          "2026-12-21": 30.92,
+          "2026-12-22": 31.16,
+          "2026-12-23": 31.24,
+          "2026-12-24": 31.39
         },
-        "lastPrice": 30.73,
+        "lastPrice": 31.39,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:07+09:00"
+        "checkedAt": "2026-12-26T15:45:26+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -8207,7 +8207,7 @@
       "cik": "0000875045",
       "founded": "1978",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:17+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -8307,7 +8307,7 @@
         "lastPrice": 304.43,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:17+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -9234,7 +9234,7 @@
       "cik": "0001067983",
       "founded": "1839",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:17+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -9334,7 +9334,7 @@
         "lastPrice": 587.84,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:17+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -9497,7 +9497,7 @@
       "cik": "0000885725",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:18+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -9597,7 +9597,7 @@
         "lastPrice": 47.05,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:18+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -10956,7 +10956,7 @@
       "cik": "0001138118",
       "founded": "1906",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:19+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -11056,7 +11056,7 @@
         "lastPrice": 139.8,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:19+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -11351,7 +11351,7 @@
       "cik": "0000813672",
       "founded": "1988",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:18+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -11451,7 +11451,7 @@
         "lastPrice": 279.62,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:18+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -12354,7 +12354,7 @@
       "cik": "0001091667",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:19+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -12454,7 +12454,7 @@
         "lastPrice": 184.47,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:19+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -12617,7 +12617,7 @@
       "cik": "0000936395",
       "founded": "1992",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:20+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -12717,7 +12717,7 @@
         "lastPrice": 267.35,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:20+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -13488,7 +13488,7 @@
       "cik": "0001058090",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:20+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -13588,7 +13588,7 @@
         "lastPrice": 37.17,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:20+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -13899,7 +13899,7 @@
       "cik": "0001071739",
       "founded": "1984",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:19+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -13999,7 +13999,7 @@
         "lastPrice": 64.35,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:19+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -14310,7 +14310,7 @@
       "cik": "0000820318",
       "founded": "1971",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:20+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -14410,7 +14410,7 @@
         "lastPrice": 257.4,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:20+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -14425,7 +14425,7 @@
       "cik": "0001679788",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:20+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -14525,7 +14525,7 @@
         "lastPrice": 101.72,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:20+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -14540,7 +14540,7 @@
       "cik": "0000711404",
       "founded": "1958",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:21+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -14640,7 +14640,7 @@
         "lastPrice": 59.07,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:21+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -15103,7 +15103,7 @@
       "cik": "0001175454",
       "founded": "2000",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:21+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -15203,7 +15203,7 @@
         "lastPrice": 470.85,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:21+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -15218,7 +15218,7 @@
       "cik": "0000900075",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:21+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -15318,7 +15318,7 @@
         "lastPrice": 34.14,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:21+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -15621,7 +15621,7 @@
       "cik": "0001100682",
       "founded": "1947",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:12+09:00",
+        "checkedAt": "2026-12-26T15:45:19+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -15721,7 +15721,7 @@
         "lastPrice": 360.28,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:12+09:00"
+        "checkedAt": "2026-12-26T15:45:19+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -15888,7 +15888,7 @@
       "cik": "0001535527",
       "founded": "2011",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:22+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -15988,7 +15988,7 @@
         "lastPrice": 259.64,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:22+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -16167,7 +16167,7 @@
       "cik": "0001057352",
       "founded": "1987",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:21+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -16267,7 +16267,7 @@
         "lastPrice": 32.16,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:21+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -16726,7 +16726,7 @@
       "cik": "0001690820",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:18+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -16826,7 +16826,7 @@
         "lastPrice": 80.65,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:18+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -17433,13 +17433,12 @@
       "cik": "0001792789",
       "founded": "2012",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:29+09:00",
+        "checkedAt": "2026-12-26T15:45:23+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 216.35,
           "2026-08-19": 220.22,
           "2026-08-20": 222.36,
           "2026-08-21": 223.49,
@@ -17528,12 +17527,13 @@
           "2026-12-18": 171.67,
           "2026-12-21": 175.56,
           "2026-12-22": 174.89,
-          "2026-12-23": 174.54
+          "2026-12-23": 174.54,
+          "2026-12-24": 177.34
         },
-        "lastPrice": 174.54,
+        "lastPrice": 177.34,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:29+09:00"
+        "checkedAt": "2026-12-26T15:45:23+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -17696,7 +17696,7 @@
       "cik": "0001561550",
       "founded": "2010",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:22+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -17796,7 +17796,7 @@
         "lastPrice": 196.83,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:22+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -17975,7 +17975,7 @@
       "cik": "0000910521",
       "founded": "1973",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:22+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -18075,7 +18075,7 @@
         "lastPrice": 76.37,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:22+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -18879,15 +18879,11 @@
       "cik": "0001744489",
       "founded": "1923",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:05+09:00",
+        "checkedAt": "2026-12-26T15:45:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
         "events": [
-          {
-            "date": "2024-12-16",
-            "amount": 0.5
-          },
           {
             "date": "2025-06-24",
             "amount": 0.5
@@ -18899,17 +18895,13 @@
           {
             "date": "2026-06-30",
             "amount": 0.75
+          },
+          {
+            "date": "2026-12-16",
+            "amount": 1.0
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 104.91,
-          "2026-08-10": 103.18,
-          "2026-08-11": 103.53,
-          "2026-08-12": 103.22,
-          "2026-08-13": 104.8,
-          "2026-08-14": 106.85,
-          "2026-08-17": 103.5,
-          "2026-08-18": 103.95,
           "2026-08-19": 106.93,
           "2026-08-20": 107.32,
           "2026-08-21": 107.78,
@@ -18991,12 +18983,20 @@
           "2026-12-09": 133.17,
           "2026-12-10": 132.41,
           "2026-12-11": 131.7,
-          "2026-12-14": 132.21
+          "2026-12-14": 132.21,
+          "2026-12-15": 129.72,
+          "2026-12-16": 126.24,
+          "2026-12-17": 126.37,
+          "2026-12-18": 129.12,
+          "2026-12-21": 130.73,
+          "2026-12-22": 132.15,
+          "2026-12-23": 134.94,
+          "2026-12-24": 136.27
         },
-        "lastPrice": 129.72,
+        "lastPrice": 136.27,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:05+09:00"
+        "checkedAt": "2026-12-26T15:45:36+09:00"
       },
       "upcomingDividends": [
         {
@@ -19175,7 +19175,7 @@
       "cik": "0000935703",
       "founded": "1986",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:23+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -19275,7 +19275,7 @@
         "lastPrice": 147.31,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:23+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -20358,7 +20358,7 @@
       "cik": "0000927066",
       "founded": "1979",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:22+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -20458,7 +20458,7 @@
         "lastPrice": 165.17,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:22+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -20621,7 +20621,7 @@
       "cik": "0001093557",
       "founded": "1999",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:13+09:00",
+        "checkedAt": "2026-12-26T15:45:23+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -20721,7 +20721,7 @@
         "lastPrice": 81.62,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:13+09:00"
+        "checkedAt": "2026-12-26T15:45:23+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -23687,13 +23687,12 @@
       "cik": "0001099800",
       "founded": "1958",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:29+09:00",
+        "checkedAt": "2026-12-26T15:45:23+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 90.98,
           "2026-08-19": 92.28,
           "2026-08-20": 89.83,
           "2026-08-21": 89.79,
@@ -23782,12 +23781,13 @@
           "2026-12-18": 105.9,
           "2026-12-21": 105.85,
           "2026-12-22": 105.79,
-          "2026-12-23": 105.77
+          "2026-12-23": 105.77,
+          "2026-12-24": 106.12
         },
-        "lastPrice": 105.77,
+        "lastPrice": 106.12,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:29+09:00"
+        "checkedAt": "2026-12-26T15:45:23+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -24526,7 +24526,7 @@
       "cik": "0000037996",
       "founded": "1903",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:06+09:00",
+        "checkedAt": "2026-12-26T15:45:25+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -24565,12 +24565,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 13.98,
-          "2026-08-12": 13.83,
-          "2026-08-13": 13.89,
-          "2026-08-14": 14.37,
-          "2026-08-17": 14.05,
-          "2026-08-18": 13.93,
           "2026-08-19": 14.5,
           "2026-08-20": 13.99,
           "2026-08-21": 14.41,
@@ -24654,12 +24648,18 @@
           "2026-12-11": 11.67,
           "2026-12-14": 11.58,
           "2026-12-15": 11.37,
-          "2026-12-16": 11.43
+          "2026-12-16": 11.43,
+          "2026-12-17": 11.61,
+          "2026-12-18": 11.86,
+          "2026-12-21": 12.5,
+          "2026-12-22": 12.52,
+          "2026-12-23": 12.59,
+          "2026-12-24": 12.75
         },
-        "lastPrice": 11.43,
+        "lastPrice": 12.75,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:06+09:00"
+        "checkedAt": "2026-12-26T15:45:25+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -24970,7 +24970,7 @@
       "cik": "0000831259",
       "founded": "1912",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:07+09:00",
+        "checkedAt": "2026-12-26T15:45:26+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -25009,12 +25009,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 68.87,
-          "2026-08-12": 69.22,
-          "2026-08-13": 66.83,
-          "2026-08-14": 66.49,
-          "2026-08-17": 68.38,
-          "2026-08-18": 66.32,
           "2026-08-19": 69.09,
           "2026-08-20": 71.22,
           "2026-08-21": 76.66,
@@ -25098,12 +25092,18 @@
           "2026-12-11": 51.04,
           "2026-12-14": 48.78,
           "2026-12-15": 47.79,
-          "2026-12-16": 48.11
+          "2026-12-16": 48.11,
+          "2026-12-17": 50.49,
+          "2026-12-18": 50.89,
+          "2026-12-21": 51.53,
+          "2026-12-22": 50.8,
+          "2026-12-23": 51.53,
+          "2026-12-24": 51.18
         },
-        "lastPrice": 48.11,
+        "lastPrice": 51.18,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:07+09:00"
+        "checkedAt": "2026-12-26T15:45:26+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -25410,13 +25410,12 @@
       "cik": "0002082247",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:31+09:00",
+        "checkedAt": "2026-12-26T15:45:24+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 139.23,
           "2026-08-19": 138.17,
           "2026-08-20": 136.4,
           "2026-08-21": 137.32,
@@ -25505,12 +25504,13 @@
           "2026-12-18": 121.02,
           "2026-12-21": 120.38,
           "2026-12-22": 120.42,
-          "2026-12-23": 124.21
+          "2026-12-23": 124.21,
+          "2026-12-24": 124.74
         },
-        "lastPrice": 124.21,
+        "lastPrice": 124.74,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:31+09:00"
+        "checkedAt": "2026-12-26T15:45:24+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -25525,7 +25525,7 @@
       "cik": "0001031296",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:06+09:00",
+        "checkedAt": "2026-12-26T15:45:25+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -25564,12 +25564,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 46.84,
-          "2026-08-12": 47.01,
-          "2026-08-13": 46.84,
-          "2026-08-14": 47.41,
-          "2026-08-17": 47.42,
-          "2026-08-18": 47.26,
           "2026-08-19": 47.25,
           "2026-08-20": 47.18,
           "2026-08-21": 45.96,
@@ -25653,12 +25647,18 @@
           "2026-12-11": 44.64,
           "2026-12-14": 44.35,
           "2026-12-15": 43.94,
-          "2026-12-16": 44.18
+          "2026-12-16": 44.18,
+          "2026-12-17": 44.49,
+          "2026-12-18": 44.68,
+          "2026-12-21": 44.9,
+          "2026-12-22": 45.09,
+          "2026-12-23": 45.43,
+          "2026-12-24": 45.8
         },
-        "lastPrice": 44.18,
+        "lastPrice": 45.8,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:06+09:00"
+        "checkedAt": "2026-12-26T15:45:25+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -25837,13 +25837,12 @@
       "cik": "0001048695",
       "founded": "1996",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:30+09:00",
+        "checkedAt": "2026-12-26T15:45:24+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 393.62,
           "2026-08-19": 382.63,
           "2026-08-20": 377.79,
           "2026-08-21": 384.63,
@@ -25932,12 +25931,13 @@
           "2026-12-18": 453.9,
           "2026-12-21": 453.54,
           "2026-12-22": 444.89,
-          "2026-12-23": 448.04
+          "2026-12-23": 448.04,
+          "2026-12-24": 450.1
         },
-        "lastPrice": 448.04,
+        "lastPrice": 450.1,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:30+09:00"
+        "checkedAt": "2026-12-26T15:45:24+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -25952,13 +25952,12 @@
       "cik": "0000814547",
       "founded": "1956",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:30+09:00",
+        "checkedAt": "2026-12-26T15:45:24+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 1078.12,
           "2026-08-19": 1161.59,
           "2026-08-20": 1149.75,
           "2026-08-21": 1172.67,
@@ -26047,12 +26046,13 @@
           "2026-12-18": 633.16,
           "2026-12-21": 614.04,
           "2026-12-22": 626.79,
-          "2026-12-23": 625.23
+          "2026-12-23": 625.23,
+          "2026-12-24": 635.17
         },
-        "lastPrice": 625.23,
+        "lastPrice": 635.17,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:30+09:00"
+        "checkedAt": "2026-12-26T15:45:24+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -26773,7 +26773,7 @@
       "cik": "0001754301",
       "founded": "2019",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:07+09:00",
+        "checkedAt": "2026-12-26T15:45:26+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26796,12 +26796,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 55.34,
-          "2026-08-12": 55.97,
-          "2026-08-13": 58.1,
-          "2026-08-14": 61.41,
-          "2026-08-17": 61.49,
-          "2026-08-18": 61.23,
           "2026-08-19": 60.39,
           "2026-08-20": 60.45,
           "2026-08-21": 61.05,
@@ -26885,12 +26879,18 @@
           "2026-12-11": 63.19,
           "2026-12-14": 62.34,
           "2026-12-15": 61.93,
-          "2026-12-16": 61.59
+          "2026-12-16": 61.59,
+          "2026-12-17": 60.95,
+          "2026-12-18": 61.15,
+          "2026-12-21": 64.13,
+          "2026-12-22": 65.37,
+          "2026-12-23": 65.04,
+          "2026-12-24": 66.17
         },
-        "lastPrice": 61.59,
+        "lastPrice": 66.17,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:07+09:00"
+        "checkedAt": "2026-12-26T15:45:26+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -26905,7 +26905,7 @@
       "cik": "0001754301",
       "founded": "2019",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:06+09:00",
+        "checkedAt": "2026-12-26T15:45:26+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -26928,12 +26928,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 62.14,
-          "2026-08-12": 63.05,
-          "2026-08-13": 65.45,
-          "2026-08-14": 69.04,
-          "2026-08-17": 69.19,
-          "2026-08-18": 69.03,
           "2026-08-19": 67.96,
           "2026-08-20": 67.96,
           "2026-08-21": 68.54,
@@ -27017,12 +27011,18 @@
           "2026-12-11": 70.47,
           "2026-12-14": 69.59,
           "2026-12-15": 69.32,
-          "2026-12-16": 69.06
+          "2026-12-16": 69.06,
+          "2026-12-17": 68.48,
+          "2026-12-18": 68.42,
+          "2026-12-21": 71.76,
+          "2026-12-22": 73.11,
+          "2026-12-23": 72.78,
+          "2026-12-24": 74.13
         },
-        "lastPrice": 69.06,
+        "lastPrice": 74.13,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:06+09:00"
+        "checkedAt": "2026-12-26T15:45:26+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -27431,7 +27431,7 @@
       "cik": "0001659166",
       "founded": "2016",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:06+09:00",
+        "checkedAt": "2026-12-26T15:45:25+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -27470,12 +27470,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 61.68,
-          "2026-08-12": 61.54,
-          "2026-08-13": 61.81,
-          "2026-08-14": 61.62,
-          "2026-08-17": 60.64,
-          "2026-08-18": 59.45,
           "2026-08-19": 58.9,
           "2026-08-20": 59.4,
           "2026-08-21": 60.08,
@@ -27559,12 +27553,18 @@
           "2026-12-11": 63.91,
           "2026-12-14": 62.84,
           "2026-12-15": 61.82,
-          "2026-12-16": 62.76
+          "2026-12-16": 62.76,
+          "2026-12-17": 63.63,
+          "2026-12-18": 64.46,
+          "2026-12-21": 64.38,
+          "2026-12-22": 64.38,
+          "2026-12-23": 64.68,
+          "2026-12-24": 65.05
         },
-        "lastPrice": 62.76,
+        "lastPrice": 65.05,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:06+09:00"
+        "checkedAt": "2026-12-26T15:45:25+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -27842,7 +27842,7 @@
       "cik": "0000040545",
       "founded": "1892",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:08+09:00",
+        "checkedAt": "2026-12-26T15:45:27+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -27881,12 +27881,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 368.06,
-          "2026-08-12": 365.33,
-          "2026-08-13": 360.64,
-          "2026-08-14": 368.38,
-          "2026-08-17": 369.43,
-          "2026-08-18": 375.09,
           "2026-08-19": 356.23,
           "2026-08-20": 344.64,
           "2026-08-21": 348.37,
@@ -27970,12 +27964,18 @@
           "2026-12-11": 346.19,
           "2026-12-14": 338.4,
           "2026-12-15": 329.15,
-          "2026-12-16": 320.2
+          "2026-12-16": 320.2,
+          "2026-12-17": 331.85,
+          "2026-12-18": 339.44,
+          "2026-12-21": 349.22,
+          "2026-12-22": 347.91,
+          "2026-12-23": 356.07,
+          "2026-12-24": 360.12
         },
-        "lastPrice": 320.2,
+        "lastPrice": 360.12,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:08+09:00"
+        "checkedAt": "2026-12-26T15:45:27+09:00"
       },
       "upcomingDividends": [
         {
@@ -28006,7 +28006,7 @@
       "cik": "0001932393",
       "founded": "1994",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:08+09:00",
+        "checkedAt": "2026-12-26T15:45:27+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -28045,12 +28045,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 72.75,
-          "2026-08-12": 72.28,
-          "2026-08-13": 73.79,
-          "2026-08-14": 73.69,
-          "2026-08-17": 72.37,
-          "2026-08-18": 72.63,
           "2026-08-19": 74.62,
           "2026-08-20": 74.06,
           "2026-08-21": 74.82,
@@ -28134,12 +28128,18 @@
           "2026-12-11": 78.41,
           "2026-12-14": 76.54,
           "2026-12-15": 75.92,
-          "2026-12-16": 77.18
+          "2026-12-16": 77.18,
+          "2026-12-17": 76.73,
+          "2026-12-18": 77.92,
+          "2026-12-21": 77.82,
+          "2026-12-22": 78.54,
+          "2026-12-23": 79.06,
+          "2026-12-24": 79.63
         },
-        "lastPrice": 77.18,
+        "lastPrice": 79.63,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:08+09:00"
+        "checkedAt": "2026-12-26T15:45:27+09:00"
       },
       "upcomingDividends": [
         {
@@ -28170,7 +28170,7 @@
       "cik": "0000849399",
       "founded": "1982",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:08+09:00",
+        "checkedAt": "2026-12-26T15:45:28+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -28209,12 +28209,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 29.01,
-          "2026-08-12": 28.64,
-          "2026-08-13": 29.57,
-          "2026-08-14": 28.48,
-          "2026-08-17": 27.41,
-          "2026-08-18": 27.64,
           "2026-08-19": 27.54,
           "2026-08-20": 28.18,
           "2026-08-21": 28.93,
@@ -28298,12 +28292,18 @@
           "2026-12-11": 31.32,
           "2026-12-14": 31.0,
           "2026-12-15": 30.64,
-          "2026-12-16": 30.37
+          "2026-12-16": 30.37,
+          "2026-12-17": 30.85,
+          "2026-12-18": 32.0,
+          "2026-12-21": 32.26,
+          "2026-12-22": 32.49,
+          "2026-12-23": 32.23,
+          "2026-12-24": 32.82
         },
-        "lastPrice": 30.37,
+        "lastPrice": 32.82,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:08+09:00"
+        "checkedAt": "2026-12-26T15:45:28+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -28318,15 +28318,11 @@
       "cik": "0001996810",
       "founded": "2024",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:08+09:00",
+        "checkedAt": "2026-12-26T15:45:27+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
         "events": [
-          {
-            "date": "2024-12-20",
-            "amount": 0.25
-          },
           {
             "date": "2025-04-17",
             "amount": 0.25
@@ -28357,12 +28353,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 1011.88,
-          "2026-08-12": 1039.9,
-          "2026-08-13": 1049.42,
-          "2026-08-14": 1063.25,
-          "2026-08-17": 1079.0,
-          "2026-08-18": 1004.53,
           "2026-08-19": 987.46,
           "2026-08-20": 966.01,
           "2026-08-21": 956.85,
@@ -28446,12 +28436,18 @@
           "2026-12-11": 684.93,
           "2026-12-14": 703.58,
           "2026-12-15": 706.16,
-          "2026-12-16": 767.07
+          "2026-12-16": 767.07,
+          "2026-12-17": 805.2,
+          "2026-12-18": 817.66,
+          "2026-12-21": 822.17,
+          "2026-12-22": 799.2,
+          "2026-12-23": 814.77,
+          "2026-12-24": 813.74
         },
-        "lastPrice": 767.07,
+        "lastPrice": 813.74,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:08+09:00"
+        "checkedAt": "2026-12-26T15:45:27+09:00"
       },
       "upcomingDividends": [
         {
@@ -29106,7 +29102,7 @@
       "cik": "0001467858",
       "founded": "1908",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:08+09:00",
+        "checkedAt": "2026-12-26T15:45:28+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -29145,12 +29141,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 89.35,
-          "2026-08-12": 86.76,
-          "2026-08-13": 86.39,
-          "2026-08-14": 86.77,
-          "2026-08-17": 84.37,
-          "2026-08-18": 83.71,
           "2026-08-19": 84.96,
           "2026-08-20": 86.15,
           "2026-08-21": 87.93,
@@ -29234,12 +29224,18 @@
           "2026-12-11": 84.13,
           "2026-12-14": 83.2,
           "2026-12-15": 80.89,
-          "2026-12-16": 82.55
+          "2026-12-16": 82.55,
+          "2026-12-17": 83.37,
+          "2026-12-18": 85.1,
+          "2026-12-21": 91.43,
+          "2026-12-22": 89.3,
+          "2026-12-23": 90.61,
+          "2026-12-24": 91.67
         },
-        "lastPrice": 82.55,
+        "lastPrice": 91.67,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:08+09:00"
+        "checkedAt": "2026-12-26T15:45:28+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -29961,7 +29957,7 @@
       "cik": "0001121788",
       "founded": "1989",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:07+09:00",
+        "checkedAt": "2026-12-26T15:45:27+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -30000,12 +29996,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 309.65,
-          "2026-08-12": 309.98,
-          "2026-08-13": 311.93,
-          "2026-08-14": 310.2,
-          "2026-08-17": 307.5,
-          "2026-08-18": 297.44,
           "2026-08-19": 295.67,
           "2026-08-20": 293.09,
           "2026-08-21": 294.85,
@@ -30089,12 +30079,18 @@
           "2026-12-11": 275.48,
           "2026-12-14": 275.68,
           "2026-12-15": 271.03,
-          "2026-12-16": 273.21
+          "2026-12-16": 273.21,
+          "2026-12-17": 273.16,
+          "2026-12-18": 274.54,
+          "2026-12-21": 278.13,
+          "2026-12-22": 277.87,
+          "2026-12-23": 281.4,
+          "2026-12-24": 285.71
         },
-        "lastPrice": 273.21,
+        "lastPrice": 285.71,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:07+09:00"
+        "checkedAt": "2026-12-26T15:45:27+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -30257,7 +30253,7 @@
       "cik": "0000277135",
       "founded": "1927",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:05+09:00",
+        "checkedAt": "2026-12-26T15:45:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -30296,14 +30292,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 1277.55,
-          "2026-08-10": 1297.45,
-          "2026-08-11": 1301.9399,
-          "2026-08-12": 1304.88,
-          "2026-08-13": 1321.38,
-          "2026-08-14": 1322.64,
-          "2026-08-17": 1317.6801,
-          "2026-08-18": 1314.12,
           "2026-08-19": 1306.95,
           "2026-08-20": 1300.34,
           "2026-08-21": 1312.24,
@@ -30385,12 +30373,20 @@
           "2026-12-09": 1462.24,
           "2026-12-10": 1428.65,
           "2026-12-11": 1425.41,
-          "2026-12-14": 1421.24
+          "2026-12-14": 1421.24,
+          "2026-12-15": 1393.16,
+          "2026-12-16": 1393.54,
+          "2026-12-17": 1401.25,
+          "2026-12-18": 1427.24,
+          "2026-12-21": 1421.3101,
+          "2026-12-22": 1411.36,
+          "2026-12-23": 1426.35,
+          "2026-12-24": 1433.16
         },
-        "lastPrice": 1393.16,
+        "lastPrice": 1433.16,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:05+09:00"
+        "checkedAt": "2026-12-26T15:45:35+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -31857,13 +31853,12 @@
       "cik": "0001783879",
       "founded": "2013",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:33+09:00",
+        "checkedAt": "2026-12-26T15:45:30+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 91.53,
           "2026-08-19": 95.77,
           "2026-08-20": 95.1,
           "2026-08-21": 108.13,
@@ -31952,12 +31947,13 @@
           "2026-12-18": 73.14,
           "2026-12-21": 75.05,
           "2026-12-22": 75.31,
-          "2026-12-23": 75.76
+          "2026-12-23": 75.76,
+          "2026-12-24": 76.64
         },
-        "lastPrice": 75.76,
+        "lastPrice": 76.64,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:33+09:00"
+        "checkedAt": "2026-12-26T15:45:30+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -37568,7 +37564,7 @@
       "cik": "0000879101",
       "founded": "1958",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:10+09:00",
+        "checkedAt": "2026-12-26T15:45:29+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -37607,12 +37603,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 23.97,
-          "2026-08-12": 24.18,
-          "2026-08-13": 24.39,
-          "2026-08-14": 24.41,
-          "2026-08-17": 24.36,
-          "2026-08-18": 24.22,
           "2026-08-19": 24.32,
           "2026-08-20": 24.16,
           "2026-08-21": 24.02,
@@ -37696,12 +37686,18 @@
           "2026-12-11": 24.91,
           "2026-12-14": 24.86,
           "2026-12-15": 24.46,
-          "2026-12-16": 24.33
+          "2026-12-16": 24.33,
+          "2026-12-17": 24.52,
+          "2026-12-18": 24.69,
+          "2026-12-21": 24.46,
+          "2026-12-22": 24.57,
+          "2026-12-23": 24.85,
+          "2026-12-24": 25.04
         },
-        "lastPrice": 24.33,
+        "lastPrice": 25.04,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:10+09:00"
+        "checkedAt": "2026-12-26T15:45:29+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -37716,7 +37712,7 @@
       "cik": "0001404912",
       "founded": "1976",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:11+09:00",
+        "checkedAt": "2026-12-26T15:45:29+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -37755,12 +37751,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 110.97,
-          "2026-08-12": 110.9,
-          "2026-08-13": 115.3,
-          "2026-08-14": 114.01,
-          "2026-08-17": 108.83,
-          "2026-08-18": 107.19,
           "2026-08-19": 110.46,
           "2026-08-20": 107.02,
           "2026-08-21": 108.48,
@@ -37844,12 +37834,18 @@
           "2026-12-11": 90.1,
           "2026-12-14": 87.19,
           "2026-12-15": 85.04,
-          "2026-12-16": 85.97
+          "2026-12-16": 85.97,
+          "2026-12-17": 89.44,
+          "2026-12-18": 92.24,
+          "2026-12-21": 93.78,
+          "2026-12-22": 92.6,
+          "2026-12-23": 93.0,
+          "2026-12-24": 94.18
         },
-        "lastPrice": 85.97,
+        "lastPrice": 94.18,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:11+09:00"
+        "checkedAt": "2026-12-26T15:45:29+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -38012,7 +38008,7 @@
       "cik": "0000055785",
       "founded": "1872",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:10+09:00",
+        "checkedAt": "2026-12-26T15:45:28+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -38051,12 +38047,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 108.57,
-          "2026-08-12": 108.93,
-          "2026-08-13": 110.7,
-          "2026-08-14": 110.39,
-          "2026-08-17": 107.91,
-          "2026-08-18": 107.72,
           "2026-08-19": 109.88,
           "2026-08-20": 108.69,
           "2026-08-21": 109.31,
@@ -38140,12 +38130,18 @@
           "2026-12-11": 104.65,
           "2026-12-14": 104.47,
           "2026-12-15": 103.66,
-          "2026-12-16": 102.38
+          "2026-12-16": 102.38,
+          "2026-12-17": 102.29,
+          "2026-12-18": 102.83,
+          "2026-12-21": 102.59,
+          "2026-12-22": 101.2,
+          "2026-12-23": 101.52,
+          "2026-12-24": 103.35
         },
-        "lastPrice": 102.38,
+        "lastPrice": 103.35,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:10+09:00"
+        "checkedAt": "2026-12-26T15:45:28+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -38160,7 +38156,7 @@
       "cik": "0001506307",
       "founded": "1997",
       "dividendCheck": {
-        "checkedAt": "2026-12-17T07:49:11+09:00",
+        "checkedAt": "2026-12-26T15:45:29+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -38199,12 +38195,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-11": 31.48,
-          "2026-08-12": 31.73,
-          "2026-08-13": 32.08,
-          "2026-08-14": 32.82,
-          "2026-08-17": 32.33,
-          "2026-08-18": 32.87,
           "2026-08-19": 32.08,
           "2026-08-20": 31.61,
           "2026-08-21": 30.98,
@@ -38288,12 +38278,18 @@
           "2026-12-11": 31.03,
           "2026-12-14": 31.03,
           "2026-12-15": 30.84,
-          "2026-12-16": 30.92
+          "2026-12-16": 30.92,
+          "2026-12-17": 31.79,
+          "2026-12-18": 32.53,
+          "2026-12-21": 33.1,
+          "2026-12-22": 33.26,
+          "2026-12-23": 33.58,
+          "2026-12-24": 34.06
         },
-        "lastPrice": 30.92,
+        "lastPrice": 34.06,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-17T07:49:11+09:00"
+        "checkedAt": "2026-12-26T15:45:29+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -47275,13 +47271,12 @@
       "cik": "0001373715",
       "founded": "2003",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:34+09:00",
+        "checkedAt": "2026-12-26T15:45:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 119.49,
           "2026-08-19": 127.2,
           "2026-08-20": 129.75,
           "2026-08-21": 128.48,
@@ -47370,12 +47365,13 @@
           "2026-12-18": 79.49,
           "2026-12-21": 78.59,
           "2026-12-22": 78.9,
-          "2026-12-23": 78.08
+          "2026-12-23": 78.08,
+          "2026-12-24": 80.26
         },
-        "lastPrice": 78.08,
+        "lastPrice": 80.26,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:34+09:00"
+        "checkedAt": "2026-12-26T15:45:31+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -50266,13 +50262,12 @@
       "cik": "0001474432",
       "founded": "2009",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:30+09:00",
+        "checkedAt": "2026-12-26T15:45:24+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 117.06,
           "2026-08-19": 112.0,
           "2026-08-20": 109.98,
           "2026-08-21": 108.55,
@@ -50361,12 +50356,13 @@
           "2026-12-18": 133.66,
           "2026-12-21": 137.17,
           "2026-12-22": 136.57,
-          "2026-12-23": 139.19
+          "2026-12-23": 139.19,
+          "2026-12-24": 140.69
         },
-        "lastPrice": 139.19,
+        "lastPrice": 140.69,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:30+09:00"
+        "checkedAt": "2026-12-26T15:45:24+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -50381,13 +50377,12 @@
       "cik": "0001327567",
       "founded": "2005",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:33+09:00",
+        "checkedAt": "2026-12-26T15:45:30+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 374.14,
           "2026-08-19": 359.76,
           "2026-08-20": 349.56,
           "2026-08-21": 357.87,
@@ -50476,12 +50471,13 @@
           "2026-12-18": 487.45,
           "2026-12-21": 493.26,
           "2026-12-22": 492.88,
-          "2026-12-23": 496.6
+          "2026-12-23": 496.6,
+          "2026-12-24": 500.95
         },
-        "lastPrice": 496.6,
+        "lastPrice": 500.95,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:33+09:00"
+        "checkedAt": "2026-12-26T15:45:30+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -52481,13 +52477,12 @@
       "cik": "0001321655",
       "founded": "2003",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:33+09:00",
+        "checkedAt": "2026-12-26T15:45:29+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 171.54,
           "2026-08-19": 175.19,
           "2026-08-20": 173.96,
           "2026-08-21": 179.94,
@@ -52576,12 +52571,13 @@
           "2026-12-18": 204.26,
           "2026-12-21": 207.04,
           "2026-12-22": 205.75,
-          "2026-12-23": 207.83
+          "2026-12-23": 207.83,
+          "2026-12-24": 208.16
         },
-        "lastPrice": 207.83,
+        "lastPrice": 208.16,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:33+09:00"
+        "checkedAt": "2026-12-26T15:45:29+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -54059,13 +54055,12 @@
       "cik": "0000857005",
       "founded": "1985",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:33+09:00",
+        "checkedAt": "2026-12-26T15:45:30+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 146.48,
           "2026-08-19": 152.44,
           "2026-08-20": 153.52,
           "2026-08-21": 154.68,
@@ -54154,12 +54149,13 @@
           "2026-12-18": 195.9,
           "2026-12-21": 196.57,
           "2026-12-22": 196.26,
-          "2026-12-23": 196.43
+          "2026-12-23": 196.43,
+          "2026-12-24": 196.94
         },
-        "lastPrice": 196.43,
+        "lastPrice": 196.94,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:33+09:00"
+        "checkedAt": "2026-12-26T15:45:30+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -54922,13 +54918,12 @@
       "cik": "0001713445",
       "founded": "2005",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:33+09:00",
+        "checkedAt": "2026-12-26T15:45:30+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 158.25,
           "2026-08-19": 151.71,
           "2026-08-20": 150.31,
           "2026-08-21": 153.29,
@@ -55017,12 +55012,13 @@
           "2026-12-18": 107.84,
           "2026-12-21": 113.44,
           "2026-12-22": 114.23,
-          "2026-12-23": 115.46
+          "2026-12-23": 115.46,
+          "2026-12-24": 115.27
         },
-        "lastPrice": 115.46,
+        "lastPrice": 115.27,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:33+09:00"
+        "checkedAt": "2026-12-26T15:45:30+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -58292,13 +58288,12 @@
       "cik": "0001375365",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:34+09:00",
+        "checkedAt": "2026-12-26T15:45:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 37.41,
           "2026-08-19": 36.58,
           "2026-08-20": 36.5,
           "2026-08-21": 37.24,
@@ -58387,12 +58382,13 @@
           "2026-12-18": 26.06,
           "2026-12-21": 26.45,
           "2026-12-22": 25.98,
-          "2026-12-23": 27.4
+          "2026-12-23": 27.4,
+          "2026-12-24": 27.68
         },
-        "lastPrice": 27.4,
+        "lastPrice": 27.68,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:34+09:00"
+        "checkedAt": "2026-12-26T15:45:32+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -58407,13 +58403,12 @@
       "cik": "0001957132",
       "founded": "1994",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:34+09:00",
+        "checkedAt": "2026-12-26T15:45:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 182.82,
           "2026-08-19": 181.24,
           "2026-08-20": 179.98,
           "2026-08-21": 180.76,
@@ -58502,12 +58497,13 @@
           "2026-12-18": 253.02,
           "2026-12-21": 253.36,
           "2026-12-22": 235.76,
-          "2026-12-23": 244.66
+          "2026-12-23": 244.66,
+          "2026-12-24": 245.93
         },
-        "lastPrice": 244.66,
+        "lastPrice": 245.93,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:34+09:00"
+        "checkedAt": "2026-12-26T15:45:31+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -58670,13 +58666,12 @@
       "cik": "0002023554",
       "founded": "1988",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:33+09:00",
+        "checkedAt": "2026-12-26T15:45:30+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 203.2225,
           "2026-08-19": 196.1087,
           "2026-08-20": 200.0775,
           "2026-08-21": 199.51,
@@ -58765,12 +58760,13 @@
           "2026-12-18": 92.32,
           "2026-12-21": 91.85,
           "2026-12-22": 86.34,
-          "2026-12-23": 87.315
+          "2026-12-23": 87.315,
+          "2026-12-24": 87.46
         },
-        "lastPrice": 87.315,
+        "lastPrice": 87.46,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:33+09:00"
+        "checkedAt": "2026-12-26T15:45:30+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -58785,13 +58781,12 @@
       "cik": "0000883241",
       "founded": "1986",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:34+09:00",
+        "checkedAt": "2026-12-26T15:45:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 404.41,
           "2026-08-19": 401.24,
           "2026-08-20": 397.92,
           "2026-08-21": 397.87,
@@ -58880,12 +58875,13 @@
           "2026-12-18": 480.88,
           "2026-12-21": 472.57,
           "2026-12-22": 422.1,
-          "2026-12-23": 422.41
+          "2026-12-23": 422.41,
+          "2026-12-24": 425.73
         },
-        "lastPrice": 422.41,
+        "lastPrice": 425.73,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:34+09:00"
+        "checkedAt": "2026-12-26T15:45:32+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -59048,13 +59044,12 @@
       "cik": "0001964738",
       "founded": "2023",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:34+09:00",
+        "checkedAt": "2026-12-26T15:45:31+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 87.45,
           "2026-08-19": 87.81,
           "2026-08-20": 88.61,
           "2026-08-21": 89.57,
@@ -59143,12 +59138,13 @@
           "2026-12-18": 88.56,
           "2026-12-21": 87.78,
           "2026-12-22": 88.32,
-          "2026-12-23": 88.77
+          "2026-12-23": 88.77,
+          "2026-12-24": 90.23
         },
-        "lastPrice": 88.77,
+        "lastPrice": 90.23,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:34+09:00"
+        "checkedAt": "2026-12-26T15:45:31+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -61580,13 +61576,12 @@
       "cik": "0001094285",
       "founded": "1960",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:34+09:00",
+        "checkedAt": "2026-12-26T15:45:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 665.0,
           "2026-08-19": 648.63,
           "2026-08-20": 633.95,
           "2026-08-21": 636.15,
@@ -61675,12 +61670,13 @@
           "2026-12-18": 665.99,
           "2026-12-21": 675.84,
           "2026-12-22": 675.93,
-          "2026-12-23": 669.94
+          "2026-12-23": 669.94,
+          "2026-12-24": 667.25
         },
-        "lastPrice": 669.94,
+        "lastPrice": 667.25,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:34+09:00"
+        "checkedAt": "2026-12-26T15:45:32+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -63319,13 +63315,12 @@
       "cik": "0000864749",
       "founded": "1978",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:35+09:00",
+        "checkedAt": "2026-12-26T15:45:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 56.99,
           "2026-08-19": 59.25,
           "2026-08-20": 59.68,
           "2026-08-21": 60.25,
@@ -63414,12 +63409,13 @@
           "2026-12-18": 56.39,
           "2026-12-21": 56.29,
           "2026-12-22": 56.67,
-          "2026-12-23": 56.42
+          "2026-12-23": 56.42,
+          "2026-12-24": 58.29
         },
-        "lastPrice": 56.42,
+        "lastPrice": 58.29,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:35+09:00"
+        "checkedAt": "2026-12-26T15:45:33+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -63878,13 +63874,12 @@
       "cik": "0001318605",
       "founded": "2003",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:35+09:00",
+        "checkedAt": "2026-12-26T15:45:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 336.87,
           "2026-08-19": 351.12,
           "2026-08-20": 345.13,
           "2026-08-21": 362.86,
@@ -63973,12 +63968,13 @@
           "2026-12-18": 393.33,
           "2026-12-21": 391.54,
           "2026-12-22": 392.16,
-          "2026-12-23": 394.02
+          "2026-12-23": 394.02,
+          "2026-12-24": 393.52
         },
-        "lastPrice": 394.02,
+        "lastPrice": 393.52,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:35+09:00"
+        "checkedAt": "2026-12-26T15:45:32+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -64285,13 +64281,12 @@
       "cik": "0000946581",
       "founded": "1993",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:34+09:00",
+        "checkedAt": "2026-12-26T15:45:32+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 242.4,
           "2026-08-19": 237.04,
           "2026-08-20": 240.15,
           "2026-08-21": 239.62,
@@ -64380,12 +64375,13 @@
           "2026-12-18": 210.01,
           "2026-12-21": 209.97,
           "2026-12-22": 212.19,
-          "2026-12-23": 211.3
+          "2026-12-23": 211.3,
+          "2026-12-24": 211.25
         },
-        "lastPrice": 211.3,
+        "lastPrice": 211.25,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:34+09:00"
+        "checkedAt": "2026-12-26T15:45:32+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -64400,13 +64396,12 @@
       "cik": "0001447669",
       "founded": "2008",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:35+09:00",
+        "checkedAt": "2026-12-26T15:45:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 232.1,
           "2026-08-19": 221.87,
           "2026-08-20": 219.89,
           "2026-08-21": 225.3,
@@ -64495,12 +64490,13 @@
           "2026-12-18": 168.91,
           "2026-12-21": 178.33,
           "2026-12-22": 175.13,
-          "2026-12-23": 174.3
+          "2026-12-23": 174.3,
+          "2026-12-24": 176.22
         },
-        "lastPrice": 174.3,
+        "lastPrice": 176.22,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:35+09:00"
+        "checkedAt": "2026-12-26T15:45:33+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -64811,13 +64807,12 @@
       "cik": "0000860731",
       "founded": "1966",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:36+09:00",
+        "checkedAt": "2026-12-26T15:45:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 332.21,
           "2026-08-19": 346.88,
           "2026-08-20": 348.14,
           "2026-08-21": 350.73,
@@ -64906,12 +64901,13 @@
           "2026-12-18": 407.79,
           "2026-12-21": 404.27,
           "2026-12-22": 408.41,
-          "2026-12-23": 405.11
+          "2026-12-23": 405.11,
+          "2026-12-24": 409.25
         },
-        "lastPrice": 405.11,
+        "lastPrice": 409.25,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:36+09:00"
+        "checkedAt": "2026-12-26T15:45:33+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -64926,13 +64922,12 @@
       "cik": "0000100517",
       "founded": "1967",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:36+09:00",
+        "checkedAt": "2026-12-26T15:45:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 118.72,
           "2026-08-19": 115.78,
           "2026-08-20": 111.71,
           "2026-08-21": 113.17,
@@ -65021,12 +65016,13 @@
           "2026-12-18": 106.82,
           "2026-12-21": 106.51,
           "2026-12-22": 105.01,
-          "2026-12-23": 107.3
+          "2026-12-23": 107.3,
+          "2026-12-24": 108.29
         },
-        "lastPrice": 107.3,
+        "lastPrice": 108.29,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:36+09:00"
+        "checkedAt": "2026-12-26T15:45:34+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -65041,13 +65037,12 @@
       "cik": "0001543151",
       "founded": "2009",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:36+09:00",
+        "checkedAt": "2026-12-26T15:45:33+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 74.66,
           "2026-08-19": 78.04,
           "2026-08-20": 78.55,
           "2026-08-21": 78.8,
@@ -65136,12 +65131,13 @@
           "2026-12-18": 59.83,
           "2026-12-21": 60.42,
           "2026-12-22": 60.92,
-          "2026-12-23": 61.22
+          "2026-12-23": 61.22,
+          "2026-12-24": 61.67
         },
-        "lastPrice": 61.22,
+        "lastPrice": 61.67,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:36+09:00"
+        "checkedAt": "2026-12-26T15:45:33+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -65484,13 +65480,12 @@
       "cik": "0001403568",
       "founded": "1990",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:36+09:00",
+        "checkedAt": "2026-12-26T15:45:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 516.74,
           "2026-08-19": 527.85,
           "2026-08-20": 515.14,
           "2026-08-21": 521.46,
@@ -65579,12 +65574,13 @@
           "2026-12-18": 635.37,
           "2026-12-21": 611.43,
           "2026-12-22": 610.84,
-          "2026-12-23": 612.99
+          "2026-12-23": 612.99,
+          "2026-12-24": 612.46
         },
-        "lastPrice": 612.99,
+        "lastPrice": 612.46,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:36+09:00"
+        "checkedAt": "2026-12-26T15:45:34+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -66503,13 +66499,12 @@
       "cik": "0001393052",
       "founded": "2007",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:37+09:00",
+        "checkedAt": "2026-12-26T15:45:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 242.75,
           "2026-08-19": 251.0,
           "2026-08-20": 250.53,
           "2026-08-21": 247.9,
@@ -66598,12 +66593,13 @@
           "2026-12-18": 270.53,
           "2026-12-21": 268.92,
           "2026-12-22": 273.02,
-          "2026-12-23": 272.27
+          "2026-12-23": 272.27,
+          "2026-12-24": 274.38
         },
-        "lastPrice": 272.27,
+        "lastPrice": 274.38,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:37+09:00"
+        "checkedAt": "2026-12-26T15:45:34+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -67830,13 +67826,12 @@
       "cik": "0000875320",
       "founded": "1989",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:38+09:00",
+        "checkedAt": "2026-12-26T15:45:34+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 528.19,
           "2026-08-19": 552.06,
           "2026-08-20": 540.26,
           "2026-08-21": 548.05,
@@ -67925,12 +67920,13 @@
           "2026-12-18": 524.96,
           "2026-12-21": 524.14,
           "2026-12-22": 517.44,
-          "2026-12-23": 522.31
+          "2026-12-23": 522.31,
+          "2026-12-24": 525.41
         },
-        "lastPrice": 522.31,
+        "lastPrice": 525.41,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:38+09:00"
+        "checkedAt": "2026-12-26T15:45:34+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -68405,7 +68401,7 @@
       "cik": "0002128626",
       "founded": "2026",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:05+09:00",
+        "checkedAt": "2026-12-26T15:45:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -68467,12 +68463,20 @@
           "2026-12-09": 70.62,
           "2026-12-10": 68.94,
           "2026-12-11": 67.03,
-          "2026-12-14": 68.08
+          "2026-12-14": 68.08,
+          "2026-12-15": 67.64,
+          "2026-12-16": 66.61,
+          "2026-12-17": 67.33,
+          "2026-12-18": 66.88,
+          "2026-12-21": 68.18,
+          "2026-12-22": 66.95,
+          "2026-12-23": 67.42,
+          "2026-12-24": 67.68
         },
-        "lastPrice": 67.64,
+        "lastPrice": 67.68,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:05+09:00"
+        "checkedAt": "2026-12-26T15:45:35+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -68651,7 +68655,7 @@
       "cik": "0000943452",
       "founded": "1999 (1869)",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:05+09:00",
+        "checkedAt": "2026-12-26T15:45:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -68690,14 +68694,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 291.81,
-          "2026-08-10": 294.16,
-          "2026-08-11": 298.04,
-          "2026-08-12": 295.54,
-          "2026-08-13": 297.98,
-          "2026-08-14": 299.02,
-          "2026-08-17": 300.65,
-          "2026-08-18": 294.72,
           "2026-08-19": 292.23,
           "2026-08-20": 292.31,
           "2026-08-21": 297.57,
@@ -68779,12 +68775,20 @@
           "2026-12-09": 293.2,
           "2026-12-10": 281.82,
           "2026-12-11": 285.99,
-          "2026-12-14": 280.11
+          "2026-12-14": 280.11,
+          "2026-12-15": 276.23,
+          "2026-12-16": 277.84,
+          "2026-12-17": 282.92,
+          "2026-12-18": 282.62,
+          "2026-12-21": 284.15,
+          "2026-12-22": 285.09,
+          "2026-12-23": 289.51,
+          "2026-12-24": 290.83
         },
-        "lastPrice": 276.23,
+        "lastPrice": 290.83,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:05+09:00"
+        "checkedAt": "2026-12-26T15:45:36+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -68799,13 +68803,12 @@
       "cik": "0001000697",
       "founded": "1958",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:39+09:00",
+        "checkedAt": "2026-12-26T15:45:36+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 401.25,
           "2026-08-19": 415.84,
           "2026-08-20": 404.69,
           "2026-08-21": 410.7,
@@ -68894,12 +68897,13 @@
           "2026-12-18": 483.29,
           "2026-12-21": 487.0,
           "2026-12-22": 481.6,
-          "2026-12-23": 481.98
+          "2026-12-23": 481.98,
+          "2026-12-24": 486.12
         },
-        "lastPrice": 481.98,
+        "lastPrice": 486.12,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:39+09:00"
+        "checkedAt": "2026-12-26T15:45:36+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -68914,13 +68918,12 @@
       "cik": "0001327811",
       "founded": "2005",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:39+09:00",
+        "checkedAt": "2026-12-26T15:45:38+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 190.64,
           "2026-08-19": 198.42,
           "2026-08-20": 197.32,
           "2026-08-21": 200.01,
@@ -69009,12 +69012,13 @@
           "2026-12-18": 164.01,
           "2026-12-21": 165.43,
           "2026-12-22": 165.3,
-          "2026-12-23": 162.77
+          "2026-12-23": 162.77,
+          "2026-12-24": 167.04
         },
-        "lastPrice": 162.77,
+        "lastPrice": 167.04,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:39+09:00"
+        "checkedAt": "2026-12-26T15:45:38+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -69029,7 +69033,7 @@
       "cik": "0000106040",
       "founded": "1970",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -69064,14 +69068,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 434.3,
-          "2026-08-10": 438.34,
-          "2026-08-11": 437.93,
-          "2026-08-12": 454.1,
-          "2026-08-13": 487.29,
-          "2026-08-14": 508.8,
-          "2026-08-17": 536.01,
-          "2026-08-18": 496.16,
           "2026-08-19": 462.09,
           "2026-08-20": 469.05,
           "2026-08-21": 459.44,
@@ -69153,12 +69149,20 @@
           "2026-12-09": 315.12,
           "2026-12-10": 296.74,
           "2026-12-11": 303.89,
-          "2026-12-14": 315.35
+          "2026-12-14": 315.35,
+          "2026-12-15": 313.16,
+          "2026-12-16": 347.8,
+          "2026-12-17": 380.03,
+          "2026-12-18": 365.1,
+          "2026-12-21": 366.45,
+          "2026-12-22": 351.5,
+          "2026-12-23": 362.62,
+          "2026-12-24": 359.77
         },
-        "lastPrice": 313.16,
+        "lastPrice": 359.77,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:37+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -69173,7 +69177,7 @@
       "cik": "0000783325",
       "founded": "1896",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:36+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -69212,14 +69216,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 107.63,
-          "2026-08-10": 106.12,
-          "2026-08-11": 106.68,
-          "2026-08-12": 109.11,
-          "2026-08-13": 110.28,
-          "2026-08-14": 110.52,
-          "2026-08-17": 110.49,
-          "2026-08-18": 111.05,
           "2026-08-19": 109.34,
           "2026-08-20": 108.51,
           "2026-08-21": 106.01,
@@ -69301,12 +69297,20 @@
           "2026-12-09": 118.09,
           "2026-12-10": 117.49,
           "2026-12-11": 115.05,
-          "2026-12-14": 115.17
+          "2026-12-14": 115.17,
+          "2026-12-15": 113.71,
+          "2026-12-16": 112.98,
+          "2026-12-17": 114.16,
+          "2026-12-18": 114.63,
+          "2026-12-21": 114.95,
+          "2026-12-22": 115.85,
+          "2026-12-23": 116.63,
+          "2026-12-24": 117.86
         },
-        "lastPrice": 113.71,
+        "lastPrice": 117.86,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:36+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -69321,7 +69325,7 @@
       "cik": "0000766704",
       "founded": "1970",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -69360,14 +69364,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 236.92,
-          "2026-08-10": 235.04,
-          "2026-08-11": 226.01,
-          "2026-08-12": 230.27,
-          "2026-08-13": 234.44,
-          "2026-08-14": 235.52,
-          "2026-08-17": 235.3,
-          "2026-08-18": 235.44,
           "2026-08-19": 235.73,
           "2026-08-20": 237.4,
           "2026-08-21": 239.22,
@@ -69449,12 +69445,20 @@
           "2026-12-09": 252.41,
           "2026-12-10": 250.76,
           "2026-12-11": 251.32,
-          "2026-12-14": 253.83
+          "2026-12-14": 253.83,
+          "2026-12-15": 251.38,
+          "2026-12-16": 253.16,
+          "2026-12-17": 254.45,
+          "2026-12-18": 253.47,
+          "2026-12-21": 255.56,
+          "2026-12-22": 258.65,
+          "2026-12-23": 262.81,
+          "2026-12-24": 266.81
         },
-        "lastPrice": 251.38,
+        "lastPrice": 266.81,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:37+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -69765,7 +69769,7 @@
       "cik": "0000107263",
       "founded": "1908",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -69804,14 +69808,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 70.4,
-          "2026-08-10": 71.85,
-          "2026-08-11": 72.31,
-          "2026-08-12": 73.7,
-          "2026-08-13": 73.04,
-          "2026-08-14": 75.2,
-          "2026-08-17": 73.45,
-          "2026-08-18": 75.13,
           "2026-08-19": 73.24,
           "2026-08-20": 71.68,
           "2026-08-21": 70.49,
@@ -69893,12 +69889,20 @@
           "2026-12-09": 73.34,
           "2026-12-10": 71.18,
           "2026-12-11": 68.64,
-          "2026-12-14": 69.6
+          "2026-12-14": 69.6,
+          "2026-12-15": 68.15,
+          "2026-12-16": 68.8,
+          "2026-12-17": 70.37,
+          "2026-12-18": 72.11,
+          "2026-12-21": 73.68,
+          "2026-12-22": 73.57,
+          "2026-12-23": 73.83,
+          "2026-12-24": 74.81
         },
-        "lastPrice": 68.15,
+        "lastPrice": 74.81,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:38+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -70077,15 +70081,11 @@
       "cik": "0000011544",
       "founded": "1967",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:05+09:00",
+        "checkedAt": "2026-12-26T15:45:35+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
         "events": [
-          {
-            "date": "2024-12-16",
-            "amount": 0.58
-          },
           {
             "date": "2025-03-03",
             "amount": 0.08
@@ -70120,14 +70120,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 71.6,
-          "2026-08-10": 70.82,
-          "2026-08-11": 70.09,
-          "2026-08-12": 69.73,
-          "2026-08-13": 70.47,
-          "2026-08-14": 70.51,
-          "2026-08-17": 69.75,
-          "2026-08-18": 70.17,
           "2026-08-19": 69.61,
           "2026-08-20": 69.18,
           "2026-08-21": 68.6,
@@ -70209,12 +70201,20 @@
           "2026-12-09": 76.5,
           "2026-12-10": 75.64,
           "2026-12-11": 73.28,
-          "2026-12-14": 72.78
+          "2026-12-14": 72.78,
+          "2026-12-15": 72.77,
+          "2026-12-16": 71.65,
+          "2026-12-17": 71.68,
+          "2026-12-18": 72.42,
+          "2026-12-21": 72.69,
+          "2026-12-22": 73.87,
+          "2026-12-23": 73.98,
+          "2026-12-24": 74.86
         },
-        "lastPrice": 72.77,
+        "lastPrice": 74.86,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:05+09:00"
+        "checkedAt": "2026-12-26T15:45:35+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -70229,7 +70229,7 @@
       "cik": "0000719955",
       "founded": "1956",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -70268,14 +70268,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 251.78,
-          "2026-08-10": 250.82,
-          "2026-08-11": 250.59,
-          "2026-08-12": 245.15,
-          "2026-08-13": 242.44,
-          "2026-08-14": 241.58,
-          "2026-08-17": 240.42,
-          "2026-08-18": 241.39,
           "2026-08-19": 242.31,
           "2026-08-20": 235.7,
           "2026-08-21": 237.58,
@@ -70357,12 +70349,20 @@
           "2026-12-09": 189.4,
           "2026-12-10": 183.16,
           "2026-12-11": 182.39,
-          "2026-12-14": 179.6
+          "2026-12-14": 179.6,
+          "2026-12-15": 176.36,
+          "2026-12-16": 182.3,
+          "2026-12-17": 180.3,
+          "2026-12-18": 182.16,
+          "2026-12-21": 181.63,
+          "2026-12-22": 175.41,
+          "2026-12-23": 177.42,
+          "2026-12-24": 177.08
         },
-        "lastPrice": 176.36,
+        "lastPrice": 177.08,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:38+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -70377,7 +70377,7 @@
       "cik": "0000105770",
       "founded": "1923",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -70416,14 +70416,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 354.07,
-          "2026-08-10": 352.13,
-          "2026-08-11": 351.37,
-          "2026-08-12": 352.29,
-          "2026-08-13": 346.16,
-          "2026-08-14": 349.42,
-          "2026-08-17": 346.61,
-          "2026-08-18": 346.59,
           "2026-08-19": 352.79,
           "2026-08-20": 353.77,
           "2026-08-21": 353.08,
@@ -70505,12 +70497,20 @@
           "2026-12-09": 360.39,
           "2026-12-10": 365.01,
           "2026-12-11": 366.52,
-          "2026-12-14": 365.44
+          "2026-12-14": 365.44,
+          "2026-12-15": 367.68,
+          "2026-12-16": 381.56,
+          "2026-12-17": 374.91,
+          "2026-12-18": 376.83,
+          "2026-12-21": 377.83,
+          "2026-12-22": 378.66,
+          "2026-12-23": 378.84,
+          "2026-12-24": 383.56
         },
-        "lastPrice": 367.68,
+        "lastPrice": 383.56,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:37+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -70525,7 +70525,7 @@
       "cik": "0001140536",
       "founded": "2016",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:38+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -70564,14 +70564,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 344.82,
-          "2026-08-10": 343.01,
-          "2026-08-11": 342.39,
-          "2026-08-12": 340.29,
-          "2026-08-13": 333.99,
-          "2026-08-14": 331.59,
-          "2026-08-17": 326.06,
-          "2026-08-18": 327.9,
           "2026-08-19": 335.46,
           "2026-08-20": 341.15,
           "2026-08-21": 341.99,
@@ -70653,12 +70645,20 @@
           "2026-12-09": 355.59,
           "2026-12-10": 346.54,
           "2026-12-11": 350.25,
-          "2026-12-14": 339.57
+          "2026-12-14": 339.57,
+          "2026-12-15": 335.82,
+          "2026-12-16": 342.0,
+          "2026-12-17": 342.2,
+          "2026-12-18": 345.12,
+          "2026-12-21": 348.54,
+          "2026-12-22": 349.7,
+          "2026-12-23": 350.1,
+          "2026-12-24": 355.69
         },
-        "lastPrice": 335.82,
+        "lastPrice": 355.69,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:38+09:00"
       },
       "upcomingDividends": [
         {
@@ -70690,7 +70690,7 @@
       "cik": "0000106535",
       "founded": "1900",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:06+09:00",
+        "checkedAt": "2026-12-26T15:45:37+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -70729,14 +70729,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 25.58,
-          "2026-08-10": 25.29,
-          "2026-08-11": 25.02,
-          "2026-08-12": 24.76,
-          "2026-08-13": 24.82,
-          "2026-08-14": 24.56,
-          "2026-08-17": 24.08,
-          "2026-08-18": 23.61,
           "2026-08-19": 24.62,
           "2026-08-20": 24.62,
           "2026-08-21": 24.43,
@@ -70818,12 +70810,20 @@
           "2026-12-09": 20.64,
           "2026-12-10": 19.93,
           "2026-12-11": 20.29,
-          "2026-12-14": 20.14
+          "2026-12-14": 20.14,
+          "2026-12-15": 19.69,
+          "2026-12-16": 19.28,
+          "2026-12-17": 19.13,
+          "2026-12-18": 18.98,
+          "2026-12-21": 18.72,
+          "2026-12-22": 18.87,
+          "2026-12-23": 19.21,
+          "2026-12-24": 19.36
         },
-        "lastPrice": 19.69,
+        "lastPrice": 19.36,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:06+09:00"
+        "checkedAt": "2026-12-26T15:45:37+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -70838,7 +70838,7 @@
       "cik": "0001174922",
       "founded": "2002",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:07+09:00",
+        "checkedAt": "2026-12-26T15:45:39+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -70877,14 +70877,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 102.54,
-          "2026-08-10": 102.5,
-          "2026-08-11": 104.79,
-          "2026-08-12": 102.97,
-          "2026-08-13": 102.37,
-          "2026-08-14": 102.53,
-          "2026-08-17": 102.79,
-          "2026-08-18": 101.29,
           "2026-08-19": 100.1,
           "2026-08-20": 99.6,
           "2026-08-21": 100.28,
@@ -70966,12 +70958,20 @@
           "2026-12-09": 84.64,
           "2026-12-10": 83.46,
           "2026-12-11": 84.7,
-          "2026-12-14": 83.48
+          "2026-12-14": 83.48,
+          "2026-12-15": 81.78,
+          "2026-12-16": 79.41,
+          "2026-12-17": 82.15,
+          "2026-12-18": 81.77,
+          "2026-12-21": 81.34,
+          "2026-12-22": 79.66,
+          "2026-12-23": 78.89,
+          "2026-12-24": 80.87
         },
-        "lastPrice": 81.78,
+        "lastPrice": 80.87,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:07+09:00"
+        "checkedAt": "2026-12-26T15:45:39+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -70986,7 +70986,7 @@
       "cik": "0000072903",
       "founded": "1909",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:07+09:00",
+        "checkedAt": "2026-12-26T15:45:39+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -71025,14 +71025,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 78.07,
-          "2026-08-10": 76.87,
-          "2026-08-11": 77.66,
-          "2026-08-12": 78.6,
-          "2026-08-13": 78.98,
-          "2026-08-14": 79.17,
-          "2026-08-17": 79.21,
-          "2026-08-18": 79.17,
           "2026-08-19": 79.41,
           "2026-08-20": 78.71,
           "2026-08-21": 76.3,
@@ -71114,12 +71106,20 @@
           "2026-12-09": 79.29,
           "2026-12-10": 77.9,
           "2026-12-11": 75.51,
-          "2026-12-14": 76.98
+          "2026-12-14": 76.98,
+          "2026-12-15": 77.13,
+          "2026-12-16": 76.7,
+          "2026-12-17": 77.56,
+          "2026-12-18": 77.96,
+          "2026-12-21": 78.22,
+          "2026-12-22": 78.93,
+          "2026-12-23": 79.4,
+          "2026-12-24": 80.22
         },
-        "lastPrice": 77.125,
+        "lastPrice": 80.22,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:07+09:00"
+        "checkedAt": "2026-12-26T15:45:39+09:00"
       },
       "upcomingDividends": [
         {
@@ -71298,7 +71298,7 @@
       "cik": "0001524472",
       "founded": "2011",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:07+09:00",
+        "checkedAt": "2026-12-26T15:45:39+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -71337,14 +71337,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 120.32,
-          "2026-08-10": 121.19,
-          "2026-08-11": 123.18,
-          "2026-08-12": 121.93,
-          "2026-08-13": 120.32,
-          "2026-08-14": 119.68,
-          "2026-08-17": 117.47,
-          "2026-08-18": 113.94,
           "2026-08-19": 116.21,
           "2026-08-20": 113.44,
           "2026-08-21": 113.42,
@@ -71426,12 +71418,20 @@
           "2026-12-09": 99.17,
           "2026-12-10": 96.09,
           "2026-12-11": 96.09,
-          "2026-12-14": 94.78
+          "2026-12-14": 94.78,
+          "2026-12-15": 92.4,
+          "2026-12-16": 90.79,
+          "2026-12-17": 94.69,
+          "2026-12-18": 94.58,
+          "2026-12-21": 96.11,
+          "2026-12-22": 96.74,
+          "2026-12-23": 97.35,
+          "2026-12-24": 98.51
         },
-        "lastPrice": 92.4,
+        "lastPrice": 98.51,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:07+09:00"
+        "checkedAt": "2026-12-26T15:45:39+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -71446,7 +71446,7 @@
       "cik": "0001512673",
       "founded": "2009",
       "dividendCheck": {
-        "checkedAt": "2026-12-25T16:03:11+09:00",
+        "checkedAt": "2026-12-26T15:45:17+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
@@ -71546,7 +71546,7 @@
         "lastPrice": 74.35,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-25T16:03:11+09:00"
+        "checkedAt": "2026-12-26T15:45:17+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -71709,7 +71709,7 @@
       "cik": "0001136869",
       "founded": "1927",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:07+09:00",
+        "checkedAt": "2026-12-26T15:45:40+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -71748,14 +71748,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 96.55,
-          "2026-08-10": 97.78,
-          "2026-08-11": 97.23,
-          "2026-08-12": 97.89,
-          "2026-08-13": 99.57,
-          "2026-08-14": 100.65,
-          "2026-08-17": 98.2,
-          "2026-08-18": 99.15,
           "2026-08-19": 100.74,
           "2026-08-20": 98.97,
           "2026-08-21": 100.98,
@@ -71837,12 +71829,20 @@
           "2026-12-09": 107.11,
           "2026-12-10": 104.57,
           "2026-12-11": 106.69,
-          "2026-12-14": 106.33
+          "2026-12-14": 106.33,
+          "2026-12-15": 104.67,
+          "2026-12-16": 104.15,
+          "2026-12-17": 104.14,
+          "2026-12-18": 103.7,
+          "2026-12-21": 102.88,
+          "2026-12-22": 103.71,
+          "2026-12-23": 106.03,
+          "2026-12-24": 106.63
         },
-        "lastPrice": 104.67,
+        "lastPrice": 106.63,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:07+09:00"
+        "checkedAt": "2026-12-26T15:45:40+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -71857,13 +71857,12 @@
       "cik": "0000877212",
       "founded": "1969",
       "dividendCheck": {
-        "checkedAt": "2026-12-24T15:47:39+09:00",
+        "checkedAt": "2026-12-26T15:45:40+09:00",
         "result": "noEventsInTwoYearWindow"
       },
       "marketDividend": {
         "events": [],
         "dailyCloses": {
-          "2026-08-18": 366.42,
           "2026-08-19": 354.65,
           "2026-08-20": 360.52,
           "2026-08-21": 368.51,
@@ -71952,12 +71951,13 @@
           "2026-12-18": 328.8,
           "2026-12-21": 327.53,
           "2026-12-22": 322.39,
-          "2026-12-23": 324.69
+          "2026-12-23": 324.69,
+          "2026-12-24": 325.92
         },
-        "lastPrice": 324.69,
+        "lastPrice": 325.92,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-24T15:47:39+09:00"
+        "checkedAt": "2026-12-26T15:45:40+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
@@ -71972,7 +71972,7 @@
       "cik": "0001555280",
       "founded": "1952",
       "dividendCheck": {
-        "checkedAt": "2026-12-16T21:45:07+09:00",
+        "checkedAt": "2026-12-26T15:45:40+09:00",
         "result": "historicalEventsFound"
       },
       "marketDividend": {
@@ -72011,14 +72011,6 @@
           }
         ],
         "dailyCloses": {
-          "2026-08-07": 72.66,
-          "2026-08-10": 74.83,
-          "2026-08-11": 75.35,
-          "2026-08-12": 73.54,
-          "2026-08-13": 75.84,
-          "2026-08-14": 73.79,
-          "2026-08-17": 72.97,
-          "2026-08-18": 73.96,
           "2026-08-19": 76.68,
           "2026-08-20": 75.02,
           "2026-08-21": 77.73,
@@ -72100,12 +72092,20 @@
           "2026-12-09": 83.38,
           "2026-12-10": 81.82,
           "2026-12-11": 81.4,
-          "2026-12-14": 80.36
+          "2026-12-14": 80.36,
+          "2026-12-15": 77.62,
+          "2026-12-16": 76.37,
+          "2026-12-17": 78.7,
+          "2026-12-18": 80.33,
+          "2026-12-21": 81.68,
+          "2026-12-22": 82.76,
+          "2026-12-23": 82.91,
+          "2026-12-24": 84.35
         },
-        "lastPrice": 77.62,
+        "lastPrice": 84.35,
         "currency": "USD",
         "source": "Yahoo Finance public chart (unofficial)",
-        "checkedAt": "2026-12-16T21:45:07+09:00"
+        "checkedAt": "2026-12-26T15:45:40+09:00"
       },
       "upcomingDividends": [],
       "targetHistory": {}
