@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "stocks": [
     {
       "code": "000080",
@@ -22,11 +22,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000752",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 15990,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 15940,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 23667,
@@ -81,7 +81,7 @@
         "2026-12-24": 23667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1723.0,
         "actualPeriod": "2025-12",
         "forecast": 1959.0,
@@ -139,11 +139,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001236",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 74000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 74700,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 117500,
@@ -198,7 +198,7 @@
         "2026-12-24": 117500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1044.0,
         "actualPeriod": "2025-12",
         "forecast": 1376.0,
@@ -264,11 +264,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001417",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 71800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 70700,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 102273,
@@ -323,7 +323,7 @@
         "2026-12-24": 102273
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5081.0,
         "actualPeriod": "2025-12",
         "forecast": 4379.0,
@@ -418,7 +418,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000945",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261109800497",
@@ -433,8 +433,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 670000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 657000,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 1401429,
@@ -489,7 +489,7 @@
         "2026-12-24": 1401429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 10627.0,
         "actualPeriod": "2025-12",
         "forecast": 17788.0,
@@ -602,11 +602,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000970",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 48000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 46750,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 82000,
@@ -661,7 +661,7 @@
         "2026-12-24": 82000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2985.0,
         "actualPeriod": "2025-12",
         "forecast": 6507.0,
@@ -706,11 +706,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000997",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 23200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 22650,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 31000,
@@ -736,7 +736,7 @@
         "2026-12-21": 22500,
         "2026-12-22": 22950,
         "2026-12-23": 23400,
-        "2026-12-24": 23200
+        "2026-12-24": 23300
       },
       "targetHistory": {
         "2026-11-23": 31000,
@@ -765,7 +765,7 @@
         "2026-12-24": 31000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4116.0,
         "actualPeriod": "2025-12",
         "forecast": 4049.0,
@@ -875,11 +875,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001224",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 111900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 108700,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 154750,
@@ -934,7 +934,7 @@
         "2026-12-24": 154750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 90781.0,
         "actualPeriod": "2025-12",
         "forecast": 85109.0,
@@ -983,8 +983,8 @@
       "code": "000500",
       "name": "가온전선",
       "quote": {
-        "amount": 226500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 225500,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "targetHistory": {
         "2026-12-10": 300000,
@@ -1026,7 +1026,7 @@
         "2026-12-24": 226500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 792.0,
         "actualPeriod": "2025-12",
         "forecast": 1529.0,
@@ -1043,7 +1043,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000969",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {}
     },
@@ -1080,11 +1080,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 1175000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 1132000,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 2920952,
@@ -1139,7 +1139,7 @@
         "2026-12-24": 2920952
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 472063.0,
         "actualPeriod": "2025-12",
         "forecast": 2847750.0,
@@ -1352,11 +1352,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001395",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 90800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 87800,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 131182,
@@ -1411,7 +1411,7 @@
         "2026-12-24": 131182
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 6530.0,
         "actualPeriod": "2025-12",
         "forecast": 8630.0,
@@ -1477,11 +1477,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001399",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 599000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 604000,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 743467,
@@ -1536,7 +1536,7 @@
         "2026-12-24": 743467
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 26591.0,
         "actualPeriod": "2025-12",
         "forecast": 33968.0,
@@ -1609,11 +1609,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003871",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 97400,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 92800,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 122000,
@@ -1668,7 +1668,7 @@
         "2026-12-24": 122000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 41469.0,
         "actualPeriod": "2025-12",
         "forecast": 57400.0,
@@ -1745,6 +1745,13 @@
           "title": "자기주식취득결과보고서",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000412"
+        },
+        {
+          "receipt": "20260311801580",
+          "date": "20260311",
+          "title": "[기재정정]주식소각결정              ",
+          "category": "자사주 소각 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311801580"
         }
       ]
     },
@@ -1769,11 +1776,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260601001661",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 75800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 73100,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 145000,
@@ -1828,7 +1835,7 @@
         "2026-12-24": 145000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2773.0,
         "actualPeriod": "2025-12",
         "forecast": 3732.0,
@@ -1901,11 +1908,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001509",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 124900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 122900,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 169846,
@@ -1960,7 +1967,7 @@
         "2026-12-24": 169846
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 25277.0,
         "actualPeriod": "2025-12",
         "forecast": 22792.0,
@@ -2018,11 +2025,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001503",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 40600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 39500,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 53657,
@@ -2077,7 +2084,7 @@
         "2026-12-24": 53657
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 984.0,
         "actualPeriod": "2025-12",
         "forecast": 1282.0,
@@ -2124,11 +2131,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001418",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 20800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 20300,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 36429,
@@ -2183,7 +2190,7 @@
         "2026-12-24": 36429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1286.0,
         "actualPeriod": "2025-12",
         "forecast": 2083.0,
@@ -2205,11 +2212,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001448",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 45450,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 47150,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 54615,
@@ -2279,8 +2286,8 @@
       "code": "001740",
       "name": "SK네트웍스",
       "quote": {
-        "amount": 5990,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 5870,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "targetHistory": {
         "2026-12-10": 8530,
@@ -2322,7 +2329,7 @@
         "2026-12-24": 5990
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 863.0,
         "actualPeriod": "2025-12",
         "forecast": 1043.0,
@@ -2362,7 +2369,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001112",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250211801025": {
@@ -2428,15 +2435,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000838",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 26000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 25700,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 22550,
@@ -2543,11 +2550,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001896",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 467000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 458500,
+        "tradedAt": "2026-12-28T15:52:24+09:00"
       },
       "consensus": {
         "amount": 575600,
@@ -2602,7 +2609,7 @@
         "2026-12-24": 575600
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4276.0,
         "actualPeriod": "2025-12",
         "forecast": 3925.0,
@@ -2675,6 +2682,18 @@
           "exDate": "2024-06-27",
           "lastBuyDate": "2024-06-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20240613800227": {
+          "receipt": "20240613800227",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240613800227",
+          "publishedOn": "2024-06-13",
+          "checkedOn": "2026-12-28",
+          "period": "중간(분기)",
+          "recordOnly": true,
+          "recordDate": "2024-06-30",
+          "exDate": "2024-06-27",
+          "lastBuyDate": "2024-06-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
       "shareholderNotices": [
@@ -2715,15 +2734,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000825",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 27750,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 27400,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 28550,
@@ -2745,7 +2764,7 @@
         "2026-12-21": 27200,
         "2026-12-22": 27600,
         "2026-12-23": 28350,
-        "2026-12-24": 27750
+        "2026-12-24": 27700
       },
       "annualOperatingProfit": null,
       "recordHistory": {
@@ -2791,6 +2810,13 @@
           "title": "기업가치제고계획(자율공시)              (고배당기업 표시를 위한 재공시)",
           "category": "배당정책 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326801690"
+        },
+        {
+          "receipt": "20260309800489",
+          "date": "20260309",
+          "title": "주식소각결정              ",
+          "category": "자사주 소각 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309800489"
         }
       ]
     },
@@ -2815,7 +2841,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000483",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261014800503",
@@ -2831,12 +2857,12 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 144500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 144400,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 131700,
@@ -3028,6 +3054,13 @@
           "title": "자기주식취득결과보고서",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260601001721"
+        },
+        {
+          "receipt": "20260304001442",
+          "date": "20260304",
+          "title": "주요사항보고서(자기주식취득결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260304001442"
         }
       ]
     },
@@ -3035,12 +3068,12 @@
       "code": "002960",
       "name": "한국쉘석유",
       "quote": {
-        "amount": 448000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 451000,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 417500,
@@ -3084,7 +3117,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000588",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250226800371": {
@@ -3114,6 +3147,18 @@
           "exDate": "2024-06-27",
           "lastBuyDate": "2024-06-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20240614800142": {
+          "receipt": "20240614800142",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240614800142",
+          "publishedOn": "2024-06-14",
+          "checkedOn": "2026-12-28",
+          "period": "중간(분기)",
+          "recordOnly": true,
+          "recordDate": "2024-06-30",
+          "exDate": "2024-06-27",
+          "lastBuyDate": "2024-06-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       }
     },
@@ -3138,11 +3183,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000062",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 127000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 127500,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 190000,
@@ -3197,7 +3242,7 @@
         "2026-12-24": 190000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2058.0,
         "actualPeriod": "2025-12",
         "forecast": 1215.0,
@@ -3256,15 +3301,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001178",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 17530,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 17670,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 17250,
@@ -3341,11 +3386,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001082",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 1092000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 1096000,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 1848750,
@@ -3400,7 +3445,7 @@
         "2026-12-24": 1848750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5242.0,
         "actualPeriod": "2025-12",
         "forecast": 7334.0,
@@ -3518,15 +3563,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001584",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 1011000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 980000,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 847000,
@@ -3615,11 +3660,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001125",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 29650,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 29450,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 40750,
@@ -3674,7 +3719,7 @@
         "2026-12-24": 40750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 11136.0,
         "actualPeriod": "2025-12",
         "forecast": 7493.0,
@@ -3747,11 +3792,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001025",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 108100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 106300,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 121750,
@@ -3806,7 +3851,7 @@
         "2026-12-24": 121750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 9122.0,
         "actualPeriod": "2025-12",
         "forecast": 14649.0,
@@ -3901,11 +3946,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000826",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 168600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 168800,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 225150,
@@ -3960,7 +4005,7 @@
         "2026-12-24": 225150
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 328.0,
         "actualPeriod": "2025-12",
         "forecast": 1436.0,
@@ -4019,11 +4064,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002211",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 33650,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 33250,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 50333,
@@ -4078,7 +4123,7 @@
         "2026-12-24": 50333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 744.0,
         "actualPeriod": "2025-12",
         "forecast": 1297.0,
@@ -4144,11 +4189,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001506",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
         "amount": 31550,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 42172,
@@ -4203,7 +4248,7 @@
         "2026-12-24": 42172
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2192.0,
         "actualPeriod": "2025-12",
         "forecast": 2855.0,
@@ -4269,7 +4314,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001039",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261110800287",
@@ -4285,8 +4330,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 288000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 277500,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 403667,
@@ -4341,7 +4386,7 @@
         "2026-12-24": 403667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4800.0,
         "actualPeriod": "2025-12",
         "forecast": 7594.0,
@@ -4458,11 +4503,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003892",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 347500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 361500,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 542727,
@@ -4517,7 +4562,7 @@
         "2026-12-24": 542727
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1839.0,
         "actualPeriod": "2025-12",
         "forecast": 2196.0,
@@ -4573,8 +4618,8 @@
       "code": "004800",
       "name": "효성",
       "quote": {
-        "amount": 157300,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 155300,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "targetHistory": {
         "2026-12-10": 171000,
@@ -4616,7 +4661,7 @@
         "2026-12-24": 157300
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3930.0,
         "actualPeriod": "2025-12",
         "forecast": 6465.0,
@@ -4641,7 +4686,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000976",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250227801014": {
@@ -4681,11 +4726,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001619",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 27100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 26500,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 33250,
@@ -4740,7 +4785,7 @@
         "2026-12-24": 33250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2394.0,
         "actualPeriod": "2025-12",
         "forecast": 3044.0,
@@ -4775,7 +4820,15 @@
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
-      "shareholderNotices": []
+      "shareholderNotices": [
+        {
+          "receipt": "20260309801548",
+          "date": "20260309",
+          "title": "주식소각결정              ",
+          "category": "자사주 소각 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309801548"
+        }
+      ]
     },
     {
       "code": "005300",
@@ -4798,11 +4851,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004566",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 103000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 103400,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 146250,
@@ -4857,7 +4910,7 @@
         "2026-12-24": 146250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1672.0,
         "actualPeriod": "2025-12",
         "forecast": 1823.0,
@@ -4923,7 +4976,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001394",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261029800269",
@@ -4939,8 +4992,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 326000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 311000,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 473333,
@@ -4995,7 +5048,7 @@
         "2026-12-24": 473333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 114679.0,
         "actualPeriod": "2025-12",
         "forecast": 104768.0,
@@ -5177,8 +5230,8 @@
       "code": "005440",
       "name": "현대지에프홀딩스",
       "quote": {
-        "amount": 13020,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 12760,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "targetHistory": {
         "2026-12-10": 18875,
@@ -5220,7 +5273,7 @@
         "2026-12-24": 13020
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2741.0,
         "actualPeriod": "2025-12",
         "forecast": 3168.0,
@@ -5253,7 +5306,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002527",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250214800330": {
@@ -5321,7 +5374,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004517",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261113801151",
@@ -5337,8 +5390,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 279000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 276000,
+        "tradedAt": "2026-12-28T15:52:25+09:00"
       },
       "consensus": {
         "amount": 457895,
@@ -5393,7 +5446,7 @@
         "2026-12-24": 457895
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 18271.0,
         "actualPeriod": "2025-12",
         "forecast": 30935.0,
@@ -5544,6 +5597,20 @@
           "exDate": "2024-06-27",
           "lastBuyDate": "2024-06-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20240514801059": {
+          "receipt": "20240514801059",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240514801059",
+          "publishedOn": "2024-05-14",
+          "checkedOn": "2026-12-28",
+          "period": "분기배당",
+          "dividendType": "현금배당",
+          "amount": 2500,
+          "recordDate": "2024-03-31",
+          "paymentDate": "2024-06-03",
+          "exDate": "2024-03-28",
+          "lastBuyDate": "2024-03-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
       "shareholderNotices": [
@@ -5584,11 +5651,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003904",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 175700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 177800,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 240500,
@@ -5703,11 +5770,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000781",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 52800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 51700,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 69857,
@@ -5762,7 +5829,7 @@
         "2026-12-24": 69857
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4071.0,
         "actualPeriod": "2025-12",
         "forecast": 4157.0,
@@ -5820,7 +5887,7 @@
         "source": "https://www.samsung.com/sec/ir/stock-information/shareholder-return/",
         "decisionSource": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/4083/",
         "tradingSource": "https://inews24.com/view/wnrd/2009806",
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "annual": {
         "history": [
@@ -5839,7 +5906,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002820",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "corpCode": "00126380",
       "decision": {
@@ -5856,8 +5923,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 183900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 179200,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 460000,
@@ -5912,7 +5979,7 @@
         "2026-12-24": 460000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 436011.0,
         "actualPeriod": "2025-12",
         "forecast": 3806449.0,
@@ -6088,6 +6155,13 @@
           "title": "주요사항보고서(자기주식취득결정)",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001062"
+        },
+        {
+          "receipt": "20260312000961",
+          "date": "20260312",
+          "title": "자기주식취득결과보고서",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000961"
         }
       ],
       "recordNotice": {
@@ -6095,7 +6169,7 @@
         "recordOnly": true,
         "recordDate": "2026-12-31",
         "publishedOn": "2026-12-07",
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "source": "https://www.samsung.com/sec/ir/reports-disclosures/notices/",
         "sourceLabel": "삼성전자 전자공고",
         "exDate": "2026-12-29",
@@ -6124,11 +6198,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313000771",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 25500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 25100,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 32912,
@@ -6183,7 +6257,7 @@
         "2026-12-24": 32912
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 14206.0,
         "actualPeriod": "2025-12",
         "forecast": 22450.0,
@@ -6241,7 +6315,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001195",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20260907800195",
@@ -6257,8 +6331,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 40150,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 40100,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 54000,
@@ -6313,7 +6387,7 @@
         "2026-12-24": 54000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5161.0,
         "actualPeriod": "2025-12",
         "forecast": 5604.0,
@@ -6380,8 +6454,8 @@
       "code": "006110",
       "name": "삼아알미늄",
       "quote": {
-        "amount": 56200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 57400,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "targetHistory": {
         "2026-12-10": 102000,
@@ -6423,7 +6497,7 @@
         "2026-12-24": 56200
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -176.0,
         "actualPeriod": "2025-12",
         "forecast": 107.0,
@@ -6448,7 +6522,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000860",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250204801133": {
@@ -6488,11 +6562,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001427",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 237500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 225500,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 333182,
@@ -6547,7 +6621,7 @@
         "2026-12-24": 333182
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 10526.0,
         "actualPeriod": "2025-12",
         "forecast": 20207.0,
@@ -6605,11 +6679,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001316",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 122700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 122800,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 186923,
@@ -6664,7 +6738,7 @@
         "2026-12-24": 186923
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 692.0,
         "actualPeriod": "2025-12",
         "forecast": 958.0,
@@ -6730,11 +6804,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002954",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 427000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 421000,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 761762,
@@ -6789,7 +6863,7 @@
         "2026-12-24": 761762
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -17224.0,
         "actualPeriod": "2025-12",
         "forecast": 6357.0,
@@ -6842,11 +6916,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515002972",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 26450,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 25250,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 35875,
@@ -6901,7 +6975,7 @@
         "2026-12-24": 35875
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 19151.0,
         "actualPeriod": "2025-12",
         "forecast": 36737.0,
@@ -6995,11 +7069,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004487",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 21200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 20900,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 33467,
@@ -7054,7 +7128,7 @@
         "2026-12-24": 33467
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2921.0,
         "actualPeriod": "2025-12",
         "forecast": 3762.0,
@@ -7112,15 +7186,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000621",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 318000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 316000,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 290500,
@@ -7212,11 +7286,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001285",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 49650,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 47900,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 64500,
@@ -7271,7 +7345,7 @@
         "2026-12-24": 64500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5279.0,
         "actualPeriod": "2025-12",
         "forecast": 6828.0,
@@ -7389,11 +7463,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000847",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 73800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 71400,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 133000,
@@ -7448,7 +7522,7 @@
         "2026-12-24": 133000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2047.0,
         "actualPeriod": "2025-12",
         "forecast": 3535.0,
@@ -7483,7 +7557,15 @@
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
-      "shareholderNotices": []
+      "shareholderNotices": [
+        {
+          "receipt": "20261224800864",
+          "date": "20261224",
+          "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+          "category": "배당정책 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800864"
+        }
+      ]
     },
     {
       "code": "008770",
@@ -7498,11 +7580,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004398",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 36200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 35250,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 56583,
@@ -7557,7 +7639,7 @@
         "2026-12-24": 56583
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 135.0,
         "actualPeriod": "2025-12",
         "forecast": 1838.0,
@@ -7587,15 +7669,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001158",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 59900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 59600,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 58300,
@@ -7620,7 +7702,7 @@
         "2026-12-24": 59900
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1387.0,
         "actualPeriod": "2025-12",
         "forecast": 1533.0,
@@ -7700,11 +7782,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310003071",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 932000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 913000,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 2094737,
@@ -7759,7 +7841,7 @@
         "2026-12-24": 2094737
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 9133.0,
         "actualPeriod": "2025-12",
         "forecast": 22717.0,
@@ -7812,11 +7894,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001637",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 57200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 57600,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 85750,
@@ -7871,7 +7953,7 @@
         "2026-12-24": 85750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -9.0,
         "actualPeriod": "2025-12",
         "forecast": 76.0,
@@ -7897,11 +7979,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001032",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 271500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 268000,
+        "tradedAt": "2026-12-28T15:52:26+09:00"
       },
       "consensus": {
         "amount": 437688,
@@ -7956,7 +8038,7 @@
         "2026-12-24": 437688
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 39045.0,
         "actualPeriod": "2025-12",
         "forecast": 60620.0,
@@ -8036,11 +8118,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000461",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 22350,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 22700,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 36500,
@@ -8095,7 +8177,7 @@
         "2026-12-24": 36500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -3648.0,
         "actualPeriod": "2025-12",
         "forecast": 5781.0,
@@ -8148,7 +8230,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001240",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261002800965",
@@ -8164,12 +8246,12 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 186500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 187000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 160800,
@@ -8325,11 +8407,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000617",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 183800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 198400,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 351818,
@@ -8384,7 +8466,7 @@
         "2026-12-24": 351818
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -576.0,
         "actualPeriod": "2025-12",
         "forecast": 2682.0,
@@ -8506,11 +8588,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001243",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 155800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 153000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 253895,
@@ -8565,7 +8647,7 @@
         "2026-12-24": 253895
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4264.0,
         "actualPeriod": "2025-12",
         "forecast": 7762.0,
@@ -8623,7 +8705,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813001726",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261104800481",
@@ -8638,8 +8720,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 980000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 985000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 1325714,
@@ -8694,7 +8776,7 @@
         "2026-12-24": 1325714
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 12319.0,
         "actualPeriod": "2025-12",
         "forecast": 17001.0,
@@ -8812,11 +8894,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001037",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 15900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 15210,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 27957,
@@ -8871,7 +8953,7 @@
         "2026-12-24": 27957
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 8622.0,
         "actualPeriod": "2025-12",
         "forecast": 13605.0,
@@ -8909,11 +8991,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000559",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 95200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 96100,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 179833,
@@ -8968,7 +9050,7 @@
         "2026-12-24": 179833
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2356.0,
         "actualPeriod": "2025-12",
         "forecast": 47766.0,
@@ -9065,11 +9147,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001270",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 370000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 347000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 703889,
@@ -9124,7 +9206,7 @@
         "2026-12-24": 703889
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 6650.0,
         "actualPeriod": "2025-12",
         "forecast": 8597.0,
@@ -9197,11 +9279,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001296",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 57900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 59500,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 75462,
@@ -9256,7 +9338,7 @@
         "2026-12-24": 75462
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -9431.0,
         "actualPeriod": "2025-12",
         "forecast": -2766.0,
@@ -9368,11 +9450,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001444",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 23850,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 23600,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 26167,
@@ -9427,7 +9509,7 @@
         "2026-12-24": 26167
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 14612.0,
         "actualPeriod": "2025-12",
         "forecast": 28494.0,
@@ -9485,11 +9567,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000785",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 55400,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 53800,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 74923,
@@ -9544,7 +9626,7 @@
         "2026-12-24": 74923
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2044.0,
         "actualPeriod": "2025-12",
         "forecast": 2104.0,
@@ -9610,11 +9692,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001268",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 104500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 110300,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 150818,
@@ -9669,7 +9751,7 @@
         "2026-12-24": 150818
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2718.0,
         "actualPeriod": "2025-12",
         "forecast": 4048.0,
@@ -9730,6 +9812,20 @@
           "title": "주식소각결정              ",
           "category": "자사주 소각 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260915800586"
+        },
+        {
+          "receipt": "20260311800919",
+          "date": "20260311",
+          "title": "주식소각결정              ",
+          "category": "자사주 소각 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311800919"
+        },
+        {
+          "receipt": "20260311003714",
+          "date": "20260311",
+          "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003714"
         }
       ],
       "recordNotice": {
@@ -9766,11 +9862,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260610000521",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 66200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 64800,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -9825,7 +9921,7 @@
         "2026-12-24": 100000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -3050.0,
         "actualPeriod": "2025-12",
         "forecast": -1087.0,
@@ -9855,11 +9951,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001878",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 461000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 450000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 586667,
@@ -9914,7 +10010,7 @@
         "2026-12-24": 586667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 33575.0,
         "actualPeriod": "2025-12",
         "forecast": 37331.0,
@@ -10034,11 +10130,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001112",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 735000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 731000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 1189000,
@@ -10093,7 +10189,7 @@
         "2026-12-24": 1189000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 30893.0,
         "actualPeriod": "2025-12",
         "forecast": 38639.0,
@@ -10160,11 +10256,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515003119",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 410500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 448000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 550000,
@@ -10219,7 +10315,7 @@
         "2026-12-24": 550000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -636.0,
         "actualPeriod": "2025-12",
         "forecast": 2888.0,
@@ -10249,11 +10345,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004583",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 99200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 98000,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 118333,
@@ -10308,7 +10404,7 @@
         "2026-12-24": 118333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2346.0,
         "actualPeriod": "2025-12",
         "forecast": 2049.0,
@@ -10388,11 +10484,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001424",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 182700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 181400,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 318571,
@@ -10447,7 +10543,7 @@
         "2026-12-24": 318571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1562.0,
         "actualPeriod": "2025-12",
         "forecast": 1706.0,
@@ -10534,15 +10630,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260514000698",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
         "amount": 21600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 20150,
@@ -10641,11 +10737,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000686",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 27350,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 27250,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 39056,
@@ -10700,7 +10796,7 @@
         "2026-12-24": 39056
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 134906.0,
         "actualPeriod": "2025-12",
         "forecast": 62689.0,
@@ -10766,11 +10862,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001379",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 81800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 80200,
+        "tradedAt": "2026-12-28T15:52:27+09:00"
       },
       "consensus": {
         "amount": 120471,
@@ -10825,7 +10921,7 @@
         "2026-12-24": 120471
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 13757.0,
         "actualPeriod": "2025-12",
         "forecast": 21164.0,
@@ -10891,7 +10987,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000532",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261029800802",
@@ -10907,8 +11003,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 76000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 73600,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 121385,
@@ -10963,7 +11059,7 @@
         "2026-12-24": 121385
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 10732.0,
         "actualPeriod": "2025-12",
         "forecast": 19197.0,
@@ -11114,7 +11210,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001372",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261113801223",
@@ -11130,8 +11226,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 69000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 68800,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 102500,
@@ -11186,7 +11282,7 @@
         "2026-12-24": 102500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2092.0,
         "actualPeriod": "2025-12",
         "forecast": 2265.0,
@@ -11343,7 +11439,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001272",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261001800104",
@@ -11359,8 +11455,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 13730,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 13320,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 24667,
@@ -11415,7 +11511,7 @@
         "2026-12-24": 24667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1310.0,
         "actualPeriod": "2025-12",
         "forecast": 1649.0,
@@ -11494,11 +11590,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002989",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 305500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 303500,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 301200,
@@ -11553,7 +11649,7 @@
         "2026-12-24": 301200
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 9571.0,
         "actualPeriod": "2025-12",
         "forecast": 8171.0,
@@ -11618,11 +11714,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000645",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 3860,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 3885,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 4759,
@@ -11677,7 +11773,7 @@
         "2026-12-24": 4759
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2704.0,
         "actualPeriod": "2025-12",
         "forecast": 4415.0,
@@ -11715,7 +11811,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000924",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261105800921",
@@ -11731,8 +11827,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 95500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 95000,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 140000,
@@ -11787,7 +11883,7 @@
         "2026-12-24": 140000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 8787.0,
         "actualPeriod": "2025-12",
         "forecast": 9957.0,
@@ -11911,11 +12007,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260417000431",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 24600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 23850,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 27000,
@@ -11970,7 +12066,7 @@
         "2026-12-24": 27000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 604.0,
         "actualPeriod": "2025-12",
         "forecast": 404.0,
@@ -12049,11 +12145,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001405",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 74600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 74000,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 126571,
@@ -12079,7 +12175,7 @@
         "2026-12-21": 71600,
         "2026-12-22": 74000,
         "2026-12-23": 75600,
-        "2026-12-24": 74600
+        "2026-12-24": 74500
       },
       "targetHistory": {
         "2026-11-23": 134538,
@@ -12108,7 +12204,7 @@
         "2026-12-24": 126571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5470.0,
         "actualPeriod": "2025-12",
         "forecast": 7426.0,
@@ -12200,11 +12296,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000761",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 18860,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 18610,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 26667,
@@ -12259,7 +12355,7 @@
         "2026-12-24": 26667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 36556.0,
         "actualPeriod": "2025-12",
         "forecast": 37203.0,
@@ -12338,15 +12434,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000207",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 25000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 24800,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 26200,
@@ -12445,11 +12541,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003927",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 70900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 69300,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 83182,
@@ -12504,7 +12600,7 @@
         "2026-12-24": 83182
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 7921.0,
         "actualPeriod": "2025-12",
         "forecast": 13940.0,
@@ -12577,11 +12673,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000856",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 321000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 313000,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 479286,
@@ -12636,7 +12732,7 @@
         "2026-12-24": 479286
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 32927.0,
         "actualPeriod": "2025-12",
         "forecast": 40017.0,
@@ -12694,11 +12790,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001097",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 5350,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 5270,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 8623,
@@ -12753,7 +12849,7 @@
         "2026-12-24": 8623
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4919.0,
         "actualPeriod": "2025-12",
         "forecast": 7249.0,
@@ -12820,11 +12916,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004049",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 44500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 44400,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 56500,
@@ -12879,7 +12975,7 @@
         "2026-12-24": 56500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 8537.0,
         "actualPeriod": "2025-12",
         "forecast": 7668.0,
@@ -12937,11 +13033,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002959",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 19460,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 19230,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 23318,
@@ -12996,7 +13092,7 @@
         "2026-12-24": 23318
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3369.0,
         "actualPeriod": "2025-12",
         "forecast": 2858.0,
@@ -13097,7 +13193,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001553",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261013800366",
@@ -13113,8 +13209,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 47600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 47350,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 73850,
@@ -13169,7 +13265,7 @@
         "2026-12-24": 73850
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 24691.0,
         "actualPeriod": "2025-12",
         "forecast": 20392.0,
@@ -13333,6 +13429,18 @@
           "exDate": "2024-06-27",
           "lastBuyDate": "2024-06-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20240612800380": {
+          "receipt": "20240612800380",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240612800380",
+          "publishedOn": "2024-06-12",
+          "checkedOn": "2026-12-28",
+          "period": "중간(분기)",
+          "recordOnly": true,
+          "recordDate": "2024-06-30",
+          "exDate": "2024-06-27",
+          "lastBuyDate": "2024-06-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
       "shareholderNotices": [
@@ -13370,8 +13478,8 @@
       "code": "031210",
       "name": "서울보증보험",
       "quote": {
-        "amount": 37800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 37900,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "targetHistory": {
         "2026-12-10": 56000,
@@ -13413,7 +13521,7 @@
         "2026-12-24": 37800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3757.0,
         "actualPeriod": "2025-12",
         "forecast": 3330.0,
@@ -13446,7 +13554,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000639",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20261103800241": {
@@ -13510,11 +13618,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313000442",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 15000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 14990,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 20350,
@@ -13569,7 +13677,7 @@
         "2026-12-24": 20350
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 8921.0,
         "actualPeriod": "2025-12",
         "forecast": 11496.0,
@@ -13708,11 +13816,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331004244",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 278500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 274500,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 353923,
@@ -13767,7 +13875,7 @@
         "2026-12-24": 353923
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 25805.0,
         "actualPeriod": "2025-12",
         "forecast": 49880.0,
@@ -13833,11 +13941,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001422",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 159500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 159200,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 247600,
@@ -13892,7 +14000,7 @@
         "2026-12-24": 247600
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 13437.0,
         "actualPeriod": "2025-12",
         "forecast": 15119.0,
@@ -13965,6 +14073,18 @@
           "exDate": "2024-06-27",
           "lastBuyDate": "2024-06-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20240614800259": {
+          "receipt": "20240614800259",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240614800259",
+          "publishedOn": "2024-06-14",
+          "checkedOn": "2026-12-28",
+          "period": "중간(분기)",
+          "recordOnly": true,
+          "recordDate": "2024-06-30",
+          "exDate": "2024-06-27",
+          "lastBuyDate": "2024-06-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
       "shareholderNotices": [
@@ -14013,11 +14133,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001246",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 55000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 53300,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 98733,
@@ -14072,7 +14192,7 @@
         "2026-12-24": 98733
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 7627.0,
         "actualPeriod": "2025-12",
         "forecast": 11242.0,
@@ -14104,11 +14224,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003822",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 7040,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 6890,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 11200,
@@ -14163,7 +14283,7 @@
         "2026-12-24": 11200
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5170.0,
         "actualPeriod": "2025-12",
         "forecast": 5607.0,
@@ -14193,11 +14313,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001270",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 9000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 8830,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 15429,
@@ -14252,7 +14372,7 @@
         "2026-12-24": 15429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1558.0,
         "actualPeriod": "2025-12",
         "forecast": 1663.0,
@@ -14318,11 +14438,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001157",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 533000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 508000,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 712500,
@@ -14377,7 +14497,7 @@
         "2026-12-24": 712500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 18185.0,
         "actualPeriod": "2025-12",
         "forecast": 151108.0,
@@ -14502,11 +14622,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000917",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 13590,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 13400,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 18250,
@@ -14561,7 +14681,7 @@
         "2026-12-24": 18250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2353.0,
         "actualPeriod": "2025-12",
         "forecast": 2021.0,
@@ -14641,11 +14761,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001021",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 158800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 154700,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 288238,
@@ -14700,7 +14820,7 @@
         "2026-12-24": 288238
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 22081.0,
         "actualPeriod": "2025-12",
         "forecast": 20002.0,
@@ -14766,11 +14886,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001423",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 30850,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 30750,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 43421,
@@ -14825,7 +14945,7 @@
         "2026-12-24": 43421
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 7320.0,
         "actualPeriod": "2025-12",
         "forecast": 9861.0,
@@ -14908,11 +15028,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001058",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 37550,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 37050,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 50000,
@@ -14967,7 +15087,7 @@
         "2026-12-24": 50000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 21012.0,
         "actualPeriod": "2025-12",
         "forecast": 28617.0,
@@ -15025,11 +15145,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001448",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 183600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 183300,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 321750,
@@ -15084,7 +15204,7 @@
         "2026-12-24": 321750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 161.0,
         "actualPeriod": "2025-12",
         "forecast": 5651.0,
@@ -15142,11 +15262,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000482",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 256500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 249500,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 331118,
@@ -15201,7 +15321,7 @@
         "2026-12-24": 331118
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 14882.0,
         "actualPeriod": "2025-12",
         "forecast": 21182.0,
@@ -15310,11 +15430,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000644",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 52100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 50200,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 92826,
@@ -15369,7 +15489,7 @@
         "2026-12-24": 92826
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 11676.0,
         "actualPeriod": "2025-12",
         "forecast": 20745.0,
@@ -15411,6 +15531,13 @@
           "title": "자기주식취득결과보고서",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260407002509"
+        },
+        {
+          "receipt": "20260305000671",
+          "date": "20260305",
+          "title": "[기재정정]주요사항보고서(자기주식취득결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260305000671"
         }
       ]
     },
@@ -15435,11 +15562,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001230",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 164600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 157800,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 240000,
@@ -15494,7 +15621,7 @@
         "2026-12-24": 240000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2514.0,
         "actualPeriod": "2025-12",
         "forecast": 3191.0,
@@ -15547,11 +15674,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001029",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 11930,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 11320,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 17695,
@@ -15606,7 +15733,7 @@
         "2026-12-24": 17695
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -8154.0,
         "actualPeriod": "2025-12",
         "forecast": 8469.0,
@@ -15620,6 +15747,13 @@
           "title": "주식소각결정              ",
           "category": "자사주 소각 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800468"
+        },
+        {
+          "receipt": "20260304801486",
+          "date": "20260304",
+          "title": "주식소각결정              ",
+          "category": "자사주 소각 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260304801486"
         }
       ]
     },
@@ -15644,11 +15778,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001494",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
         "amount": 53400,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 88267,
@@ -15703,7 +15837,7 @@
         "2026-12-24": 88267
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 11653.0,
         "actualPeriod": "2025-12",
         "forecast": 14723.0,
@@ -15787,11 +15921,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001461",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 108300,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 106000,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 157000,
@@ -15846,7 +15980,7 @@
         "2026-12-24": 157000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2692.0,
         "actualPeriod": "2025-12",
         "forecast": 3352.0,
@@ -15912,11 +16046,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000091",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 37600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 37450,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 51083,
@@ -15971,7 +16105,7 @@
         "2026-12-24": 51083
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1401.0,
         "actualPeriod": "2025-12",
         "forecast": 1365.0,
@@ -16037,11 +16171,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000985",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 236500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 233500,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 298889,
@@ -16096,7 +16230,7 @@
         "2026-12-24": 298889
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1707.0,
         "actualPeriod": "2025-12",
         "forecast": 3026.0,
@@ -16188,11 +16322,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001195",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 262000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 266500,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 346583,
@@ -16247,7 +16381,7 @@
         "2026-12-24": 346583
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 11809.0,
         "actualPeriod": "2025-12",
         "forecast": 13895.0,
@@ -16334,11 +16468,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001003",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 82400,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 80400,
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 130727,
@@ -16393,7 +16527,7 @@
         "2026-12-24": 130727
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 355.0,
         "actualPeriod": "2025-12",
         "forecast": 554.0,
@@ -16459,7 +16593,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000218",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261027800250",
@@ -16476,7 +16610,7 @@
       },
       "quote": {
         "amount": 85900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "tradedAt": "2026-12-28T15:52:28+09:00"
       },
       "consensus": {
         "amount": 133550,
@@ -16531,7 +16665,7 @@
         "2026-12-24": 133550
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 70234.0,
         "actualPeriod": "2025-12",
         "forecast": 77540.0,
@@ -16753,11 +16887,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260403003697",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 136400,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 132900,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 256333,
@@ -16812,7 +16946,7 @@
         "2026-12-24": 256333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1786.0,
         "actualPeriod": "2025-12",
         "forecast": 2402.0,
@@ -16894,11 +17028,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001275",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 73000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 71000,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 150410,
@@ -16953,7 +17087,7 @@
         "2026-12-24": 150410
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 10056.0,
         "actualPeriod": "2025-12",
         "forecast": 9818.0,
@@ -17026,11 +17160,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000832",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 104700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 106100,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 101692,
@@ -17085,7 +17219,7 @@
         "2026-12-24": 101692
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5518.0,
         "actualPeriod": "2025-12",
         "forecast": 5884.0,
@@ -17177,11 +17311,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000276",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 177600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 169900,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 244167,
@@ -17236,7 +17370,7 @@
         "2026-12-24": 244167
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 24784.0,
         "actualPeriod": "2025-12",
         "forecast": 42038.0,
@@ -17336,11 +17470,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000818",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 67000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 66800,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 159438,
@@ -17395,7 +17529,7 @@
         "2026-12-24": 159438
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -1569.0,
         "actualPeriod": "2025-12",
         "forecast": 916.0,
@@ -17425,11 +17559,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001415",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 212000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 221500,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 296316,
@@ -17484,7 +17618,7 @@
         "2026-12-24": 296316
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 11685.0,
         "actualPeriod": "2025-12",
         "forecast": 19010.0,
@@ -17653,11 +17787,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001528",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 99500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 99900,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 168000,
@@ -17712,7 +17846,7 @@
         "2026-12-24": 168000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1968.0,
         "actualPeriod": "2025-12",
         "forecast": 1918.0,
@@ -17770,11 +17904,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001314",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 81700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 79800,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 126647,
@@ -17829,7 +17963,7 @@
         "2026-12-24": 126647
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3779.0,
         "actualPeriod": "2025-12",
         "forecast": 4143.0,
@@ -17928,11 +18062,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001006",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 150600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 146400,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 228625,
@@ -17987,7 +18121,7 @@
         "2026-12-24": 228625
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 23453.0,
         "actualPeriod": "2025-12",
         "forecast": 31274.0,
@@ -18040,11 +18174,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001327",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 39650,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 37400,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 81778,
@@ -18099,7 +18233,7 @@
         "2026-12-24": 81778
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 759.0,
         "actualPeriod": "2025-12",
         "forecast": 1665.0,
@@ -18116,11 +18250,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000836",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 5220,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 5210,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 7611,
@@ -18175,7 +18309,7 @@
         "2026-12-24": 7611
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5759.0,
         "actualPeriod": "2025-12",
         "forecast": 5747.0,
@@ -18205,11 +18339,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000836",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 72500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 70700,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 109667,
@@ -18264,7 +18398,7 @@
         "2026-12-24": 109667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 29361.0,
         "actualPeriod": "2025-12",
         "forecast": 55053.0,
@@ -18337,11 +18471,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001211",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 429500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 427500,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 654000,
@@ -18396,7 +18530,7 @@
         "2026-12-24": 654000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3194.0,
         "actualPeriod": "2025-12",
         "forecast": 3982.0,
@@ -18454,7 +18588,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000916",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261014800392",
@@ -18470,8 +18604,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 31850,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 31300,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 53571,
@@ -18526,7 +18660,7 @@
         "2026-12-24": 53571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4748.0,
         "actualPeriod": "2025-12",
         "forecast": 5927.0,
@@ -18681,6 +18815,13 @@
           "title": "주요사항보고서(자기주식취득결정)",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330001327"
+        },
+        {
+          "receipt": "20260313001241",
+          "date": "20260313",
+          "title": "자기주식취득결과보고서",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001241"
         }
       ]
     },
@@ -18692,11 +18833,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000939",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 29700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 28900,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 63318,
@@ -18751,7 +18892,7 @@
         "2026-12-24": 63318
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1301.0,
         "actualPeriod": "2025-12",
         "forecast": 1981.0,
@@ -18810,11 +18951,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001205",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 234500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 223000,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 308278,
@@ -18869,7 +19010,7 @@
         "2026-12-24": 308278
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 20730.0,
         "actualPeriod": "2025-12",
         "forecast": 21379.0,
@@ -18935,7 +19076,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814004019",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261023800567",
@@ -18951,8 +19092,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 113900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 112900,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 166333,
@@ -19007,7 +19148,7 @@
         "2026-12-24": 166333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 53509.0,
         "actualPeriod": "2025-12",
         "forecast": 59116.0,
@@ -19275,11 +19416,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003585",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 4100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 4080,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 5620,
@@ -19334,7 +19475,7 @@
         "2026-12-24": 5620
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 11473.0,
         "actualPeriod": "2025-12",
         "forecast": 11590.0,
@@ -19364,11 +19505,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000785",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 134800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 132800,
+        "tradedAt": "2026-12-28T15:52:29+09:00"
       },
       "consensus": {
         "amount": 184227,
@@ -19423,7 +19564,7 @@
         "2026-12-24": 184227
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3358.0,
         "actualPeriod": "2025-12",
         "forecast": 4862.0,
@@ -19479,6 +19620,13 @@
           "title": "자기주식취득결과보고서",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330001501"
+        },
+        {
+          "receipt": "20260309001389",
+          "date": "20260309",
+          "title": "주요사항보고서(자기주식취득결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001389"
         }
       ]
     },
@@ -19490,11 +19638,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001491",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 8590,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 8490,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 15000,
@@ -19549,7 +19697,7 @@
         "2026-12-24": 15000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 254.0,
         "actualPeriod": "2025-12",
         "forecast": 916.0,
@@ -19571,11 +19719,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000827",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 92500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 91800,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 197700,
@@ -19630,7 +19778,7 @@
         "2026-12-24": 197700
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4487.0,
         "actualPeriod": "2025-12",
         "forecast": 116904.0,
@@ -19675,7 +19823,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001116",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261109800711",
@@ -19691,8 +19839,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 185800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 185000,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 272692,
@@ -19747,7 +19895,7 @@
         "2026-12-24": 272692
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 12336.0,
         "actualPeriod": "2025-12",
         "forecast": 11456.0,
@@ -19910,6 +20058,32 @@
           "exDate": "2024-06-27",
           "lastBuyDate": "2024-06-26",
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20240513800550": {
+          "receipt": "20240513800550",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240513800550",
+          "publishedOn": "2024-05-13",
+          "checkedOn": "2026-12-28",
+          "period": "중간(분기)",
+          "recordOnly": true,
+          "recordDate": "2024-06-30",
+          "exDate": "2024-06-27",
+          "lastBuyDate": "2024-06-26",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
+        },
+        "20240513800537": {
+          "receipt": "20240513800537",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240513800537",
+          "publishedOn": "2024-05-13",
+          "checkedOn": "2026-12-28",
+          "period": "분기배당",
+          "dividendType": "현금배당",
+          "amount": 1000,
+          "recordDate": "2024-03-31",
+          "paymentDate": null,
+          "exDate": "2024-03-28",
+          "lastBuyDate": "2024-03-27",
+          "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
       "shareholderNotices": []
@@ -19935,11 +20109,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001327",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 55100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 54300,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 85323,
@@ -19994,7 +20168,7 @@
         "2026-12-24": 85323
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2974.0,
         "actualPeriod": "2025-12",
         "forecast": 3799.0,
@@ -20043,8 +20217,8 @@
       "code": "103590",
       "name": "일진전기",
       "quote": {
-        "amount": 62600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 62000,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "targetHistory": {
         "2026-12-10": 112600,
@@ -20086,7 +20260,7 @@
         "2026-12-24": 62600
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1512.0,
         "actualPeriod": "2025-12",
         "forecast": 2575.0,
@@ -20111,7 +20285,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004216",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250305800133": {
@@ -20151,7 +20325,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260619000667",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261029800391",
@@ -20167,8 +20341,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 143700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 143300,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 219380,
@@ -20223,7 +20397,7 @@
         "2026-12-24": 219380
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 85177.0,
         "actualPeriod": "2025-12",
         "forecast": 92599.0,
@@ -20478,11 +20652,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001279",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 73000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 70900,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 100000,
@@ -20537,7 +20711,7 @@
         "2026-12-24": 100000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5144.0,
         "actualPeriod": "2025-12",
         "forecast": 6123.0,
@@ -20636,11 +20810,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001110",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 42950,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 43250,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 74000,
@@ -20695,7 +20869,7 @@
         "2026-12-24": 74000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3203.0,
         "actualPeriod": "2025-12",
         "forecast": 3083.0,
@@ -20768,11 +20942,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331001900",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 37500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 36500,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 68800,
@@ -20827,7 +21001,7 @@
         "2026-12-24": 68800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1089.0,
         "actualPeriod": "2025-12",
         "forecast": 2453.0,
@@ -20923,11 +21097,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001130",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 443000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 446500,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 677647,
@@ -20982,7 +21156,7 @@
         "2026-12-24": 677647
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2578.0,
         "actualPeriod": "2025-12",
         "forecast": 4986.0,
@@ -21058,15 +21232,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001064",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 6340,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 6260,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 7360,
@@ -21127,6 +21301,13 @@
           "title": "[기재정정]주요사항보고서(자기주식취득결정)",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158"
+        },
+        {
+          "receipt": "20260310800902",
+          "date": "20260310",
+          "title": "주식소각결정              ",
+          "category": "자사주 소각 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310800902"
         }
       ]
     },
@@ -21147,11 +21328,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331004202",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 133500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 134000,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 153000,
@@ -21206,7 +21387,7 @@
         "2026-12-24": 153000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 28727.0,
         "actualPeriod": "2025-12",
         "forecast": 27642.0,
@@ -21287,7 +21468,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001147",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261110800452",
@@ -21303,8 +21484,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 13920,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 13700,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 18767,
@@ -21359,7 +21540,7 @@
         "2026-12-24": 18767
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 9027.0,
         "actualPeriod": "2025-12",
         "forecast": 9194.0,
@@ -21562,11 +21743,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515000720",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 16350,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 16100,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 23067,
@@ -21621,7 +21802,7 @@
         "2026-12-24": 23067
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5832.0,
         "actualPeriod": "2025-12",
         "forecast": 5960.0,
@@ -21729,11 +21910,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001024",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 72100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 72000,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 83273,
@@ -21788,7 +21969,7 @@
         "2026-12-24": 83273
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3225.0,
         "actualPeriod": "2025-12",
         "forecast": 2233.0,
@@ -21861,11 +22042,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000959",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 65200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 65100,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 85867,
@@ -21920,7 +22101,7 @@
         "2026-12-24": 85867
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 18411.0,
         "actualPeriod": "2025-12",
         "forecast": 22371.0,
@@ -22012,11 +22193,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001196",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 129600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 124100,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 165762,
@@ -22071,7 +22252,7 @@
         "2026-12-24": 165762
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2396.0,
         "actualPeriod": "2025-12",
         "forecast": 3414.0,
@@ -22137,7 +22318,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001225",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261027800427",
@@ -22153,8 +22334,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 24250,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 23800,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 37100,
@@ -22209,7 +22390,7 @@
         "2026-12-24": 37100
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 9523.0,
         "actualPeriod": "2025-12",
         "forecast": 10177.0,
@@ -22398,8 +22579,8 @@
       "code": "178920",
       "name": "PI첨단소재",
       "quote": {
-        "amount": 14740,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 14470,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "targetHistory": {
         "2026-12-10": 23667,
@@ -22441,7 +22622,7 @@
         "2026-12-24": 14740
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 430.0,
         "actualPeriod": "2025-12",
         "forecast": 606.0,
@@ -22462,7 +22643,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000098",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250321800299": {
@@ -22502,15 +22683,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001143",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 171000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 161100,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 253000,
@@ -22595,11 +22776,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001376",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 64100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 64000,
+        "tradedAt": "2026-12-28T15:52:30+09:00"
       },
       "consensus": {
         "amount": 84800,
@@ -22625,7 +22806,7 @@
         "2026-12-21": 64200,
         "2026-12-22": 64100,
         "2026-12-23": 64300,
-        "2026-12-24": 64100
+        "2026-12-24": 64300
       },
       "targetHistory": {
         "2026-11-23": 95250,
@@ -22654,7 +22835,7 @@
         "2026-12-24": 84800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 806.0,
         "actualPeriod": "2025-12",
         "forecast": 780.0,
@@ -22712,11 +22893,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260724000595",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
         "amount": 62100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 81400,
@@ -22771,7 +22952,7 @@
         "2026-12-24": 81400
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2321.0,
         "actualPeriod": "2025-12",
         "forecast": 2705.0,
@@ -22829,11 +23010,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000694",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 343500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 333000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 393238,
@@ -22888,7 +23069,7 @@
         "2026-12-24": 393238
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1958.0,
         "actualPeriod": "2025-12",
         "forecast": 2865.0,
@@ -22954,11 +23135,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000883",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 46050,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 45850,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 52667,
@@ -23013,7 +23194,7 @@
         "2026-12-24": 52667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3571.0,
         "actualPeriod": "2025-12",
         "forecast": 3378.0,
@@ -23066,11 +23247,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001658",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 1426000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 1460000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 1944444,
@@ -23125,7 +23306,7 @@
         "2026-12-24": 1944444
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 20692.0,
         "actualPeriod": "2025-12",
         "forecast": 24517.0,
@@ -23155,7 +23336,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001265",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261029800698",
@@ -23170,8 +23351,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 48600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 48300,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 78429,
@@ -23226,7 +23407,7 @@
         "2026-12-24": 78429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 6861.0,
         "actualPeriod": "2025-12",
         "forecast": 8248.0,
@@ -23393,11 +23574,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001170",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 31750,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 31800,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 45722,
@@ -23452,7 +23633,7 @@
         "2026-12-24": 45722
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3525.0,
         "actualPeriod": "2025-12",
         "forecast": 2540.0,
@@ -23524,11 +23705,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515002689",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 197200,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 199000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 301905,
@@ -23583,7 +23764,7 @@
         "2026-12-24": 301905
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 10544.0,
         "actualPeriod": "2025-12",
         "forecast": 13219.0,
@@ -23691,7 +23872,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000872",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261027800433",
@@ -23707,8 +23888,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 155500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 152000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 230200,
@@ -23763,7 +23944,7 @@
         "2026-12-24": 230200
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 60996.0,
         "actualPeriod": "2025-12",
         "forecast": 128492.0,
@@ -23939,7 +24120,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000940",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261027800232",
@@ -23954,8 +24135,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 551000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 540000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 831158,
@@ -24010,7 +24191,7 @@
         "2026-12-24": 831158
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 9953.0,
         "actualPeriod": "2025-12",
         "forecast": 11711.0,
@@ -24146,11 +24327,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000456",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 88800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 84800,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 144000,
@@ -24205,7 +24386,7 @@
         "2026-12-24": 144000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1709.0,
         "actualPeriod": "2025-12",
         "forecast": 7316.0,
@@ -24285,15 +24466,15 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003661",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 138400,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 134100,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 128800,
@@ -24463,11 +24644,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001320",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 117000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 117500,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 173818,
@@ -24522,7 +24703,7 @@
         "2026-12-24": 173818
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 5583.0,
         "actualPeriod": "2025-12",
         "forecast": 6227.0,
@@ -24608,11 +24789,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260513000644",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 71000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 70200,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 95600,
@@ -24667,7 +24848,7 @@
         "2026-12-24": 95600
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1199.0,
         "actualPeriod": "2025-12",
         "forecast": 3237.0,
@@ -24725,11 +24906,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001257",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 284500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 282500,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 457708,
@@ -24784,7 +24965,7 @@
         "2026-12-24": 457708
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3655.0,
         "actualPeriod": "2025-12",
         "forecast": 7225.0,
@@ -24854,11 +25035,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000907",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 141100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 137600,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 178333,
@@ -24913,7 +25094,7 @@
         "2026-12-24": 178333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1095.0,
         "actualPeriod": "2025-12",
         "forecast": 2216.0,
@@ -24979,11 +25160,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000829",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 138800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 139500,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 188412,
@@ -25038,7 +25219,7 @@
         "2026-12-24": 188412
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2539.0,
         "actualPeriod": "2025-12",
         "forecast": 2969.0,
@@ -25104,11 +25285,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000495",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 45400,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 44500,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 64000,
@@ -25163,7 +25344,7 @@
         "2026-12-24": 64000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -2.0,
         "actualPeriod": "2025-12",
         "forecast": 387.0,
@@ -25281,11 +25462,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004548",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 280000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 285000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 428000,
@@ -25340,7 +25521,7 @@
         "2026-12-24": 428000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2515.0,
         "actualPeriod": "2025-12",
         "forecast": 5041.0,
@@ -25398,11 +25579,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001004",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 2193000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 2158000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 3370588,
@@ -25457,7 +25638,7 @@
         "2026-12-24": 3370588
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 7470.0,
         "actualPeriod": "2025-12",
         "forecast": 10600.0,
@@ -25515,11 +25696,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001146",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 192700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 190000,
+        "tradedAt": "2026-12-28T15:52:31+09:00"
       },
       "consensus": {
         "amount": 219375,
@@ -25574,7 +25755,7 @@
         "2026-12-24": 219375
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1574.0,
         "actualPeriod": "2025-12",
         "forecast": 2198.0,
@@ -25632,11 +25813,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000863",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 15830,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 15680,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 19000,
@@ -25685,7 +25866,7 @@
         "2026-12-24": 19000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1327.0,
         "actualPeriod": "2025-12",
         "forecast": 1193.0,
@@ -25730,11 +25911,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313000936",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 37050,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 37250,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 48000,
@@ -25789,7 +25970,7 @@
         "2026-12-24": 48000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -1235.0,
         "actualPeriod": "2025-12",
         "forecast": -1321.0,
@@ -25834,11 +26015,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001324",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 498500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 480500,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 478125,
@@ -25893,7 +26074,7 @@
         "2026-12-24": 478125
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2553.0,
         "actualPeriod": "2025-12",
         "forecast": 2787.0,
@@ -25959,7 +26140,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001235",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261023800653",
@@ -25975,8 +26156,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 30150,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 30200,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 43524,
@@ -26031,7 +26212,7 @@
         "2026-12-24": 43524
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 36748.0,
         "actualPeriod": "2025-12",
         "forecast": 43787.0,
@@ -26245,11 +26426,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000884",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 21800,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 21700,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 27636,
@@ -26304,7 +26485,7 @@
         "2026-12-24": 27636
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 6494.0,
         "actualPeriod": "2025-12",
         "forecast": 7279.0,
@@ -26364,11 +26545,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000773",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 85500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 87600,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 141875,
@@ -26423,7 +26604,7 @@
         "2026-12-24": 141875
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 2039.0,
         "actualPeriod": "2025-12",
         "forecast": 3650.0,
@@ -26449,11 +26630,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000859",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 277500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 272000,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 562522,
@@ -26508,7 +26689,7 @@
         "2026-12-24": 562522
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 20375.0,
         "actualPeriod": "2025-12",
         "forecast": 38605.0,
@@ -26575,8 +26756,8 @@
       "code": "336260",
       "name": "두산퓨얼셀",
       "quote": {
-        "amount": 28500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 27950,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "targetHistory": {
         "2026-12-10": 52714,
@@ -26618,7 +26799,7 @@
         "2026-12-24": 28500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -1057.0,
         "actualPeriod": "2025-12",
         "forecast": -787.0,
@@ -26638,7 +26819,7 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001264",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {}
     },
@@ -26663,11 +26844,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000802",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 176600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 173400,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 265250,
@@ -26722,7 +26903,7 @@
         "2026-12-24": 265250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 493.0,
         "actualPeriod": "2025-12",
         "forecast": 3025.0,
@@ -26771,8 +26952,8 @@
       "code": "353200",
       "name": "대덕전자",
       "quote": {
-        "amount": 79100,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 77500,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "targetHistory": {
         "2026-12-10": 167500,
@@ -26814,7 +26995,7 @@
         "2026-12-24": 79100
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 491.0,
         "actualPeriod": "2025-12",
         "forecast": 2950.0,
@@ -26847,7 +27028,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001514",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-28"
       },
       "recordHistory": {
         "20250220800556": {
@@ -26874,11 +27055,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000217",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 338000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 339500,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 507571,
@@ -26933,7 +27114,7 @@
         "2026-12-24": 507571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 13461.0,
         "actualPeriod": "2025-12",
         "forecast": 10766.0,
@@ -26963,11 +27144,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003447",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 51600,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 49850,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 81727,
@@ -27022,7 +27203,7 @@
         "2026-12-24": 81727
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3870.0,
         "actualPeriod": "2025-12",
         "forecast": 5444.0,
@@ -27059,6 +27240,13 @@
       },
       "shareholderNotices": [
         {
+          "receipt": "20261224000538",
+          "date": "20261224",
+          "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000538"
+        },
+        {
           "receipt": "20260730000315",
           "date": "20260730",
           "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
@@ -27075,11 +27263,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 32900,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 32100,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 50000,
@@ -27134,7 +27322,7 @@
         "2026-12-24": 50000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 504.0,
         "actualPeriod": "2025-12",
         "forecast": 1495.0,
@@ -27164,11 +27352,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001512",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 61500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 59800,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 90875,
@@ -27223,7 +27411,7 @@
         "2026-12-24": 90875
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 4686.0,
         "actualPeriod": "2025-12",
         "forecast": 4768.0,
@@ -27283,11 +27471,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000830",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 712000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 690000,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 1325000,
@@ -27342,7 +27530,7 @@
         "2026-12-24": 1325000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 87974.0,
         "actualPeriod": "2025-12",
         "forecast": 499336.0,
@@ -27415,7 +27603,7 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001512",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "decision": {
         "receipt": "20261026800310",
@@ -27431,8 +27619,8 @@
         "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
       },
       "quote": {
-        "amount": 205000,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 207000,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 290071,
@@ -27487,7 +27675,7 @@
         "2026-12-24": 290071
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 3501.0,
         "actualPeriod": "2025-12",
         "forecast": 3959.0,
@@ -27637,15 +27825,15 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000475",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 29500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 29650,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 27950,
@@ -27695,11 +27883,11 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001562",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 57500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 57100,
+        "tradedAt": "2026-12-28T15:30:00+09:00"
       },
       "consensus": {
         "amount": 65333,
@@ -27754,7 +27942,7 @@
         "2026-12-24": 65333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": -595.0,
         "actualPeriod": "2025-12",
         "forecast": -536.0,
@@ -27771,15 +27959,15 @@
         "history": [],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001027",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 84500,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 84800,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-28"
       },
       "dailyCloses": {
         "2026-11-27": 86600,
@@ -27804,7 +27992,7 @@
         "2026-12-24": 84500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 16.0,
         "actualPeriod": "2025-12",
         "forecast": 278.0,
@@ -27834,11 +28022,11 @@
         ],
         "reportYear": 2025,
         "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260407001978",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-28"
       },
       "quote": {
-        "amount": 126700,
-        "tradedAt": "2026-12-24T20:00:00+09:00"
+        "amount": 123000,
+        "tradedAt": "2026-12-28T15:52:32+09:00"
       },
       "consensus": {
         "amount": 226111,
@@ -27893,7 +28081,7 @@
         "2026-12-24": 226111
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-25",
+        "checkedOn": "2026-12-28",
         "actual": 1015.0,
         "actualPeriod": "2025-12",
         "forecast": 1654.0,
@@ -27980,31 +28168,31 @@
       ]
     }
   ],
-  "membershipDate": "2026-12-24",
-  "updatedAt": "2026-12-25T15:24:07+09:00",
-  "noticesThrough": "2026-12-24",
+  "membershipDate": "2026-12-28",
+  "updatedAt": "2026-12-28T15:57:44+09:00",
+  "noticesThrough": "2026-12-28",
   "collectionStatus": {
-    "checkedAt": "2026-12-25T15:24:07+09:00",
+    "checkedAt": "2026-12-28T15:57:44+09:00",
     "market": true,
     "publicIR": true,
-    "dart": "failed",
+    "dart": "updated",
     "quotes": 200,
     "targets": 184,
-    "noticesThrough": "2026-12-24",
+    "noticesThrough": "2026-12-28",
     "pendingDividendCompanies": 0,
     "pendingDividendReceipts": 0,
     "membershipSource": "https://new.real.download.dws.co.kr/common/master/kospi_code.mst.zip",
-    "membershipSourceDate": "2026-12-24",
+    "membershipSourceDate": "2026-12-28",
     "membershipVerifiedByKRX": false,
     "membershipCount": 200
   },
-  "expandedNoticesThrough": "2026-12-24",
-  "historyNoticesThrough": "2026-12-24",
-  "historyBackfillCursor": "2024-06-17",
+  "expandedNoticesThrough": "2026-12-28",
+  "historyNoticesThrough": "2026-12-28",
+  "historyBackfillCursor": "2024-05-03",
   "historyBackfillComplete": false,
-  "shareholderNoticesThrough": "2026-12-24",
-  "shareholderNoticesStatus": "failed",
-  "shareholderBackfillCursor": "2026-03-16",
+  "shareholderNoticesThrough": "2026-12-28",
+  "shareholderNoticesStatus": "updated",
+  "shareholderBackfillCursor": "2026-03-02",
   "shareholderBackfillComplete": false,
   "membershipChanges": {
     "checkedOn": "2026-12-11",
