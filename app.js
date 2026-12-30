@@ -37,7 +37,22 @@ function visibleEvent(stock) {
   if (stock.pendingNotice && (!stock.decision?.receipt || stock.pendingNotice.rcept_no >= stock.decision.receipt)) {
     return {unavailable: "새 공시 확인 중", source: "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=" + stock.pendingNotice.rcept_no};
   }
-  const reported = stock.decision?.receipt === "20261203800636" ? {...stock.decision, dividendType: "현물배당", inKindDetails: "보통주 1주당 자기주식 0.05715681주"} : stock.decision;
+  let reported = stock.decision;
+  // Recover a same-day decision only when the companion record-date notice
+  // refers to the identical period and record date, and there is one match.
+  if (reported?.recordOnly && !reported.unavailable && reported.recordDate && reported.period && reported.publishedOn) {
+    const matches = Object.values(stock.recordHistory || {}).filter(e =>
+      e.receipt && e.receipt < reported.receipt && !e.recordOnly && !e.unavailable &&
+      e.recordDate === reported.recordDate && e.period === reported.period &&
+      e.publishedOn === reported.publishedOn && e.source && e.amount != null);
+    if (matches.length === 1) {
+      reported = {...matches[0], decisionSource: matches[0].source,
+        recordNoticeSource: reported.source};
+    }
+  }
+  if (reported?.receipt === "20261203800636") {
+    reported = {...reported, dividendType: "현물배당", inKindDetails: "보통주 1주당 자기주식 0.05715681주"};
+  }
   const ir = stock.quarter;
   // A dated issuer notice can precede a dividend amount by several months.
   // Do not override a matching decision, newer filing, or withdrawal.
@@ -97,7 +112,8 @@ function quarterSection(q) {
     <p class="sources">${q.publishedOn ? "공시 " + escapeHTML(q.publishedOn) : "분기 배당 확인 " + escapeHTML(q.checkedOn)} ·
       ${sourceLink(q.source, escapeHTML(sourceName))}
       ${q.verificationSource ? " · " + sourceLink(q.verificationSource, "공시 전문 대조") : ""}
-      ${q.decisionSource ? " · " + sourceLink(q.decisionSource, "배당결정 공시") : ""}
+      ${q.recordNoticeSource ? " · " + sourceLink(q.recordNoticeSource, "동일 기준일 공고") : ""}
+      ${q.decisionSource && q.decisionSource !== q.source ? " · " + sourceLink(q.decisionSource, "배당결정 공시") : ""}
       ${q.paymentSource ? " · " + sourceLink(q.paymentSource, "지급일 확인 · 삼성전자 IR") : ""}
       ${q.tradingSource ? " · " + sourceLink(q.tradingSource, "매수·배당락일 근거") : ""}</p></section>`;
 }
@@ -130,7 +146,7 @@ function estimatedDividend(stock) {
     if (matches.length < 2) continue;
     for (const targetYear of [Number(today.slice(0,4)), Number(today.slice(0,4)) + 1]) {
       const target = targetYear + "-" + monthDay;
-      const horizon = new Date(today + "T00:00:00Z").getTime() + 93 * dayMs;
+      const horizon = Date.parse(horizonDay(today) + "T00:00:00Z");
       const evidence = [targetYear - 3, targetYear - 2, targetYear - 1];
       if (target > today && Date.parse(target + "T00:00:00Z") <= horizon && !Number.isNaN(Date.parse(target)) && new Date(target + "T00:00:00Z").toISOString().slice(0,10) === target && evidence.every(y => [year, ...matches].includes(y))) {
         candidates.push({target, evidence});
@@ -509,7 +525,16 @@ const scheduleKinds = [
   {key: "estimate", label: "예상 기준일 · 미확정", shortLabel: "예상", css: "estimate", estimate: true},
 ];
 
+function horizonDay(today) {
+  const [year, month, day] = today.split("-").map(Number);
+  const target = new Date(Date.UTC(year, month - 1 + 3, 1));
+  const last = new Date(Date.UTC(target.getUTCFullYear(), target.getUTCMonth() + 1, 0)).getUTCDate();
+  target.setUTCDate(Math.min(day, last));
+  return target.toISOString().slice(0, 10);
+}
+
 function scheduleFor(stocks, today) {
+  const horizon = horizonDay(today);
   const entries = [];
   for (const stock of stocks) {
     const event = visibleEvent(stock);
@@ -517,7 +542,7 @@ function scheduleFor(stocks, today) {
     const estimate = estimatedDividend(stock);
     for (const kind of scheduleKinds) {
       const day = kind.estimate ? estimate?.target : event?.[kind.key];
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(day || "") || day < today) continue;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(day || "") || day < today || day > horizon) continue;
       if (kind.estimate && (event?.recordDate === day || dateGuidance(stock, today))) continue;
       entries.push({stock, day, kind});
     }
@@ -582,12 +607,12 @@ function renderCalendar(entries, today) {
     const labels = events.map(([kind,n]) => kind.label + " " + n + "종목").join(", ");
     const badges = events.map(([kind,n]) => `<small class="tag-${kind.css}">${kind.shortLabel} ${n}</small>`).join("");
     cells.push(`<button type="button" data-day="${iso}" aria-pressed="${selectedDay === iso}" aria-label="${iso} ${labels}"
-      ${iso < today ? "disabled" : ""} class="${events.length ? "marked " : ""}${iso === today ? "today" : ""}"><b>${d}</b>${badges}</button>`);
+      ${iso < today || iso > horizonDay(today) ? "disabled" : ""} class="${events.length ? "marked " : ""}${iso === today ? "today" : ""}"><b>${d}</b>${badges}</button>`);
   }
   const legend = scheduleKinds.filter(kind => !kind.estimate || entries.some(e => e.kind === kind))
     .map(kind => `<span class="tag-${kind.css}">${kind.label}</span>`).join("");
   el.innerHTML = `<div class="cal-head"><button type="button" data-month="-1" aria-label="이전 달" ${calendarOffset === 0 ? "disabled" : ""}>‹</button>
-    <h3>${year}년 ${month + 1}월</h3><button type="button" data-month="1" aria-label="다음 달" ${calendarOffset === 2 ? "disabled" : ""}>›</button></div>
+    <h3>${year}년 ${month + 1}월</h3><button type="button" data-month="1" aria-label="다음 달" ${calendarOffset === 3 ? "disabled" : ""}>›</button></div>
     <div class="cal-grid">${weekdays.map(w => '<span class="cal-weekday">' + w + '</span>').join("")}${cells.join("")}</div>
     <div class="cal-footer"><div class="legend">${legend}</div>
     <button type="button" data-clear-day aria-pressed="${!selectedDay}">전체 일정</button></div>`;
@@ -697,7 +722,7 @@ function selectView() {
     const today = koreaDate.format(new Date());
     const offset = day ? (Number(day.slice(0,4)) - Number(today.slice(0,4))) * 12 +
       Number(day.slice(5,7)) - Number(today.slice(5,7)) : 0;
-    const valid = day && day >= today && offset <= 2 && Number.isFinite(Date.parse(day)) &&
+    const valid = day && day >= today && offset <= 3 && day <= horizonDay(today) && Number.isFinite(Date.parse(day)) &&
       new Date(day).toISOString().slice(0,10) === day;
     selectedDay = valid ? day : "";
     calendarOffset = valid ? offset : 0;
@@ -882,7 +907,7 @@ document.getElementById("calendar")?.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button || button.disabled) return;
   if (button.dataset.month) {
-    calendarOffset = Math.max(0, Math.min(2, calendarOffset + Number(button.dataset.month)));
+    calendarOffset = Math.max(0, Math.min(3, calendarOffset + Number(button.dataset.month)));
     selectDay("");
   } else if (button.dataset.day) {
     selectDay(selectedDay === button.dataset.day ? "" : button.dataset.day);
