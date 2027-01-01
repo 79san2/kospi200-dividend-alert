@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stocks": [
     {
       "code": "000080",
@@ -84,7 +84,7 @@
         "2026-12-30": 23667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1723.0,
         "actualPeriod": "2025-12",
         "forecast": 1959.0,
@@ -218,7 +218,7 @@
         "2026-12-30": 117500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1044.0,
         "actualPeriod": "2025-12",
         "forecast": 1376.0,
@@ -360,7 +360,7 @@
         "2026-12-30": 102273
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5081.0,
         "actualPeriod": "2025-12",
         "forecast": 4375.0,
@@ -555,7 +555,7 @@
         "2026-12-30": 1401429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 10627.0,
         "actualPeriod": "2025-12",
         "forecast": 17788.0,
@@ -756,7 +756,7 @@
         "2026-12-30": 82000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2985.0,
         "actualPeriod": "2025-12",
         "forecast": 6507.0,
@@ -877,7 +877,7 @@
         "2026-12-30": 31000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4116.0,
         "actualPeriod": "2025-12",
         "forecast": 4049.0,
@@ -1063,7 +1063,7 @@
         "2026-12-30": 154750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 90781.0,
         "actualPeriod": "2025-12",
         "forecast": 85157.0,
@@ -1185,7 +1185,7 @@
         "2026-12-30": 233000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 792.0,
         "actualPeriod": "2025-12",
         "forecast": 1529.0,
@@ -1301,7 +1301,7 @@
         "2026-12-30": 2868571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 472063.0,
         "actualPeriod": "2025-12",
         "forecast": 2845433.0,
@@ -1611,7 +1611,7 @@
         "2026-12-30": 131182
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 6530.0,
         "actualPeriod": "2025-12",
         "forecast": 8630.0,
@@ -1765,7 +1765,7 @@
         "2026-12-30": 743467
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 26591.0,
         "actualPeriod": "2025-12",
         "forecast": 33968.0,
@@ -1926,7 +1926,7 @@
         "2026-12-30": 122000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 41469.0,
         "actualPeriod": "2025-12",
         "forecast": 57400.0,
@@ -2024,6 +2024,13 @@
           "title": "[기재정정]주식소각결정              ",
           "category": "자사주 소각 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311801580"
+        },
+        {
+          "receipt": "20260114000081",
+          "date": "20260114",
+          "title": "주요사항보고서(자기주식취득결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260114000081"
         }
       ]
     },
@@ -2110,7 +2117,7 @@
         "2026-12-30": 145000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2773.0,
         "actualPeriod": "2025-12",
         "forecast": 3732.0,
@@ -2259,7 +2266,7 @@
         "2026-12-30": 169846
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 25277.0,
         "actualPeriod": "2025-12",
         "forecast": 22792.0,
@@ -2405,7 +2412,7 @@
         "2026-12-30": 53657
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 984.0,
         "actualPeriod": "2025-12",
         "forecast": 1282.0,
@@ -2529,7 +2536,7 @@
         "2026-12-30": 36429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1286.0,
         "actualPeriod": "2025-12",
         "forecast": 2083.0,
@@ -2701,7 +2708,7 @@
         "2026-12-30": 6040
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 863.0,
         "actualPeriod": "2025-12",
         "forecast": 1043.0,
@@ -2841,7 +2848,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 21700,
@@ -3024,7 +3031,7 @@
         "2026-12-30": 575600
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4276.0,
         "actualPeriod": "2025-12",
         "forecast": 3925.0,
@@ -3183,7 +3190,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 29350,
@@ -3324,7 +3331,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 127700,
@@ -3568,7 +3575,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 432000,
@@ -3754,7 +3761,7 @@
         "2026-12-30": 190000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2058.0,
         "actualPeriod": "2025-12",
         "forecast": 1215.0,
@@ -3835,7 +3842,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 17300,
@@ -3988,7 +3995,7 @@
         "2026-12-30": 1848750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5242.0,
         "actualPeriod": "2025-12",
         "forecast": 7334.0,
@@ -4128,7 +4135,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 850000,
@@ -4293,7 +4300,7 @@
         "2026-12-30": 40750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 11136.0,
         "actualPeriod": "2025-12",
         "forecast": 7493.0,
@@ -4442,7 +4449,7 @@
         "2026-12-30": 121750
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 9122.0,
         "actualPeriod": "2025-12",
         "forecast": 14649.0,
@@ -4613,7 +4620,7 @@
         "2026-12-30": 225150
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 328.0,
         "actualPeriod": "2025-12",
         "forecast": 1436.0,
@@ -4760,7 +4767,7 @@
         "2026-12-30": 50333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 744.0,
         "actualPeriod": "2025-12",
         "forecast": 1297.0,
@@ -4902,7 +4909,7 @@
         "2026-12-30": 42172
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2192.0,
         "actualPeriod": "2025-12",
         "forecast": 2855.0,
@@ -5069,7 +5076,7 @@
         "2026-12-30": 402000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4800.0,
         "actualPeriod": "2025-12",
         "forecast": 7577.0,
@@ -5269,7 +5276,7 @@
         "2026-12-30": 542727
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1839.0,
         "actualPeriod": "2025-12",
         "forecast": 2200.0,
@@ -5385,7 +5392,7 @@
         "2026-12-30": 153800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3930.0,
         "actualPeriod": "2025-12",
         "forecast": 6465.0,
@@ -5526,7 +5533,7 @@
         "2026-12-30": 33250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2394.0,
         "actualPeriod": "2025-12",
         "forecast": 3044.0,
@@ -5668,7 +5675,7 @@
         "2026-12-30": 146250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1672.0,
         "actualPeriod": "2025-12",
         "forecast": 1823.0,
@@ -5823,7 +5830,7 @@
         "2026-12-30": 473333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 114679.0,
         "actualPeriod": "2025-12",
         "forecast": 104679.0,
@@ -6098,7 +6105,7 @@
         "2026-12-30": 12790
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2741.0,
         "actualPeriod": "2025-12",
         "forecast": 3168.0,
@@ -6295,7 +6302,7 @@
         "2026-12-30": 457895
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 18271.0,
         "actualPeriod": "2025-12",
         "forecast": 30935.0,
@@ -6757,7 +6764,7 @@
         "2026-12-30": 66500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4071.0,
         "actualPeriod": "2025-12",
         "forecast": 4054.0,
@@ -6829,7 +6836,7 @@
         "source": "https://www.samsung.com/sec/ir/stock-information/shareholder-return/",
         "decisionSource": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/4083/",
         "tradingSource": "https://inews24.com/view/wnrd/2009806",
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "annual": {
         "history": [
@@ -6924,7 +6931,7 @@
         "2026-12-30": 450000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 436011.0,
         "actualPeriod": "2025-12",
         "forecast": 3801594.0,
@@ -7149,6 +7156,13 @@
           "title": "자기주식취득결과보고서",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260127000392"
+        },
+        {
+          "receipt": "20260107000715",
+          "date": "20260107",
+          "title": "주요사항보고서(자기주식취득결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260107000715"
         }
       ],
       "recordNotice": {
@@ -7247,7 +7261,7 @@
         "2026-12-30": 32912
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 14206.0,
         "actualPeriod": "2025-12",
         "forecast": 22450.0,
@@ -7406,7 +7420,7 @@
         "2026-12-30": 56333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5161.0,
         "actualPeriod": "2025-12",
         "forecast": 5604.0,
@@ -7545,7 +7559,7 @@
         "2026-12-30": 63500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -176.0,
         "actualPeriod": "2025-12",
         "forecast": 107.0,
@@ -7686,7 +7700,7 @@
         "2026-12-30": 333182
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 10526.0,
         "actualPeriod": "2025-12",
         "forecast": 20207.0,
@@ -7828,7 +7842,7 @@
         "2026-12-30": 186923
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 692.0,
         "actualPeriod": "2025-12",
         "forecast": 958.0,
@@ -7970,7 +7984,7 @@
         "2026-12-30": 761762
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -17224.0,
         "actualPeriod": "2025-12",
         "forecast": 6357.0,
@@ -8099,7 +8113,7 @@
         "2026-12-30": 35875
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 19151.0,
         "actualPeriod": "2025-12",
         "forecast": 36737.0,
@@ -8295,7 +8309,7 @@
         "2026-12-30": 33467
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2921.0,
         "actualPeriod": "2025-12",
         "forecast": 3762.0,
@@ -8375,7 +8389,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 295000,
@@ -8543,7 +8557,7 @@
         "2026-12-30": 64500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5279.0,
         "actualPeriod": "2025-12",
         "forecast": 6828.0,
@@ -8749,7 +8763,7 @@
         "2026-12-30": 133000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2047.0,
         "actualPeriod": "2025-12",
         "forecast": 3535.0,
@@ -8883,7 +8897,7 @@
         "2026-12-30": 56583
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 135.0,
         "actualPeriod": "2025-12",
         "forecast": 1838.0,
@@ -8936,7 +8950,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 60900,
@@ -8961,7 +8975,7 @@
         "2026-12-30": 59800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1387.0,
         "actualPeriod": "2025-12",
         "forecast": 1533.0,
@@ -9117,7 +9131,7 @@
         "2026-12-30": 2044444
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 9133.0,
         "actualPeriod": "2025-12",
         "forecast": 22824.0,
@@ -9232,7 +9246,7 @@
         "2026-12-30": 88000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -9.0,
         "actualPeriod": "2025-12",
         "forecast": 72.0,
@@ -9320,7 +9334,7 @@
         "2026-12-30": 435533
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 39045.0,
         "actualPeriod": "2025-12",
         "forecast": 60516.0,
@@ -9462,7 +9476,7 @@
         "2026-12-30": 36500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -3648.0,
         "actualPeriod": "2025-12",
         "forecast": 5781.0,
@@ -9550,7 +9564,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 166700,
@@ -9794,7 +9808,7 @@
         "2026-12-30": 351818
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -576.0,
         "actualPeriod": "2025-12",
         "forecast": 2682.0,
@@ -9999,7 +10013,7 @@
         "2026-12-30": 253895
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4264.0,
         "actualPeriod": "2025-12",
         "forecast": 7762.0,
@@ -10145,7 +10159,7 @@
         "2026-12-30": 1325714
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 12319.0,
         "actualPeriod": "2025-12",
         "forecast": 17001.0,
@@ -10339,7 +10353,7 @@
         "2026-12-30": 27957
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 8622.0,
         "actualPeriod": "2025-12",
         "forecast": 13605.0,
@@ -10439,7 +10453,7 @@
         "2026-12-30": 179833
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2356.0,
         "actualPeriod": "2025-12",
         "forecast": 47766.0,
@@ -10612,7 +10626,7 @@
         "2026-12-30": 629375
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 6650.0,
         "actualPeriod": "2025-12",
         "forecast": 8335.0,
@@ -10761,7 +10775,7 @@
         "2026-12-30": 75462
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -9431.0,
         "actualPeriod": "2025-12",
         "forecast": -2766.0,
@@ -10950,7 +10964,7 @@
         "2026-12-30": 26167
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 14612.0,
         "actualPeriod": "2025-12",
         "forecast": 28494.0,
@@ -11084,7 +11098,7 @@
         "2026-12-30": 74923
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2044.0,
         "actualPeriod": "2025-12",
         "forecast": 2104.0,
@@ -11238,7 +11252,7 @@
         "2026-12-30": 150818
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2718.0,
         "actualPeriod": "2025-12",
         "forecast": 4048.0,
@@ -11425,7 +11439,7 @@
         "2026-12-30": 100000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -3050.0,
         "actualPeriod": "2025-12",
         "forecast": -1087.0,
@@ -11517,7 +11531,7 @@
         "2026-12-30": 586667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 33575.0,
         "actualPeriod": "2025-12",
         "forecast": 37331.0,
@@ -11725,7 +11739,7 @@
         "2026-12-30": 1189000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 30893.0,
         "actualPeriod": "2025-12",
         "forecast": 38639.0,
@@ -11868,7 +11882,7 @@
         "2026-12-30": 550000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -636.0,
         "actualPeriod": "2025-12",
         "forecast": 2888.0,
@@ -11960,7 +11974,7 @@
         "2026-12-30": 118333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2346.0,
         "actualPeriod": "2025-12",
         "forecast": 2049.0,
@@ -12116,7 +12130,7 @@
         "2026-12-30": 318571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1562.0,
         "actualPeriod": "2025-12",
         "forecast": 1706.0,
@@ -12237,7 +12251,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 20100,
@@ -12424,7 +12438,7 @@
         "2026-12-30": 39056
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 134906.0,
         "actualPeriod": "2025-12",
         "forecast": 62689.0,
@@ -12552,7 +12566,7 @@
         "2026-12-30": 120471
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 13757.0,
         "actualPeriod": "2025-12",
         "forecast": 21164.0,
@@ -12707,7 +12721,7 @@
         "2026-12-30": 121385
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 10732.0,
         "actualPeriod": "2025-12",
         "forecast": 19197.0,
@@ -12961,7 +12975,7 @@
         "2026-12-30": 102500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2092.0,
         "actualPeriod": "2025-12",
         "forecast": 2265.0,
@@ -13207,7 +13221,7 @@
         "2026-12-30": 24667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1310.0,
         "actualPeriod": "2025-12",
         "forecast": 1649.0,
@@ -13362,7 +13376,7 @@
         "2026-12-30": 301200
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 9571.0,
         "actualPeriod": "2025-12",
         "forecast": 8171.0,
@@ -13503,7 +13517,7 @@
         "2026-12-30": 4759
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2704.0,
         "actualPeriod": "2025-12",
         "forecast": 4415.0,
@@ -13631,7 +13645,7 @@
         "2026-12-30": 140000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 8787.0,
         "actualPeriod": "2025-12",
         "forecast": 9957.0,
@@ -13845,7 +13859,7 @@
         "2026-12-30": 27000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 604.0,
         "actualPeriod": "2025-12",
         "forecast": 404.0,
@@ -14012,7 +14026,7 @@
         "2026-12-30": 120143
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5470.0,
         "actualPeriod": "2025-12",
         "forecast": 7282.0,
@@ -14180,7 +14194,7 @@
         "2026-12-30": 26667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 36556.0,
         "actualPeriod": "2025-12",
         "forecast": 37203.0,
@@ -14293,7 +14307,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 25550,
@@ -14468,7 +14482,7 @@
         "2026-12-30": 83455
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 7921.0,
         "actualPeriod": "2025-12",
         "forecast": 13940.0,
@@ -14603,7 +14617,7 @@
         "2026-12-30": 479286
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 32927.0,
         "actualPeriod": "2025-12",
         "forecast": 40017.0,
@@ -14745,7 +14759,7 @@
         "2026-12-30": 8650
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4919.0,
         "actualPeriod": "2025-12",
         "forecast": 7282.0,
@@ -14889,7 +14903,7 @@
         "2026-12-30": 56500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 8537.0,
         "actualPeriod": "2025-12",
         "forecast": 7668.0,
@@ -15035,7 +15049,7 @@
         "2026-12-30": 23318
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3369.0,
         "actualPeriod": "2025-12",
         "forecast": 2858.0,
@@ -15225,7 +15239,7 @@
         "2026-12-30": 73850
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 24691.0,
         "actualPeriod": "2025-12",
         "forecast": 20392.0,
@@ -15526,7 +15540,7 @@
         "2026-12-30": 36900
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3757.0,
         "actualPeriod": "2025-12",
         "forecast": 3330.0,
@@ -15685,7 +15699,7 @@
         "2026-12-30": 20350
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 8921.0,
         "actualPeriod": "2025-12",
         "forecast": 11496.0,
@@ -15907,7 +15921,7 @@
         "2026-12-30": 353923
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 25805.0,
         "actualPeriod": "2025-12",
         "forecast": 49880.0,
@@ -16049,7 +16063,7 @@
         "2026-12-30": 247600
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 13437.0,
         "actualPeriod": "2025-12",
         "forecast": 15119.0,
@@ -16265,7 +16279,7 @@
         "2026-12-30": 98733
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 7627.0,
         "actualPeriod": "2025-12",
         "forecast": 11242.0,
@@ -16359,7 +16373,7 @@
         "2026-12-30": 11200
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5170.0,
         "actualPeriod": "2025-12",
         "forecast": 5607.0,
@@ -16451,7 +16465,7 @@
         "2026-12-30": 15429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1558.0,
         "actualPeriod": "2025-12",
         "forecast": 1663.0,
@@ -16593,7 +16607,7 @@
         "2026-12-30": 712500
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 18185.0,
         "actualPeriod": "2025-12",
         "forecast": 151108.0,
@@ -16806,7 +16820,7 @@
         "2026-12-30": 18250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2353.0,
         "actualPeriod": "2025-12",
         "forecast": 2021.0,
@@ -16976,7 +16990,7 @@
         "2026-12-30": 288238
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 22081.0,
         "actualPeriod": "2025-12",
         "forecast": 20002.0,
@@ -17118,7 +17132,7 @@
         "2026-12-30": 43421
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 7320.0,
         "actualPeriod": "2025-12",
         "forecast": 9861.0,
@@ -17289,7 +17303,7 @@
         "2026-12-30": 50000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 21012.0,
         "actualPeriod": "2025-12",
         "forecast": 28617.0,
@@ -17409,7 +17423,7 @@
         "2026-12-30": 318333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 161.0,
         "actualPeriod": "2025-12",
         "forecast": 5656.0,
@@ -17543,7 +17557,7 @@
         "2026-12-30": 331118
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 14882.0,
         "actualPeriod": "2025-12",
         "forecast": 21182.0,
@@ -17742,7 +17756,7 @@
         "2026-12-30": 92826
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 11676.0,
         "actualPeriod": "2025-12",
         "forecast": 20745.0,
@@ -17877,7 +17891,7 @@
         "2026-12-30": 240000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2514.0,
         "actualPeriod": "2025-12",
         "forecast": 3191.0,
@@ -18006,7 +18020,7 @@
         "2026-12-30": 17695
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -8154.0,
         "actualPeriod": "2025-12",
         "forecast": 8469.0,
@@ -18113,7 +18127,7 @@
         "2026-12-30": 89625
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 11653.0,
         "actualPeriod": "2025-12",
         "forecast": 14715.0,
@@ -18285,7 +18299,7 @@
         "2026-12-30": 157000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2692.0,
         "actualPeriod": "2025-12",
         "forecast": 3352.0,
@@ -18427,7 +18441,7 @@
         "2026-12-30": 51000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1401.0,
         "actualPeriod": "2025-12",
         "forecast": 1348.0,
@@ -18569,7 +18583,7 @@
         "2026-12-30": 291875
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1707.0,
         "actualPeriod": "2025-12",
         "forecast": 2956.0,
@@ -18737,7 +18751,7 @@
         "2026-12-30": 350692
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 11809.0,
         "actualPeriod": "2025-12",
         "forecast": 13895.0,
@@ -18900,7 +18914,7 @@
         "2026-12-30": 128000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 355.0,
         "actualPeriod": "2025-12",
         "forecast": 546.0,
@@ -19055,7 +19069,7 @@
         "2026-12-30": 133211
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 70234.0,
         "actualPeriod": "2025-12",
         "forecast": 77511.0,
@@ -19400,7 +19414,7 @@
         "2026-12-30": 256333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1786.0,
         "actualPeriod": "2025-12",
         "forecast": 2402.0,
@@ -19544,7 +19558,7 @@
         "2026-12-30": 150410
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 10056.0,
         "actualPeriod": "2025-12",
         "forecast": 9818.0,
@@ -19693,7 +19707,7 @@
         "2026-12-30": 101692
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5518.0,
         "actualPeriod": "2025-12",
         "forecast": 5884.0,
@@ -19847,7 +19861,7 @@
         "2026-12-30": 244167
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 24784.0,
         "actualPeriod": "2025-12",
         "forecast": 42038.0,
@@ -20030,7 +20044,7 @@
         "2026-12-30": 159438
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -1569.0,
         "actualPeriod": "2025-12",
         "forecast": 916.0,
@@ -20122,7 +20136,7 @@
         "2026-12-30": 296316
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 11685.0,
         "actualPeriod": "2025-12",
         "forecast": 19010.0,
@@ -20367,7 +20381,7 @@
         "2026-12-30": 168000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1968.0,
         "actualPeriod": "2025-12",
         "forecast": 1918.0,
@@ -20501,7 +20515,7 @@
         "2026-12-30": 125471
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3779.0,
         "actualPeriod": "2025-12",
         "forecast": 4125.0,
@@ -20690,7 +20704,7 @@
         "2026-12-30": 228625
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 23453.0,
         "actualPeriod": "2025-12",
         "forecast": 31274.0,
@@ -20819,7 +20833,7 @@
         "2026-12-30": 79600
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 759.0,
         "actualPeriod": "2025-12",
         "forecast": 1653.0,
@@ -20898,7 +20912,7 @@
         "2026-12-30": 7611
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5759.0,
         "actualPeriod": "2025-12",
         "forecast": 5735.0,
@@ -20990,7 +21004,7 @@
         "2026-12-30": 109667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 29361.0,
         "actualPeriod": "2025-12",
         "forecast": 55053.0,
@@ -21139,7 +21153,7 @@
         "2026-12-30": 654000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3194.0,
         "actualPeriod": "2025-12",
         "forecast": 3982.0,
@@ -21286,7 +21300,7 @@
         "2026-12-30": 53571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4748.0,
         "actualPeriod": "2025-12",
         "forecast": 5927.0,
@@ -21535,7 +21549,7 @@
         "2026-12-30": 58045
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1301.0,
         "actualPeriod": "2025-12",
         "forecast": 1934.0,
@@ -21656,7 +21670,7 @@
         "2026-12-30": 308278
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 20730.0,
         "actualPeriod": "2025-12",
         "forecast": 21379.0,
@@ -21823,7 +21837,7 @@
         "2026-12-30": 166333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 53509.0,
         "actualPeriod": "2025-12",
         "forecast": 59116.0,
@@ -22207,7 +22221,7 @@
         "2026-12-30": 5620
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 11473.0,
         "actualPeriod": "2025-12",
         "forecast": 11590.0,
@@ -22326,7 +22340,7 @@
         "2026-12-30": 184227
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3358.0,
         "actualPeriod": "2025-12",
         "forecast": 4862.0,
@@ -22476,7 +22490,7 @@
         "2026-12-30": 15000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 254.0,
         "actualPeriod": "2025-12",
         "forecast": 916.0,
@@ -22560,7 +22574,7 @@
         "2026-12-30": 197700
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4487.0,
         "actualPeriod": "2025-12",
         "forecast": 116904.0,
@@ -22680,7 +22694,7 @@
         "2026-12-30": 272692
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 12336.0,
         "actualPeriod": "2025-12",
         "forecast": 11456.0,
@@ -22994,7 +23008,7 @@
         "2026-12-30": 85169
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2974.0,
         "actualPeriod": "2025-12",
         "forecast": 3773.0,
@@ -23103,7 +23117,7 @@
         "2026-12-30": 64800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1512.0,
         "actualPeriod": "2025-12",
         "forecast": 2575.0,
@@ -23257,7 +23271,7 @@
         "2026-12-30": 219347
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 85177.0,
         "actualPeriod": "2025-12",
         "forecast": 92552.0,
@@ -23535,6 +23549,20 @@
           "title": "주요사항보고서(자기주식취득결정)",
           "category": "자사주 취득 관련 공시",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260205000367"
+        },
+        {
+          "receipt": "20260109800474",
+          "date": "20260109",
+          "title": "[기재정정]주식소각결정              ",
+          "category": "자사주 소각 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260109800474"
+        },
+        {
+          "receipt": "20260109000437",
+          "date": "20260109",
+          "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260109000437"
         }
       ]
     },
@@ -23621,7 +23649,7 @@
         "2026-12-30": 100000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5144.0,
         "actualPeriod": "2025-12",
         "forecast": 6123.0,
@@ -23796,7 +23824,7 @@
         "2026-12-30": 74000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3203.0,
         "actualPeriod": "2025-12",
         "forecast": 3083.0,
@@ -23931,7 +23959,7 @@
         "2026-12-30": 68800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1089.0,
         "actualPeriod": "2025-12",
         "forecast": 2453.0,
@@ -24103,7 +24131,7 @@
         "2026-12-30": 677647
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2578.0,
         "actualPeriod": "2025-12",
         "forecast": 4986.0,
@@ -24201,7 +24229,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 6900,
@@ -24351,7 +24379,7 @@
         "2026-12-30": 153000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 28727.0,
         "actualPeriod": "2025-12",
         "forecast": 27642.0,
@@ -24542,7 +24570,7 @@
         "2026-12-30": 18767
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 9027.0,
         "actualPeriod": "2025-12",
         "forecast": 9194.0,
@@ -24833,7 +24861,7 @@
         "2026-12-30": 23067
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5832.0,
         "actualPeriod": "2025-12",
         "forecast": 5960.0,
@@ -25050,7 +25078,7 @@
         "2026-12-30": 86000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3225.0,
         "actualPeriod": "2025-12",
         "forecast": 2260.0,
@@ -25225,7 +25253,7 @@
         "2026-12-30": 85867
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 18411.0,
         "actualPeriod": "2025-12",
         "forecast": 22371.0,
@@ -25393,7 +25421,7 @@
         "2026-12-30": 165762
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2396.0,
         "actualPeriod": "2025-12",
         "forecast": 3414.0,
@@ -25548,7 +25576,7 @@
         "2026-12-30": 37100
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 9523.0,
         "actualPeriod": "2025-12",
         "forecast": 10177.0,
@@ -25844,7 +25872,7 @@
         "2026-12-30": 15160
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 430.0,
         "actualPeriod": "2025-12",
         "forecast": 606.0,
@@ -25913,7 +25941,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 275000,
@@ -26081,7 +26109,7 @@
         "2026-12-30": 84800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 806.0,
         "actualPeriod": "2025-12",
         "forecast": 780.0,
@@ -26215,7 +26243,7 @@
         "2026-12-30": 81727
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2321.0,
         "actualPeriod": "2025-12",
         "forecast": 2703.0,
@@ -26264,7 +26292,15 @@
           "tradingSource": "https://global.krx.co.kr/contents/GLB/06/0602/0602010204/GLB0602010204T1.jsp"
         }
       },
-      "shareholderNotices": []
+      "shareholderNotices": [
+        {
+          "receipt": "20260109000635",
+          "date": "20260109",
+          "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+          "category": "자사주 취득 관련 공시",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260109000635"
+        }
+      ]
     },
     {
       "code": "192820",
@@ -26349,7 +26385,7 @@
         "2026-12-30": 393238
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1958.0,
         "actualPeriod": "2025-12",
         "forecast": 2865.0,
@@ -26491,7 +26527,7 @@
         "2026-12-30": 52667
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3571.0,
         "actualPeriod": "2025-12",
         "forecast": 3378.0,
@@ -26620,7 +26656,7 @@
         "2026-12-30": 1944444
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 20692.0,
         "actualPeriod": "2025-12",
         "forecast": 24517.0,
@@ -26724,7 +26760,7 @@
         "2026-12-30": 78167
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 6861.0,
         "actualPeriod": "2025-12",
         "forecast": 8186.0,
@@ -26979,7 +27015,7 @@
         "2026-12-30": 44889
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3525.0,
         "actualPeriod": "2025-12",
         "forecast": 2491.0,
@@ -27120,7 +27156,7 @@
         "2026-12-30": 300909
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 10544.0,
         "actualPeriod": "2025-12",
         "forecast": 13227.0,
@@ -27310,7 +27346,7 @@
         "2026-12-30": 230200
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 60996.0,
         "actualPeriod": "2025-12",
         "forecast": 128492.0,
@@ -27588,7 +27624,7 @@
         "2026-12-30": 831158
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 9953.0,
         "actualPeriod": "2025-12",
         "forecast": 11711.0,
@@ -27800,7 +27836,7 @@
         "2026-12-30": 144000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1709.0,
         "actualPeriod": "2025-12",
         "forecast": 7316.0,
@@ -27909,7 +27945,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 130400,
@@ -28174,7 +28210,7 @@
         "2026-12-30": 173818
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 5583.0,
         "actualPeriod": "2025-12",
         "forecast": 6227.0,
@@ -28336,7 +28372,7 @@
         "2026-12-30": 95286
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1199.0,
         "actualPeriod": "2025-12",
         "forecast": 3263.0,
@@ -28470,7 +28506,7 @@
         "2026-12-30": 457708
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3655.0,
         "actualPeriod": "2025-12",
         "forecast": 7233.0,
@@ -28602,7 +28638,7 @@
         "2026-12-30": 178333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1095.0,
         "actualPeriod": "2025-12",
         "forecast": 2216.0,
@@ -28744,7 +28780,7 @@
         "2026-12-30": 188412
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2539.0,
         "actualPeriod": "2025-12",
         "forecast": 2969.0,
@@ -28886,7 +28922,7 @@
         "2026-12-30": 64000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -2.0,
         "actualPeriod": "2025-12",
         "forecast": 387.0,
@@ -29080,7 +29116,7 @@
         "2026-12-30": 428000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2515.0,
         "actualPeriod": "2025-12",
         "forecast": 5041.0,
@@ -29214,7 +29250,7 @@
         "2026-12-30": 3370588
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 7470.0,
         "actualPeriod": "2025-12",
         "forecast": 10600.0,
@@ -29348,7 +29384,7 @@
         "2026-12-30": 219375
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1574.0,
         "actualPeriod": "2025-12",
         "forecast": 2198.0,
@@ -29476,7 +29512,7 @@
         "2026-12-30": 19000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1327.0,
         "actualPeriod": "2025-12",
         "forecast": 1193.0,
@@ -29597,7 +29633,7 @@
         "2026-12-30": 48000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -1235.0,
         "actualPeriod": "2025-12",
         "forecast": -1154.0,
@@ -29704,7 +29740,7 @@
         "2026-12-30": 478125
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2553.0,
         "actualPeriod": "2025-12",
         "forecast": 2787.0,
@@ -29871,7 +29907,7 @@
         "2026-12-30": 43524
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 36748.0,
         "actualPeriod": "2025-12",
         "forecast": 43787.0,
@@ -30194,7 +30230,7 @@
         "2026-12-30": 27636
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 6494.0,
         "actualPeriod": "2025-12",
         "forecast": 7279.0,
@@ -30330,7 +30366,7 @@
         "2026-12-30": 141875
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 2039.0,
         "actualPeriod": "2025-12",
         "forecast": 3650.0,
@@ -30418,7 +30454,7 @@
         "2026-12-30": 562522
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 20375.0,
         "actualPeriod": "2025-12",
         "forecast": 38605.0,
@@ -30531,7 +30567,7 @@
         "2026-12-30": 29850
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -1057.0,
         "actualPeriod": "2025-12",
         "forecast": -787.0,
@@ -30638,7 +30674,7 @@
         "2026-12-30": 265250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 493.0,
         "actualPeriod": "2025-12",
         "forecast": 3025.0,
@@ -30754,7 +30790,7 @@
         "2026-12-30": 77800
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 491.0,
         "actualPeriod": "2025-12",
         "forecast": 2950.0,
@@ -30902,7 +30938,7 @@
         "2026-12-30": 507571
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 13461.0,
         "actualPeriod": "2025-12",
         "forecast": 10766.0,
@@ -30994,7 +31030,7 @@
         "2026-12-30": 81727
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3870.0,
         "actualPeriod": "2025-12",
         "forecast": 5444.0,
@@ -31130,7 +31166,7 @@
         "2026-12-30": 48250
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 504.0,
         "actualPeriod": "2025-12",
         "forecast": 1507.0,
@@ -31222,7 +31258,7 @@
         "2026-12-30": 90875
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 4686.0,
         "actualPeriod": "2025-12",
         "forecast": 4768.0,
@@ -31358,7 +31394,7 @@
         "2026-12-30": 1321429
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 87974.0,
         "actualPeriod": "2025-12",
         "forecast": 501844.0,
@@ -31513,7 +31549,7 @@
         "2026-12-30": 286231
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 3501.0,
         "actualPeriod": "2025-12",
         "forecast": 3946.0,
@@ -31671,7 +31707,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 29450,
@@ -31783,7 +31819,7 @@
         "2026-12-30": 65333
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": -595.0,
         "actualPeriod": "2025-12",
         "forecast": -536.0,
@@ -31808,7 +31844,7 @@
       },
       "consensus": {
         "amount": null,
-        "checkedOn": "2026-12-31"
+        "checkedOn": "2027-01-01"
       },
       "dailyCloses": {
         "2026-12-02": 80200,
@@ -31833,7 +31869,7 @@
         "2026-12-30": 91000
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 16.0,
         "actualPeriod": "2025-12",
         "forecast": 278.0,
@@ -31925,7 +31961,7 @@
         "2026-12-30": 226111
       },
       "annualOperatingProfit": {
-        "checkedOn": "2026-12-31",
+        "checkedOn": "2027-01-01",
         "actual": 1015.0,
         "actualPeriod": "2025-12",
         "forecast": 1654.0,
@@ -32013,16 +32049,16 @@
     }
   ],
   "membershipDate": "2026-12-30",
-  "updatedAt": "2026-12-31T15:46:24+09:00",
-  "noticesThrough": "2026-12-31",
+  "updatedAt": "2027-01-01T16:11:15+09:00",
+  "noticesThrough": "2027-01-01",
   "collectionStatus": {
-    "checkedAt": "2026-12-31T15:46:24+09:00",
+    "checkedAt": "2027-01-01T16:11:15+09:00",
     "market": true,
     "publicIR": true,
     "dart": "updated",
     "quotes": 200,
     "targets": 184,
-    "noticesThrough": "2026-12-31",
+    "noticesThrough": "2027-01-01",
     "pendingDividendCompanies": 0,
     "pendingDividendReceipts": 0,
     "membershipSource": "https://new.real.download.dws.co.kr/common/master/kospi_code.mst.zip",
@@ -32030,13 +32066,13 @@
     "membershipVerifiedByKRX": false,
     "membershipCount": 200
   },
-  "expandedNoticesThrough": "2026-12-31",
-  "historyNoticesThrough": "2026-12-31",
+  "expandedNoticesThrough": "2027-01-01",
+  "historyNoticesThrough": "2027-01-01",
   "historyBackfillCursor": "2024-02-03",
   "historyBackfillComplete": false,
-  "shareholderNoticesThrough": "2026-12-31",
+  "shareholderNoticesThrough": "2027-01-01",
   "shareholderNoticesStatus": "updated",
-  "shareholderBackfillCursor": "2026-01-19",
+  "shareholderBackfillCursor": "2026-01-05",
   "shareholderBackfillComplete": false,
   "membershipChanges": {
     "checkedOn": "2026-12-11",
